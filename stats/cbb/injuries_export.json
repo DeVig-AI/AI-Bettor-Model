@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sat Nov 28 \u00b7 5:15 AM ET",
+    "as_of": "Sat Nov 28 \u00b7 1:52 PM ET",
     "date": "2026-11-28",
     "sport": "CBB"
    },
@@ -202,11 +202,12 @@
     "away": "PV",
     "home": "IOWA",
     "impact": null,
+    "note": "Downgraded from questionable",
     "player": "Andrew Mckeever",
     "reason": "C \u00b7 Undisclosed \u00b7 reported Nov 23",
     "sport": "CBB",
     "starter": false,
-    "status": "Questionable",
+    "status": "Out",
     "team": "IOWA",
     "tip": "Sat 2:00 PM",
     "tip_sort": "1128-1400"
@@ -229,6 +230,57 @@
     "tip_sort": "1128-1500"
    },
    "doc_id": "cbb-lib-dillon-claussen"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LOU",
+    "home": "CREI",
+    "impact": null,
+    "player": "Isaac Ellis",
+    "reason": "G \u00b7 Undisclosed \u00b7 reported Nov 18",
+    "sport": "CBB",
+    "starter": false,
+    "status": "Questionable",
+    "team": "LOU",
+    "tip": "Sat 10:30 PM",
+    "tip_sort": "1128-2230"
+   },
+   "doc_id": "cbb-lou-isaac-ellis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LOU",
+    "home": "CREI",
+    "impact": null,
+    "player": "De Shayne Montgomery",
+    "reason": "G \u00b7 Undisclosed \u00b7 reported Nov 1",
+    "sport": "CBB",
+    "starter": false,
+    "status": "Out",
+    "team": "LOU",
+    "tip": "Sat 10:30 PM",
+    "tip_sort": "1128-2230"
+   },
+   "doc_id": "cbb-lou-de-shayne-montgomery"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LOU",
+    "home": "CREI",
+    "impact": null,
+    "player": "Gabe Dynes",
+    "reason": "C \u00b7 Shoulder \u00b7 reported Oct 27",
+    "sport": "CBB",
+    "starter": false,
+    "status": "Out",
+    "team": "LOU",
+    "tip": "Sat 10:30 PM",
+    "tip_sort": "1128-2230"
+   },
+   "doc_id": "cbb-lou-gabe-dynes"
   },
   {
    "collection": "injuries",
@@ -352,40 +404,6 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "SIE",
-    "home": "HALL",
-    "impact": null,
-    "player": "Devin Williams",
-    "reason": "F \u00b7 Quadricep \u00b7 reported Nov 23",
-    "sport": "CBB",
-    "starter": false,
-    "status": "Questionable",
-    "team": "HALL",
-    "tip": "Sat 12:00 PM",
-    "tip_sort": "1128-1200"
-   },
-   "doc_id": "cbb-hall-devin-williams"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "SIE",
-    "home": "HALL",
-    "impact": null,
-    "player": "Yannis Steger",
-    "reason": "G \u00b7 Knee \u00b7 reported Oct 23",
-    "sport": "CBB",
-    "starter": false,
-    "status": "Out",
-    "team": "SIE",
-    "tip": "Sat 12:00 PM",
-    "tip_sort": "1128-1200"
-   },
-   "doc_id": "cbb-sie-yannis-steger"
-  },
-  {
-   "collection": "injuries",
-   "data": {
     "away": "USA",
     "home": "SDST",
     "impact": null,
@@ -438,17 +456,16 @@
    "collection": "injuries",
    "data": {
     "away": "UVM",
-    "home": "COLG",
+    "home": "HOF",
     "impact": null,
-    "note": "Upgraded from out",
     "player": "Gus Yalden",
     "reason": "F \u00b7 Leg \u00b7 reported Nov 17",
     "sport": "CBB",
     "starter": false,
-    "status": "Questionable",
+    "status": "Out",
     "team": "UVM",
-    "tip": "Sat 1:00 PM",
-    "tip_sort": "1128-1300"
+    "tip": "Sun 2:30 PM",
+    "tip_sort": "1129-1430"
    },
    "doc_id": "cbb-uvm-gus-yalden"
   },
@@ -470,6 +487,6 @@
    "doc_id": "cbb-wich-noah-hill"
   }
  ],
- "generated_at": "2026-11-28T10:15:21Z",
+ "generated_at": "2026-11-28T18:52:15Z",
  "source": "Covers.com injury report (tools/injuries_export.py)"
 }

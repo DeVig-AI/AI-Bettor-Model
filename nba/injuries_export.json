@@ -3,15 +3,12 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Nov 28 \u00b7 5:15 AM ET report",
+    "as_of": "Nov 28 \u00b7 1:45 PM ET report",
     "date": "2026-11-28",
     "not_submitted": {
      "ATL@NYK": [
       "ATL",
       "NYK"
-     ],
-     "BKN@CHA": [
-      "BKN"
      ],
      "BOS@SAS": [
       "BOS",
@@ -59,7 +56,7 @@
       "UTA"
      ]
     },
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_15AM.pdf",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_45PM.pdf",
     "sport": "NBA"
    },
    "doc_id": "nba-meta"
@@ -268,21 +265,21 @@
     "away": "BKN",
     "home": "CHA",
     "impact": {
-     "bars": 3,
-     "label": "Big",
-     "level": "big",
-     "why": "27 min \u00b7 14.9 pts a game = 15% of CHA's points"
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "22 min \u00b7 12.9 pts a game = 12% of BKN's points"
     },
-    "player": "Grayson Allen",
-    "reason": "Concussion Protocol",
+    "player": "Nolan Traore",
+    "reason": "Right Hamstring Strain",
     "sport": "NBA",
     "starter": false,
-    "status": "Questionable",
-    "team": "CHA",
+    "status": "Out",
+    "team": "BKN",
     "tip": "6:00 PM",
     "tip_sort": "11281800"
    },
-   "doc_id": "nba-cha-grayson-allen"
+   "doc_id": "nba-bkn-nolan-traore"
   },
   {
    "collection": "injuries",
@@ -290,13 +287,36 @@
     "away": "BKN",
     "home": "CHA",
     "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "18 min \u00b7 4.5 pts a game = 4% of CHA's points"
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "17 min \u00b7 9.5 pts a game = 9% of BKN's points"
     },
-    "player": "Ryan Kalkbrenner",
-    "reason": "Left Hip Soreness/Tightness",
+    "player": "Moritz Wagner",
+    "reason": "Left Knee Injury Management",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "BKN",
+    "tip": "6:00 PM",
+    "tip_sort": "11281800"
+   },
+   "doc_id": "nba-bkn-moritz-wagner"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BKN",
+    "home": "CHA",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "27 min \u00b7 14.9 pts a game = 15% of CHA's points"
+    },
+    "note": "Upgraded from questionable",
+    "player": "Grayson Allen",
+    "reason": "Concussion Protocol",
     "sport": "NBA",
     "starter": false,
     "status": "Probable",
@@ -304,7 +324,7 @@
     "tip": "6:00 PM",
     "tip_sort": "11281800"
    },
-   "doc_id": "nba-cha-ryan-kalkbrenner"
+   "doc_id": "nba-cha-grayson-allen"
   },
   {
    "collection": "injuries",
@@ -371,6 +391,28 @@
     "tip_sort": "11282000"
    },
    "doc_id": "nba-chi-noa-essengue"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "IND",
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "29 min \u00b7 10.4 pts a game = 9% of CHI's points"
+    },
+    "player": "Josh Giddey",
+    "reason": "Right Ankle Soreness",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "CHI",
+    "tip": "8:00 PM",
+    "tip_sort": "11282000"
+   },
+   "doc_id": "nba-chi-josh-giddey"
   },
   {
    "collection": "injuries",
@@ -603,11 +645,12 @@
      "level": "minor",
      "why": "13 min \u00b7 4.3 pts a game = 4% of HOU's points"
     },
+    "note": "Downgraded from questionable",
     "player": "Steven Adams",
     "reason": "Right Patellofemoral Pain",
     "sport": "NBA",
     "starter": false,
-    "status": "Questionable",
+    "status": "Out",
     "team": "HOU",
     "tip": "8:30 PM",
     "tip_sort": "11282030"
@@ -615,6 +658,6 @@
    "doc_id": "nba-hou-steven-adams"
   }
  ],
- "generated_at": "2026-11-28T10:15:16Z",
- "source": "NBA official injury report (Injury-Report_2026-11-28_05_15AM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
+ "generated_at": "2026-11-28T18:52:05Z",
+ "source": "NBA official injury report (Injury-Report_2026-11-28_01_45PM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
 }

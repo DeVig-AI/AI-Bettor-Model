@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sat Nov 28 \u00b7 5:15 AM ET",
+    "as_of": "Sat Nov 28 \u00b7 1:52 PM ET",
     "date": "2026-11-28",
     "sport": "EPL"
    },
@@ -323,28 +323,6 @@
     "away": "ARS",
     "home": "BRE",
     "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "Started 0 of BRE's 11 league matches"
-    },
-    "player": "Josh Dasilva",
-    "reason": "Lack of match fitness - Expected back 5 Dec",
-    "sport": "EPL",
-    "starter": false,
-    "status": "Out",
-    "team": "BRE",
-    "tip": "Wed 3:15 PM",
-    "tip_sort": "1202-1515"
-   },
-   "doc_id": "epl-bre-josh-dasilva"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "ARS",
-    "home": "BRE",
-    "impact": {
      "bars": 3,
      "label": "Big",
      "level": "big",
@@ -382,6 +360,28 @@
     "tip_sort": "1202-1515"
    },
    "doc_id": "epl-bre-kaye-furo"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "ARS",
+    "home": "BRE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Started 2 of BRE's 11 league matches \u00b7 a goal or assist on 2 of their 20 goals (10%)"
+    },
+    "player": "Callum Wilson",
+    "reason": "Ankle injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": false,
+    "status": "75% to play",
+    "team": "BRE",
+    "tip": "Wed 3:15 PM",
+    "tip_sort": "1202-1515"
+   },
+   "doc_id": "epl-bre-callum-wilson"
   },
   {
    "collection": "injuries",
@@ -734,28 +734,6 @@
     "tip_sort": "1201-1500"
    },
    "doc_id": "epl-cov-aurele-amenda"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "IPS",
-    "home": "COV",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "Started 5 of COV's 11 league matches"
-    },
-    "player": "Ephron Mason-Clark",
-    "reason": "Knee injury - 75% chance of playing",
-    "sport": "EPL",
-    "starter": false,
-    "status": "75% to play",
-    "team": "COV",
-    "tip": "Tue 3:00 PM",
-    "tip_sort": "1201-1500"
-   },
-   "doc_id": "epl-cov-ephron-mason-clark"
   },
   {
    "collection": "injuries",
@@ -1225,6 +1203,28 @@
     "away": "LEE",
     "home": "MNC",
     "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 12 of LEE's 11 league matches \u00b7 a goal or assist on 3 of their 14 goals (21%)"
+    },
+    "player": "Jayden Bogle",
+    "reason": "Suspended until 5 Dec",
+    "sport": "EPL",
+    "starter": true,
+    "status": "Suspended",
+    "team": "LEE",
+    "tip": "Wed 2:30 PM",
+    "tip_sort": "1202-1430"
+   },
+   "doc_id": "epl-lee-jayden-bogle"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LEE",
+    "home": "MNC",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -1438,28 +1438,6 @@
     "tip_sort": "1202-1515"
    },
    "doc_id": "epl-man-carlos-baleba"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MAN",
-    "home": "NEW",
-    "impact": {
-     "bars": 3,
-     "label": "Big",
-     "level": "big",
-     "why": "Started 10 of MAN's 11 league matches \u00b7 a goal or assist on 6 of their 14 goals (43%)"
-    },
-    "player": "Bruno Fernandes",
-    "reason": "Illness - 75% chance of playing",
-    "sport": "EPL",
-    "starter": true,
-    "status": "75% to play",
-    "team": "MAN",
-    "tip": "Wed 3:15 PM",
-    "tip_sort": "1202-1515"
-   },
-   "doc_id": "epl-man-bruno-fernandes"
   },
   {
    "collection": "injuries",
@@ -1924,6 +1902,6 @@
    "doc_id": "epl-sun-dayann-methalie"
   }
  ],
- "generated_at": "2026-11-28T10:15:18Z",
+ "generated_at": "2026-11-28T18:52:09Z",
  "source": "Fantasy Premier League player status; role scale from its starts and goals (tools/injuries_export.py)"
 }
