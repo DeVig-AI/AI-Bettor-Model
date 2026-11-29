@@ -2729,16 +2729,16 @@
   "2026_12_CAR_TB": {
    "away": "CAR",
    "home": "TB",
-   "home_wp": 0.5305,
+   "home_wp": 0.5482,
    "injuries": {
-    "d_out": -1.0,
+    "d_out": -2.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.5131,
     "home_field": 0.5484,
-    "who_is_out": 0.5305
+    "who_is_out": 0.5482
    },
    "teams": {
     "away": {
@@ -3105,16 +3105,16 @@
   "2026_12_NYG_IND": {
    "away": "NYG",
    "home": "IND",
-   "home_wp": 0.2518,
+   "home_wp": 0.2594,
    "injuries": {
     "d_out": -1.0,
-    "d_q": 0.0,
+    "d_q": -1.0,
     "d_qb": 1.0
    },
    "steps": {
     "form": 0.3644,
     "home_field": 0.5484,
-    "who_is_out": 0.2518
+    "who_is_out": 0.2594
    },
    "teams": {
     "away": {
@@ -3385,7 +3385,7 @@
    }
   }
  },
- "generated_at": "2026-11-28T23:59:56Z",
+ "generated_at": "2026-11-29T07:56:43Z",
  "how": "steps: the home team's chance from home field alone, then with both teams' form (last 6 and 12 games, rest), then with who is out (= home_wp). Exact for the model's logistic regression.",
  "max_gap_vs_upcoming": 0.0139,
  "model": "NFL_MODEL_2_0",
