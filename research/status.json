@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:26:41Z",
+ "updated_at": "2026-11-29T11:06:14Z",
  "scope": "NFL",
  "effect_name": "Edge beyond the closing line",
  "effect_unit": "pts",
@@ -3809,6 +3809,35 @@
  "runs": [
   {
    "kind": "search",
+   "name": "Search round 1000",
+   "started_at": "2026-11-29T11:05:39Z",
+   "finished_at": "2026-11-29T11:05:39Z",
+   "duration_s": null,
+   "run_number": null,
+   "run_url": "https://github.com/DeVig-AI/AI-Bettor-Model/actions/runs/46254872541",
+   "summary": "1,997 models scored → 485 consistent → 18 strong (t ≥ 2.5) → 0 sent to confirmation",
+   "funnel": [
+    {
+     "label": "models scored",
+     "count": 1997
+    },
+    {
+     "label": "consistent",
+     "count": 485
+    },
+    {
+     "label": "strong (t ≥ 2.5)",
+     "count": 18
+    },
+    {
+     "label": "sent to confirmation",
+     "count": 0
+    }
+   ],
+   "steps": []
+  },
+  {
+   "kind": "search",
    "name": "Search round 999",
    "started_at": "2026-11-29T02:41:48Z",
    "finished_at": "2026-11-29T02:41:48Z",
@@ -4067,40 +4096,11 @@
     }
    ],
    "steps": []
-  },
-  {
-   "kind": "search",
-   "name": "Search round 990",
-   "started_at": "2026-11-26T01:13:47Z",
-   "finished_at": "2026-11-26T01:13:47Z",
-   "duration_s": null,
-   "run_number": null,
-   "run_url": "https://github.com/DeVig-AI/AI-Bettor-Model/actions/runs/45733781153",
-   "summary": "1,998 models scored → 499 consistent → 19 strong (t ≥ 2.5) → 0 sent to confirmation",
-   "funnel": [
-    {
-     "label": "models scored",
-     "count": 1998
-    },
-    {
-     "label": "consistent",
-     "count": 499
-    },
-    {
-     "label": "strong (t ≥ 2.5)",
-     "count": 19
-    },
-    {
-     "label": "sent to confirmation",
-     "count": 0
-    }
-   ],
-   "steps": []
   }
  ],
  "by_sport": {
   "CFB": {
-   "updated_at": "2026-11-29T03:29:44Z",
+   "updated_at": "2026-11-29T11:12:30Z",
    "scope": "CFB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -6082,7 +6082,7 @@
    ]
   },
   "NBA": {
-   "updated_at": "2026-11-29T03:30:13Z",
+   "updated_at": "2026-11-29T11:13:22Z",
    "scope": "NBA",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -6775,7 +6775,7 @@
    ]
   },
   "NHL": {
-   "updated_at": "2026-11-29T03:30:27Z",
+   "updated_at": "2026-11-29T11:13:45Z",
    "scope": "NHL",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -7321,7 +7321,7 @@
    ]
   },
   "MLB": {
-   "updated_at": "2026-11-29T03:30:38Z",
+   "updated_at": "2026-11-29T11:14:04Z",
    "scope": "MLB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -7724,7 +7724,7 @@
    ]
   },
   "CBB": {
-   "updated_at": "2026-11-29T03:30:38Z",
+   "updated_at": "2026-11-29T11:14:05Z",
    "scope": "CBB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -8051,7 +8051,7 @@
    ]
   },
   "SOCCER": {
-   "updated_at": "2026-11-29T03:26:39Z",
+   "updated_at": "2026-11-29T11:14:07Z",
    "scope": "SOCCER",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
