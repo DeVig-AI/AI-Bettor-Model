@@ -4,7 +4,7 @@
  "version": "v0",
  "kind": "spread",
  "tested": false,
- "updated": "2026-11-28T21:02:31+00:00",
+ "updated": "2026-11-29T02:16:28+00:00",
  "live_since": "2026-11-04",
  "tests": [],
  "picks": [
@@ -18,8 +18,8 @@
    "home_id": "249",
    "away_id": "5",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "L",
+   "final": "UAB 8, UNT 23",
    "type": "total",
    "pick": "OVER",
    "line": 45.5,
@@ -40,8 +40,8 @@
    "home_id": "26",
    "away_id": "30",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "USC 45, UCLA 10",
    "type": "side",
    "pick": "USC",
    "line": -5.5,
@@ -62,8 +62,8 @@
    "home_id": "24",
    "away_id": "2567",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "L",
+   "final": "SMU 34, STAN 35",
    "type": "side",
    "pick": "SMU",
    "line": -7.5,
@@ -84,8 +84,8 @@
    "home_id": "242",
    "away_id": "349",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "ARMY 35, RICE 17",
    "type": "total",
    "pick": "OVER",
    "line": 46.5,
@@ -106,8 +106,8 @@
    "home_id": "256",
    "away_id": "324",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "CCU 10, JMU 66",
    "type": "side",
    "pick": "JMU",
    "line": -17.5,
@@ -131,8 +131,8 @@
    "home_id": "98",
    "away_id": "338",
    "book": "Draft Kings",
-   "result": null,
-   "final": null,
+   "result": "L",
+   "final": "KENN 35, WKU 31",
    "type": "side",
    "pick": "WKU",
    "line": 3.5,
@@ -744,12 +744,32 @@
    "id": "401869532",
    "date": "2026-12-05",
    "start": "2026-12-06T01:00Z",
-   "game": "TBD @ UTSA",
+   "game": "UNT @ UTSA",
    "home": "UTSA",
-   "away": "TBD",
+   "away": "UNT",
    "home_id": "2636",
-   "away_id": "-2",
-   "note": "Waits until both teams have played 3 games"
+   "away_id": "249",
+   "note": null,
+   "side": {
+    "lean": "UTSA",
+    "score": 0.5,
+    "capped": false,
+    "why_for": [
+     "Line tell: the line rates UTSA 7.3 points better than results so far"
+    ],
+    "why_opp": [
+     "UNT: Coming off a bye week, rested and with extra time to prepare"
+    ]
+   },
+   "total": {
+    "lean": "OVER",
+    "line": 53.5,
+    "score": 1.5,
+    "why_for": [
+     "Pace: their games average 65 points, the total is 53.5"
+    ],
+    "why_opp": []
+   }
   },
   {
    "id": "401869534",
@@ -784,14 +804,15 @@
    "away_id": "154",
    "note": null,
    "side": {
-    "lean": null,
-    "score": 0.0,
+    "lean": "MIA",
+    "score": 1.5,
     "capped": false,
     "why_for": [
-     "Coming off a bye week, rested and with extra time to prepare"
+     "Coming off a bye week, rested and with extra time to prepare",
+     "Line tell: the line rates MIA 5.7 points better than results so far"
     ],
     "why_opp": [
-     "MIA: Coming off a bye week, rested and with extra time to prepare"
+     "WAKE: Coming off a bye week, rested and with extra time to prepare"
     ]
    },
    "total": {
@@ -857,10 +878,10 @@
    },
    "total": {
     "lean": "UNDER",
-    "line": 59.5,
+    "line": 60.5,
     "score": 1.0,
     "why_for": [
-     "Fade the inflated total: 56.5 to 59.5"
+     "Fade the inflated total: 56.5 to 60.5"
     ],
     "why_opp": []
    }
@@ -888,7 +909,7 @@
    },
    "total": {
     "lean": null,
-    "line": 58.5,
+    "line": 57.5,
     "score": 0.0,
     "why_for": [],
     "why_opp": []
@@ -903,18 +924,54 @@
    "away": "JXST",
    "home_id": "2335",
    "away_id": "55",
-   "note": "No line posted yet"
+   "note": null,
+   "side": {
+    "lean": null,
+    "score": 0.0,
+    "capped": false,
+    "why_for": [
+     "Coming off a bye week, rested and with extra time to prepare"
+    ],
+    "why_opp": [
+     "LIB: Coming off a bye week, rested and with extra time to prepare"
+    ]
+   },
+   "total": {
+    "lean": null,
+    "line": 52.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401869546",
    "date": "2026-12-04",
    "start": "2026-12-05T00:00Z",
-   "game": "Louisiana Tech @ TBD",
-   "home": "TBD",
-   "away": "Louisiana Tech",
-   "home_id": "-1",
-   "away_id": "-2",
-   "note": "Waits until both teams have played 3 games"
+   "game": "LT @ GASO",
+   "home": "GASO",
+   "away": "LT",
+   "home_id": "290",
+   "away_id": "2348",
+   "note": null,
+   "side": {
+    "lean": null,
+    "score": 0.0,
+    "capped": false,
+    "why_for": [
+     "Coming off a bye week, rested and with extra time to prepare"
+    ],
+    "why_opp": [
+     "GASO: Coming off a bye week, rested and with extra time to prepare"
+    ]
+   },
+   "total": {
+    "lean": null,
+    "line": 50.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401864547",
