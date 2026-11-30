@@ -3,303 +3,6 @@
   {
    "collection": "slate",
    "data": {
-    "away_team": "DET",
-    "export_hash": "7d96e3d151741350ad2e7e8324b1ac745035282a288180424904ea6613b7e389",
-    "game_date": "2026-11-25",
-    "game_id": "401909314",
-    "home_team": "ORL",
-    "kickoff_time": "2026-11-25T00:00:00Z",
-    "market": {
-     "book": "Kalshi",
-     "moneyline_away": -131,
-     "moneyline_home": 110
-    },
-    "model": {
-     "available": true,
-     "note": "Locked pregame by the tracker (NBA_MODEL_C_INJ_V1_LIVE): points scored/allowed over the last 10 games, rest days and back-to-backs, plus the official injury report (minutes of players listed out, doubtful or questionable). Odds from Kalshi.",
-     "source_snapshot_time": "2026-11-24T20:00:31.688385+00:00",
-     "status": "locked",
-     "tiers": {
-      "from": "walk-forward test games 2023-24 .. 2025-26 (research/injuries/nba_modelc_plus_injuries_v1.py)",
-      "games": 3693,
-      "top25": 0.7159,
-      "top50": 0.6297
-     },
-     "winner_prob": 0.5490830123983054,
-     "winner_side": "ORL"
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
-   },
-   "doc_id": "401909314"
-  },
-  {
-   "collection": "decisions",
-   "data": {
-    "away_team": "DET",
-    "decision": {
-     "action": "PASS",
-     "bar": 0.6297,
-     "prob": 0.5490830123983054,
-     "side": null,
-     "tier": null
-    },
-    "export_hash": "1a29c00365b0ebc6c3da065e53cf0c8a2c2d5b26e3633247ef369712ad94c992",
-    "game_date": "2026-11-25",
-    "game_id": "401909314",
-    "home_team": "ORL",
-    "inputs": {
-     "away": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.085,
-      "minutes_q_pct": 0.004,
-      "papg_last10": 112.6,
-      "ppg_last10": 115.5,
-      "rest_days": 2.0,
-      "top_player_out": false,
-      "winpct_last10": 0.5
-     },
-     "home": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.001,
-      "minutes_q_pct": 0.0,
-      "papg_last10": 110.6,
-      "ppg_last10": 109.4,
-      "rest_days": 1.0,
-      "top_player_out": false,
-      "winpct_last10": 0.5
-     },
-     "market_book": "Kalshi",
-     "market_prob_home_at_lock": 0.4569,
-     "model_version": "NBA_MODEL_C_INJ_V1_LIVE"
-    },
-    "kickoff_time": "2026-11-25T00:00:00Z",
-    "locked_at": "2026-11-24T20:00:31.688385+00:00",
-    "market_snapshot": {
-     "moneyline_away": -131,
-     "moneyline_home": 110
-    },
-    "outcome": {
-     "away_score": 104,
-     "decision_correct": null,
-     "graded_source": "ESPN final score via the GitHub Actions grader",
-     "home_score": 86,
-     "resolved": true,
-     "spread_correct": null,
-     "spread_decision_correct": null,
-     "teaser_correct": null
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "spread_read": null,
-    "teaser_signal": null
-   },
-   "doc_id": "401909314"
-  },
-  {
-   "collection": "slate",
-   "data": {
-    "away_team": "BOS",
-    "export_hash": "0c68b39cfad9fac0391f6a9563c1aba8394e912cb090c78c621226bc26d13cbc",
-    "game_date": "2026-11-25",
-    "game_id": "401909315",
-    "home_team": "WAS",
-    "kickoff_time": "2026-11-25T01:00:00Z",
-    "market": {
-     "book": "Kalshi",
-     "moneyline_away": -404,
-     "moneyline_home": 331
-    },
-    "model": {
-     "available": true,
-     "note": "Locked pregame by the tracker (NBA_MODEL_C_INJ_V1_LIVE): points scored/allowed over the last 10 games, rest days and back-to-backs, plus the official injury report (minutes of players listed out, doubtful or questionable). Odds from Kalshi.",
-     "source_snapshot_time": "2026-11-24T20:00:31.688385+00:00",
-     "status": "locked",
-     "tiers": {
-      "from": "walk-forward test games 2023-24 .. 2025-26 (research/injuries/nba_modelc_plus_injuries_v1.py)",
-      "games": 3693,
-      "top25": 0.7159,
-      "top50": 0.6297
-     },
-     "winner_prob": 0.7447341972531061,
-     "winner_side": "BOS"
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
-   },
-   "doc_id": "401909315"
-  },
-  {
-   "collection": "decisions",
-   "data": {
-    "away_team": "BOS",
-    "decision": {
-     "action": "ML",
-     "bar": 0.6297,
-     "prob": 0.7447341972531061,
-     "side": "BOS",
-     "tier": "top25"
-    },
-    "export_hash": "22160c22473ddd7b4b5d6d793386784f4596ec857be49db416af577693fd82bb",
-    "game_date": "2026-11-25",
-    "game_id": "401909315",
-    "home_team": "WAS",
-    "inputs": {
-     "away": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.054,
-      "minutes_q_pct": 0.0,
-      "papg_last10": 97.2,
-      "ppg_last10": 108.6,
-      "rest_days": 1.0,
-      "top_player_out": false,
-      "winpct_last10": 0.6
-     },
-     "home": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.0,
-      "minutes_q_pct": 0.016,
-      "papg_last10": 120.5,
-      "ppg_last10": 111.5,
-      "rest_days": 1.0,
-      "top_player_out": false,
-      "winpct_last10": 0.3
-     },
-     "market_book": "Kalshi",
-     "market_prob_home_at_lock": 0.2245,
-     "model_version": "NBA_MODEL_C_INJ_V1_LIVE"
-    },
-    "kickoff_time": "2026-11-25T01:00:00Z",
-    "locked_at": "2026-11-24T20:00:31.688385+00:00",
-    "market_snapshot": {
-     "moneyline_away": -404,
-     "moneyline_home": 331
-    },
-    "outcome": {
-     "away_score": 131,
-     "decision_correct": true,
-     "graded_source": "ESPN final score via the GitHub Actions grader",
-     "home_score": 116,
-     "resolved": true,
-     "spread_correct": null,
-     "spread_decision_correct": null,
-     "teaser_correct": null
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "spread_read": null,
-    "teaser_signal": null
-   },
-   "doc_id": "401909315"
-  },
-  {
-   "collection": "slate",
-   "data": {
-    "away_team": "DAL",
-    "export_hash": "765a80016dd64ed95f13c5e73f950dbaf118faaf9b0b515c62aaf260faa93e69",
-    "game_date": "2026-11-25",
-    "game_id": "401909316",
-    "home_team": "DEN",
-    "kickoff_time": "2026-11-25T03:00:00Z",
-    "market": {
-     "book": "Kalshi",
-     "moneyline_away": 228,
-     "moneyline_home": -276
-    },
-    "model": {
-     "available": true,
-     "note": "Locked pregame by the tracker (NBA_MODEL_C_INJ_V1_LIVE): points scored/allowed over the last 10 games, rest days and back-to-backs, plus the official injury report (minutes of players listed out, doubtful or questionable). Odds from Kalshi.",
-     "source_snapshot_time": "2026-11-24T20:00:31.688385+00:00",
-     "status": "locked",
-     "tiers": {
-      "from": "walk-forward test games 2023-24 .. 2025-26 (research/injuries/nba_modelc_plus_injuries_v1.py)",
-      "games": 3693,
-      "top25": 0.7159,
-      "top50": 0.6297
-     },
-     "winner_prob": 0.6640324390014601,
-     "winner_side": "DEN"
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
-   },
-   "doc_id": "401909316"
-  },
-  {
-   "collection": "decisions",
-   "data": {
-    "away_team": "DAL",
-    "decision": {
-     "action": "ML",
-     "bar": 0.6297,
-     "prob": 0.6640324390014601,
-     "side": "DEN",
-     "tier": "top50"
-    },
-    "export_hash": "939a8c60803e9773ed63ca3e96e09ecc79c6717ee0686acecfd8683251844607",
-    "game_date": "2026-11-25",
-    "game_id": "401909316",
-    "home_team": "DEN",
-    "inputs": {
-     "away": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.011,
-      "minutes_q_pct": 0.093,
-      "papg_last10": 112.6,
-      "ppg_last10": 112.5,
-      "rest_days": 1.0,
-      "top_player_out": false,
-      "winpct_last10": 0.6
-     },
-     "home": {
-      "back_to_back": false,
-      "injury_report": true,
-      "minutes_out_pct": 0.0,
-      "minutes_q_pct": 0.0,
-      "papg_last10": 115.2,
-      "ppg_last10": 118.5,
-      "rest_days": 1.0,
-      "top_player_out": false,
-      "winpct_last10": 0.7
-     },
-     "market_book": "Kalshi",
-     "market_prob_home_at_lock": 0.7069,
-     "model_version": "NBA_MODEL_C_INJ_V1_LIVE"
-    },
-    "kickoff_time": "2026-11-25T03:00:00Z",
-    "locked_at": "2026-11-24T20:00:31.688385+00:00",
-    "market_snapshot": {
-     "moneyline_away": 228,
-     "moneyline_home": -276
-    },
-    "outcome": {
-     "away_score": 120,
-     "decision_correct": false,
-     "graded_source": "ESPN final score via the GitHub Actions grader",
-     "home_score": 101,
-     "resolved": true,
-     "spread_correct": null,
-     "spread_decision_correct": null,
-     "teaser_correct": null
-    },
-    "season": 2027,
-    "sport": "NBA",
-    "spread_read": null,
-    "teaser_signal": null
-   },
-   "doc_id": "401909316"
-  },
-  {
-   "collection": "slate",
-   "data": {
     "away_team": "MIA",
     "export_hash": "3369a3ea50ab17085fb79365ad983221a061708504fc018abac51ed484fdce3f",
     "game_date": "2026-11-25",
@@ -327,7 +30,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909317"
   },
@@ -426,7 +129,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909318"
   },
@@ -525,7 +228,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909319"
   },
@@ -624,7 +327,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909320"
   },
@@ -723,7 +426,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909322"
   },
@@ -822,7 +525,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909321"
   },
@@ -921,7 +624,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909323"
   },
@@ -1020,7 +723,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909324"
   },
@@ -1119,7 +822,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909325"
   },
@@ -1218,7 +921,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909326"
   },
@@ -1317,7 +1020,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909329"
   },
@@ -1416,7 +1119,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909327"
   },
@@ -1515,7 +1218,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909328"
   },
@@ -1614,7 +1317,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909330"
   },
@@ -1713,7 +1416,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909331"
   },
@@ -1812,7 +1515,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909332"
   },
@@ -1911,7 +1614,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909334"
   },
@@ -2010,7 +1713,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909336"
   },
@@ -2109,7 +1812,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909333"
   },
@@ -2208,7 +1911,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401909335"
   },
@@ -2307,7 +2010,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910046"
   },
@@ -2406,7 +2109,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910047"
   },
@@ -2505,7 +2208,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910048"
   },
@@ -2604,7 +2307,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910049"
   },
@@ -2703,7 +2406,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910050"
   },
@@ -2802,7 +2505,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910054"
   },
@@ -2901,7 +2604,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910052"
   },
@@ -3000,7 +2703,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910051"
   },
@@ -3099,7 +2802,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910053"
   },
@@ -3114,7 +2817,7 @@
      "side": "PHX",
      "tier": "top50"
     },
-    "export_hash": "c0fdbecddd5c23dad20ac1dd73e0a5271faf22d1070597a07d75b242d3fe8373",
+    "export_hash": "e0393e9f35e9ea179e70d8f0e9b35fe1c7b88d25993ccb7fb00fd5efaae715da",
     "game_date": "2026-11-29",
     "game_id": "401910053",
     "home_team": "UTA",
@@ -3152,10 +2855,11 @@
      "moneyline_home": 166
     },
     "outcome": {
-     "away_score": null,
-     "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "away_score": 105,
+     "decision_correct": false,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 112,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3197,7 +2901,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910056"
   },
@@ -3212,7 +2916,7 @@
      "side": null,
      "tier": null
     },
-    "export_hash": "a3d7657ddf6b9b565ef752161d01d6d5f6c87c89adf8d1d09ae877a8dcaa431c",
+    "export_hash": "6c48d56c15db8f4d7dc9eb5170728c72f1d690cc6e01de08023ea7d45001ef65",
     "game_date": "2026-11-29",
     "game_id": "401910056",
     "home_team": "NYK",
@@ -3250,10 +2954,11 @@
      "moneyline_home": -218
     },
     "outcome": {
-     "away_score": null,
+     "away_score": 132,
      "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 108,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3295,7 +3000,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910057"
   },
@@ -3310,7 +3015,7 @@
      "side": "DEN",
      "tier": "top50"
     },
-    "export_hash": "5f59fabc1338c701ecc838b19d25c1fe3a6d67767739ac0a6866cf61325f278e",
+    "export_hash": "ab5b9590d1275de3e915dd921e3b2448bdb975a6f85befb3b4b89671ef969d03",
     "game_date": "2026-11-29",
     "game_id": "401910057",
     "home_team": "TOR",
@@ -3348,10 +3053,11 @@
      "moneyline_home": 124
     },
     "outcome": {
-     "away_score": null,
-     "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "away_score": 105,
+     "decision_correct": false,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 118,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3393,7 +3099,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910058"
   },
@@ -3408,7 +3114,7 @@
      "side": "POR",
      "tier": "top25"
     },
-    "export_hash": "b2f0c21c19d4d17d990730dab332692e928b5ae31fc059a96bfe8fe14a9b7447",
+    "export_hash": "446d9fe719ae12ef2593a2159f6f2c5ae43b7dd66cb11e5513d3b41a256953ab",
     "game_date": "2026-11-29",
     "game_id": "401910058",
     "home_team": "POR",
@@ -3446,10 +3152,11 @@
      "moneyline_home": -430
     },
     "outcome": {
-     "away_score": null,
-     "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "away_score": 109,
+     "decision_correct": true,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 112,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3491,7 +3198,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910055"
   },
@@ -3506,7 +3213,7 @@
      "side": null,
      "tier": null
     },
-    "export_hash": "aba6bdc44efb722fca5237c699dedefbf71de27cbbac6005ff53d86adb7dbaf0",
+    "export_hash": "e8fa16d5737604e5fa5c3ae2362707d4e1c0138d5ec8f321b037b9cad162be4b",
     "game_date": "2026-11-29",
     "game_id": "401910055",
     "home_team": "DET",
@@ -3544,10 +3251,11 @@
      "moneyline_home": -199
     },
     "outcome": {
-     "away_score": null,
+     "away_score": 108,
      "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 101,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3589,7 +3297,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910059"
   },
@@ -3604,7 +3312,7 @@
      "side": null,
      "tier": null
     },
-    "export_hash": "69ec4af6f970b697a39c80698b949614f1c229bce615783056f745e95c987675",
+    "export_hash": "649fa0c8625e9f1a26e26b13dc8dc6f592095e4aaef872172f88fda340e5fcf4",
     "game_date": "2026-11-30",
     "game_id": "401910059",
     "home_team": "GSW",
@@ -3642,10 +3350,11 @@
      "moneyline_home": -154
     },
     "outcome": {
-     "away_score": null,
+     "away_score": 103,
      "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 105,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3687,7 +3396,7 @@
     },
     "season": 2027,
     "sport": "NBA",
-    "synced_at": "2026-11-29T23:47:07.612215Z"
+    "synced_at": "2026-11-30T06:49:21.288020Z"
    },
    "doc_id": "401910060"
   },
@@ -3702,7 +3411,7 @@
      "side": "MIN",
      "tier": "top50"
     },
-    "export_hash": "9be32829ad5a1d90a32d0c453cc986340efb76387f136a96cf049f8982900d11",
+    "export_hash": "0a5775a8a166f2605e950e928a6c6f027c89e73c34eb0e2ed5bb48e094443ddf",
     "game_date": "2026-11-30",
     "game_id": "401910060",
     "home_team": "SAC",
@@ -3740,10 +3449,11 @@
      "moneyline_home": 280
     },
     "outcome": {
-     "away_score": null,
-     "decision_correct": null,
-     "home_score": null,
-     "resolved": false,
+     "away_score": 116,
+     "decision_correct": true,
+     "graded_source": "ESPN final score via the GitHub Actions grader",
+     "home_score": 98,
+     "resolved": true,
      "spread_correct": null,
      "spread_decision_correct": null,
      "teaser_correct": null
@@ -3756,7 +3466,7 @@
    "doc_id": "401910060"
   }
  ],
- "generated_at": "2026-11-29T23:47:07.612215Z",
- "n_docs": 76,
+ "generated_at": "2026-11-30T06:49:21.288020Z",
+ "n_docs": 70,
  "sport": "NBA"
 }
