@@ -1,20 +1,20 @@
 {
  "check": {
-  "accuracy": 0.575,
+  "accuracy": 0.576,
   "bands": [
    {
     "hi": 0.4,
     "lo": 0,
-    "n": 104,
-    "said": 0.374,
-    "won": 0.317
+    "n": 105,
+    "said": 0.375,
+    "won": 0.324
    },
    {
     "hi": 0.5,
     "lo": 0.4,
-    "n": 965,
+    "n": 964,
     "said": 0.464,
-    "won": 0.439
+    "won": 0.438
    },
    {
     "hi": 0.6,
@@ -26,7 +26,7 @@
    {
     "hi": 0.7,
     "lo": 0.6,
-    "n": 984,
+    "n": 986,
     "said": 0.635,
     "won": 0.661
    },
@@ -38,30 +38,15 @@
     "won": 0.877
    }
   ],
-  "games": 4363,
-  "home_rate_log_loss": 0.69,
-  "log_loss": 0.6724,
+  "games": 4365,
+  "home_rate_log_loss": 0.6899,
+  "log_loss": 0.6723,
   "seasons_from": "2023-24"
  },
  "data_from": "2022-23 season",
- "data_through": "2026-11-28",
- "finals_used": 6019,
+ "data_through": "2026-11-29",
+ "finals_used": 6021,
  "games": [
-  {
-   "away": "VAN",
-   "away_name": "Vancouver Canucks",
-   "date": "2026-11-29",
-   "game_id": "2026020429",
-   "home": "BOS",
-   "home_name": "Boston Bruins",
-   "home_wp": 0.6749,
-   "kickoff": "2026-11-29T22:00:00Z",
-   "parts": {
-    "b2b": 0,
-    "elo": 1.2039,
-    "sh": 0.0
-   }
-  },
   {
    "away": "OTT",
    "away_name": "Ottawa Senators",
@@ -84,12 +69,12 @@
    "game_id": "2026020431",
    "home": "NYR",
    "home_name": "New York Rangers",
-   "home_wp": 0.3965,
+   "home_wp": 0.4012,
    "kickoff": "2026-12-01T00:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": -0.5946,
-    "sh": -0.2011
+    "sh": -0.1637
    }
   },
   {
@@ -99,12 +84,12 @@
    "game_id": "2026020432",
    "home": "PIT",
    "home_name": "Pittsburgh Penguins",
-   "home_wp": 0.5543,
+   "home_wp": 0.5493,
    "kickoff": "2026-12-01T00:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": 0.287,
-    "sh": 0.0389
+    "sh": 0.0
    }
   },
   {
@@ -129,11 +114,11 @@
    "game_id": "2026020434",
    "home": "WPG",
    "home_name": "Winnipeg Jets",
-   "home_wp": 0.6312,
+   "home_wp": 0.6656,
    "kickoff": "2026-12-01T00:30:00Z",
    "parts": {
-    "b2b": 0,
-    "elo": 0.8712,
+    "b2b": -1,
+    "elo": 0.8509,
     "sh": 0.0
    }
   },
@@ -189,11 +174,11 @@
    "game_id": "2026020439",
    "home": "WSH",
    "home_name": "Washington Capitals",
-   "home_wp": 0.6707,
+   "home_wp": 0.6716,
    "kickoff": "2026-12-02T00:00:00Z",
    "parts": {
     "b2b": 0,
-    "elo": 1.1651,
+    "elo": 1.1719,
     "sh": 0.0065
    }
   },
@@ -219,11 +204,11 @@
    "game_id": "2026020440",
    "home": "BOS",
    "home_name": "Boston Bruins",
-   "home_wp": 0.4776,
+   "home_wp": 0.4786,
    "kickoff": "2026-12-02T01:00:00Z",
    "parts": {
     "b2b": 0,
-    "elo": -0.2134,
+    "elo": -0.2066,
     "sh": 0.0065
    }
   },
@@ -264,11 +249,11 @@
    "game_id": "2026020443",
    "home": "ANA",
    "home_name": "Anaheim Ducks",
-   "home_wp": 0.4435,
+   "home_wp": 0.4464,
    "kickoff": "2026-12-02T03:00:00Z",
    "parts": {
     "b2b": 0,
-    "elo": -0.4438,
+    "elo": -0.4235,
     "sh": 0.0
    }
   },
@@ -286,9 +271,39 @@
     "elo": -0.1704,
     "sh": 0.0
    }
+  },
+  {
+   "away": "TBL",
+   "away_name": "Tampa Bay Lightning",
+   "date": "2026-12-02",
+   "game_id": "2026020445",
+   "home": "MTL",
+   "home_name": "Montr\u00e9al Canadiens",
+   "home_wp": 0.5133,
+   "kickoff": "2026-12-03T00:30:00Z",
+   "parts": {
+    "b2b": 0,
+    "elo": 0.0385,
+    "sh": 0.0
+   }
+  },
+  {
+   "away": "PIT",
+   "away_name": "Pittsburgh Penguins",
+   "date": "2026-12-02",
+   "game_id": "2026020446",
+   "home": "STL",
+   "home_name": "St. Louis Blues",
+   "home_wp": 0.5768,
+   "kickoff": "2026-12-03T01:00:00Z",
+   "parts": {
+    "b2b": 0,
+    "elo": 0.4697,
+    "sh": 0.011
+   }
   }
  ],
- "generated_at": "2026-11-29T19:25:23Z",
+ "generated_at": "2026-11-30T02:00:22Z",
  "model": {
   "elo": {
    "carry": 0.85,
