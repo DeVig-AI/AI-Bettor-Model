@@ -3,11 +3,33 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Mon Nov 30 \u00b7 2:59 AM ET",
+    "as_of": "Mon Nov 30 \u00b7 4:16 PM ET",
     "date": "2026-11-30",
     "sport": "NHL"
    },
    "doc_id": "nhl-meta"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIN",
+    "home": "ANA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Goalie (DeVig has no goalie stats, so starter or backup isn't told apart)"
+    },
+    "player": "Laurent Brossoit",
+    "reason": "G",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Day-To-Day",
+    "team": "ANA",
+    "tip": "Tue 10:00 PM",
+    "tip_sort": "1201-2200"
+   },
+   "doc_id": "nhl-ana-laurent-brossoit"
   },
   {
    "collection": "injuries",
@@ -46,7 +68,7 @@
     "reason": "C",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "team": "BOS",
     "tip": "Tue 8:00 PM",
     "tip_sort": "1201-2000"
@@ -65,10 +87,10 @@
      "why": "20 min a game \u00b7 32 points in 25 games = 14% of BOS's points"
     },
     "player": "David Pastrnak",
-    "reason": "RW",
+    "reason": "RW \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
-    "status": "Out",
+    "status": "Injured Reserve",
     "team": "BOS",
     "tip": "Tue 8:00 PM",
     "tip_sort": "1201-2000"
@@ -86,11 +108,12 @@
      "level": "some",
      "why": "20 min a game \u00b7 23 points in 25 games = 10% of BUF's points"
     },
+    "note": "Downgraded from day-to-day",
     "player": "Zach Benson",
     "reason": "LW",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "BUF",
     "tip": "Tue 8:00 PM",
     "tip_sort": "1201-2000"
@@ -172,6 +195,28 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
+     "why": "17 min a game \u00b7 24 points in 26 games = 8% of CAR's points"
+    },
+    "player": "Logan Stankoven",
+    "reason": "C",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Day-To-Day",
+    "team": "CAR",
+    "tip": "Mon 7:00 PM",
+    "tip_sort": "1130-1900"
+   },
+   "doc_id": "nhl-car-logan-stankoven"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "home": "NYR",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
      "why": "16 min a game \u00b7 22 points in 23 games = 8% of CAR's points"
     },
     "note": "Upgraded from out",
@@ -197,11 +242,12 @@
      "level": "some",
      "why": "17 min a game \u00b7 14 points in 24 games = 8% of CHI's points"
     },
+    "note": "Upgraded from out",
     "player": "Tyler Bertuzzi",
     "reason": "LW",
     "sport": "NHL",
     "starter": true,
-    "status": "Out",
+    "status": "Day-To-Day",
     "team": "CHI",
     "tip": "Mon 7:30 PM",
     "tip_sort": "1130-1930"
@@ -219,11 +265,12 @@
      "level": "minor",
      "why": "13 min a game \u00b7 3 points in 19 games = 2% of CHI's points"
     },
+    "note": "Upgraded from out",
     "player": "Jordan Greenway",
     "reason": "LW",
     "sport": "NHL",
     "starter": false,
-    "status": "Out",
+    "status": "Day-To-Day",
     "team": "CHI",
     "tip": "Mon 7:30 PM",
     "tip_sort": "1130-1930"
@@ -352,12 +399,12 @@
      "level": "some",
      "why": "21 min a game \u00b7 7 points in 22 games = 4% of CBJ's points"
     },
-    "note": "Upgraded from out",
+    "note": "Downgraded from day-to-day",
     "player": "Denton Mateychuk",
     "reason": "D",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "CBJ",
     "tip": "Mon 7:00 PM",
     "tip_sort": "1130-1900"
@@ -397,12 +444,12 @@
      "level": "minor",
      "why": "17 min a game \u00b7 6 points in 16 games = 3% of DET's points"
     },
-    "note": "Upgraded from out",
+    "note": "Downgraded from day-to-day",
     "player": "William Wallinder",
     "reason": "D",
     "sport": "NHL",
     "starter": false,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "DET",
     "tip": "Tue 7:00 PM",
     "tip_sort": "1201-1900"
@@ -444,7 +491,7 @@
     },
     "note": "Upgraded from out",
     "player": "Colton Dach",
-    "reason": "C",
+    "reason": "C \u00b7 Undisclosed",
     "sport": "NHL",
     "starter": false,
     "status": "Day-To-Day",
@@ -554,7 +601,7 @@
      "why": "15 min a game \u00b7 12 points in 28 games = 4% of MIN's points"
     },
     "player": "Danila Yurov",
-    "reason": "RW \u00b7 Upper body",
+    "reason": "RW",
     "sport": "NHL",
     "starter": false,
     "status": "Out",
@@ -607,6 +654,28 @@
     "tip_sort": "1201-2200"
    },
    "doc_id": "nhl-min-quinn-hughes"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MTL",
+    "home": "UTA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No games for him in this season's stats"
+    },
+    "player": "Zack Bolduc",
+    "reason": "RW",
+    "sport": "NHL",
+    "starter": false,
+    "status": "Out",
+    "team": "MTL",
+    "tip": "Mon 9:30 PM",
+    "tip_sort": "1130-2130"
+   },
+   "doc_id": "nhl-mtl-zack-bolduc"
   },
   {
    "collection": "injuries",
@@ -745,29 +814,6 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "PHI",
-    "home": "TOR",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "16 min a game \u00b7 20 points in 27 games = 10% of PHI's points"
-    },
-    "note": "Upgraded from out",
-    "player": "Matvei Michkov",
-    "reason": "RW",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Day-To-Day",
-    "team": "PHI",
-    "tip": "Mon 7:30 PM",
-    "tip_sort": "1130-1930"
-   },
-   "doc_id": "nhl-phi-matvei-michkov"
-  },
-  {
-   "collection": "injuries",
-   "data": {
     "away": "CBJ",
     "home": "PIT",
     "impact": {
@@ -778,7 +824,7 @@
     },
     "note": "Upgraded from out",
     "player": "Rickard Rakell",
-    "reason": "RW",
+    "reason": "RW \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
     "status": "Day-To-Day",
@@ -801,7 +847,7 @@
     },
     "note": "Upgraded from out",
     "player": "Jacob Trouba",
-    "reason": "D",
+    "reason": "D \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
     "status": "Day-To-Day",
@@ -839,28 +885,6 @@
     "away": "DAL",
     "home": "SEA",
     "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "17 min a game \u00b7 7 points in 24 games = 4% of SEA's points"
-    },
-    "player": "Bobby McMann",
-    "reason": "C",
-    "sport": "NHL",
-    "starter": false,
-    "status": "Day-To-Day",
-    "team": "SEA",
-    "tip": "Tue 9:40 PM",
-    "tip_sort": "1201-2140"
-   },
-   "doc_id": "nhl-sea-bobby-mcmann"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "DAL",
-    "home": "SEA",
-    "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
@@ -870,7 +894,7 @@
     "reason": "C",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "team": "SEA",
     "tip": "Tue 9:40 PM",
     "tip_sort": "1201-2140"
@@ -1042,16 +1066,61 @@
      "level": "some",
      "why": "24 min a game \u00b7 26 points in 28 games = 10% of UTA's points"
     },
+    "note": "Downgraded from day-to-day",
     "player": "Mikhail Sergachev",
-    "reason": "D",
+    "reason": "D \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "UTA",
     "tip": "Mon 9:30 PM",
     "tip_sort": "1130-2130"
    },
    "doc_id": "nhl-uta-mikhail-sergachev"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MTL",
+    "home": "UTA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "10 min a game \u00b7 7 points in 23 games = 3% of UTA's points"
+    },
+    "player": "Daniil But",
+    "reason": "LW",
+    "sport": "NHL",
+    "starter": false,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "Mon 9:30 PM",
+    "tip_sort": "1130-2130"
+   },
+   "doc_id": "nhl-uta-daniil-but"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MTL",
+    "home": "UTA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "19 min a game \u00b7 31 points in 25 games = 12% of UTA's points"
+    },
+    "player": "Logan Cooley",
+    "reason": "C",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "Mon 9:30 PM",
+    "tip_sort": "1130-2130"
+   },
+   "doc_id": "nhl-uta-logan-cooley"
   },
   {
    "collection": "injuries",
@@ -1125,6 +1194,28 @@
     "away": "VAN",
     "home": "WSH",
     "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "18 min a game \u00b7 7 points in 15 games = 4% of VAN's points"
+    },
+    "player": "Filip Chytil",
+    "reason": "C",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "VAN",
+    "tip": "Tue 7:00 PM",
+    "tip_sort": "1201-1900"
+   },
+   "doc_id": "nhl-van-filip-chytil"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "VAN",
+    "home": "WSH",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -1140,28 +1231,6 @@
     "tip_sort": "1201-1900"
    },
    "doc_id": "nhl-van-elias-n-pettersson"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "VAN",
-    "home": "WSH",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "18 min a game \u00b7 7 points in 15 games = 4% of VAN's points"
-    },
-    "player": "Filip Chytil",
-    "reason": "C",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Out",
-    "team": "VAN",
-    "tip": "Tue 7:00 PM",
-    "tip_sort": "1201-1900"
-   },
-   "doc_id": "nhl-van-filip-chytil"
   },
   {
    "collection": "injuries",
@@ -1210,29 +1279,6 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "VGK",
-    "home": "LA",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "19 min a game \u00b7 23 points in 27 games = 9% of VGK's points"
-    },
-    "note": "Upgraded from out",
-    "player": "Mark Stone",
-    "reason": "RW",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Day-To-Day",
-    "team": "VGK",
-    "tip": "Tue 10:00 PM",
-    "tip_sort": "1201-2200"
-   },
-   "doc_id": "nhl-vgk-mark-stone"
-  },
-  {
-   "collection": "injuries",
-   "data": {
     "away": "VAN",
     "home": "WSH",
     "impact": {
@@ -1242,10 +1288,10 @@
      "why": "23 min a game \u00b7 16 points in 24 games = 7% of WSH's points"
     },
     "player": "Jakob Chychrun",
-    "reason": "D",
+    "reason": "D \u00b7 Upper body",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "team": "WSH",
     "tip": "Tue 7:00 PM",
     "tip_sort": "1201-1900"
@@ -1283,29 +1329,6 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "24 min a game \u00b7 11 points in 13 games = 5% of WPG's points"
-    },
-    "note": "Upgraded from out",
-    "player": "Josh Morrissey",
-    "reason": "D",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Day-To-Day",
-    "team": "WPG",
-    "tip": "Mon 7:30 PM",
-    "tip_sort": "1130-1930"
-   },
-   "doc_id": "nhl-wpg-josh-morrissey"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "CHI",
-    "home": "WPG",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
      "why": "19 min a game \u00b7 8 points in 20 games = 3% of WPG's points"
     },
     "player": "Dylan DeMelo",
@@ -1320,6 +1343,6 @@
    "doc_id": "nhl-wpg-dylan-demelo"
   }
  ],
- "generated_at": "2026-11-30T07:59:14Z",
+ "generated_at": "2026-11-30T21:16:55Z",
  "source": "ESPN injury feed; role scale from stats/nhl (tools/injuries_export.py)"
 }

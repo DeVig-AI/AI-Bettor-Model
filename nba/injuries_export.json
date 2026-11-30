@@ -3,19 +3,12 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Nov 30 \u00b7 2:45 AM ET report",
+    "as_of": "Nov 30 \u00b7 4:15 PM ET report",
     "date": "2026-11-30",
     "not_submitted": {
      "ATL@MIA": [
       "ATL",
       "MIA"
-     ],
-     "BOS@DAL": [
-      "BOS"
-     ],
-     "DEN@DET": [
-      "DEN",
-      "DET"
      ],
      "IND@CLE": [
       "IND",
@@ -25,9 +18,6 @@
       "LAC",
       "PHX"
      ],
-     "LAL@HOU": [
-      "LAL"
-     ],
      "MEM@PHI": [
       "MEM",
       "PHI"
@@ -36,16 +26,8 @@
       "MIN",
       "POR"
      ],
-     "NOP@SAC": [
-      "NOP",
-      "SAC"
-     ],
      "NYK@CHI": [
-      "NYK",
-      "CHI"
-     ],
-     "SAS@MIL": [
-      "SAS"
+      "NYK"
      ],
      "TOR@HOU": [
       "TOR",
@@ -56,10 +38,274 @@
       "GSW"
      ]
     },
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_45AM.pdf",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_15PM.pdf",
     "sport": "NBA"
    },
    "doc_id": "nba-meta"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "34 min \u00b7 14.2 pts a game = 12% of DEN's points"
+    },
+    "player": "Christian Braun",
+    "reason": "Illness",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "DEN",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-den-christian-braun"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "22 min \u00b7 9.8 pts a game = 8% of DEN's points"
+    },
+    "player": "DeMar DeRozan",
+    "reason": "Low Back Spasms",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "DEN",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-den-demar-derozan"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "29 min \u00b7 11.2 pts a game = 10% of DEN's points"
+    },
+    "player": "Aaron Gordon",
+    "reason": "Left Knee Injury Management",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "DEN",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-den-aaron-gordon"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "18 min \u00b7 3.8 pts a game = 3% of DEN's points"
+    },
+    "player": "Spencer Jones",
+    "reason": "Left Thumb Sprain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "DEN",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-den-spencer-jones"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "37 min \u00b7 26.4 pts a game = 23% of DEN's points"
+    },
+    "player": "Jamal Murray",
+    "reason": "Left Knee Injury Management",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "DEN",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-den-jamal-murray"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "35 min \u00b7 24.2 pts a game = 21% of DET's points"
+    },
+    "player": "Cade Cunningham",
+    "reason": "Right Knee Tendinopathy",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-cade-cunningham"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "28 min \u00b7 19.5 pts a game = 17% of DET's points (last season)"
+    },
+    "player": "Jalen Duren",
+    "reason": "Right Hamstring Strain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-jalen-duren"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "27 min \u00b7 10.0 pts a game = 9% of DET's points"
+    },
+    "player": "Kevin Huerter",
+    "reason": "Left Calf Contusion",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-kevin-huerter"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "4 min \u00b7 2.2 pts a game = 2% of DET's points"
+    },
+    "player": "Ebuka Okorie",
+    "reason": "Left Oblique Strain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-ebuka-okorie"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "7 min \u00b7 2.0 pts a game = 2% of DET's points"
+    },
+    "player": "Taurean Prince",
+    "reason": "Right Knee Arthroscopy",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-taurean-prince"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "26 min \u00b7 11.7 pts a game = 10% of DET's points"
+    },
+    "player": "Paul Reed",
+    "reason": "Right Wrist Sprain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-paul-reed"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DEN",
+    "home": "DET",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "31 min \u00b7 17.4 pts a game = 15% of DET's points"
+    },
+    "player": "Duncan Robinson",
+    "reason": "Left Quadriceps Strain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "DET",
+    "tip": "7:00 PM",
+    "tip_sort": "11301900"
+   },
+   "doc_id": "nba-det-duncan-robinson"
   },
   {
    "collection": "injuries",
@@ -180,10 +426,10 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "13 min \u00b7 4.3 pts a game = 4% of HOU's points"
+     "why": "6 min \u00b7 2.6 pts a game = 2% of HOU's points"
     },
-    "player": "Steven Adams",
-    "reason": "Right Patellofemoral Pain",
+    "player": "Isaiah Crawford",
+    "reason": "Left Knee Hyperextension",
     "sport": "NBA",
     "starter": false,
     "status": "Out",
@@ -191,7 +437,7 @@
     "tip": "7:30 PM",
     "tip_sort": "11301930"
    },
-   "doc_id": "nba-hou-steven-adams"
+   "doc_id": "nba-hou-isaiah-crawford"
   },
   {
    "collection": "injuries",
@@ -397,6 +643,50 @@
     "away": "BOS",
     "home": "DAL",
     "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "30 min \u00b7 19.6 pts a game = 18% of BOS's points"
+    },
+    "player": "Paul George",
+    "reason": "Rest",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "BOS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-bos-paul-george"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DAL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "18 min \u00b7 5.1 pts a game = 5% of BOS's points"
+    },
+    "player": "Mitchell Robinson",
+    "reason": "Illness",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "BOS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-bos-mitchell-robinson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DAL",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -446,11 +736,12 @@
      "level": "some",
      "why": "22 min \u00b7 8.9 pts a game = 8% of DAL's points"
     },
+    "note": "Upgraded from questionable",
     "player": "Daniel Gafford",
     "reason": "Right Shoulder Stinger",
     "sport": "NBA",
     "starter": false,
-    "status": "Questionable",
+    "status": "Probable",
     "team": "DAL",
     "tip": "8:00 PM",
     "tip_sort": "11302000"
@@ -529,13 +820,167 @@
     "away": "SAS",
     "home": "MIL",
     "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "31 min \u00b7 18.1 pts a game = 16% of SAS's points"
+    },
+    "player": "Dylan Harper",
+    "reason": "Left Hip External Rotator Injury Management",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "SAS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-sas-dylan-harper"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Tobias Harris",
+    "reason": "Left Calf Strain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "SAS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-sas-tobias-harris"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "24 min \u00b7 8.3 pts a game = 7% of SAS's points"
+    },
+    "player": "Keldon Johnson",
+    "reason": "Left Knee Soreness",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "SAS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-sas-keldon-johnson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Jayden Quaintance",
+    "reason": "Right Knee Surgery",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "SAS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-sas-jayden-quaintance"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "31 min \u00b7 30.4 pts a game = 26% of SAS's points"
+    },
+    "player": "Victor Wembanyama",
+    "reason": "Low Back Injury Management",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "SAS",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-sas-victor-wembanyama"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "18 min \u00b7 8.2 pts a game = 8% of MIL's points"
+    },
+    "player": "Kasparas Jakucionis",
+    "reason": "Left Ankle Tenosynovitis",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "MIL",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-mil-kasparas-jakucionis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "28 min \u00b7 14.4 pts a game = 13% of MIL's points"
+    },
+    "player": "Jaime Jaquez Jr.",
+    "reason": "Right Ankle Impingement",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Questionable",
+    "team": "MIL",
+    "tip": "8:00 PM",
+    "tip_sort": "11302000"
+   },
+   "doc_id": "nba-mil-jaime-jaquez"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAS",
+    "home": "MIL",
+    "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
      "why": "26 min \u00b7 7.9 pts a game = 7% of MIL's points"
     },
     "player": "Myles Turner",
-    "reason": "Right Knee Sprain",
+    "reason": "Right MCL Sprain",
     "sport": "NBA",
     "starter": true,
     "status": "Out",
@@ -544,8 +989,272 @@
     "tip_sort": "11302000"
    },
    "doc_id": "nba-mil-myles-turner"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "25 min \u00b7 6.7 pts a game = 6% of NOP's points"
+    },
+    "player": "Herbert Jones",
+    "reason": "Right Knee Tendinitis",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "NOP",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-nop-herbert-jones"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "15 min \u00b7 5.5 pts a game = 5% of NOP's points"
+    },
+    "player": "Bennedict Mathurin",
+    "reason": "Left Plantar Fasciitis",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Probable",
+    "team": "NOP",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-nop-bennedict-mathurin"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "24 min \u00b7 5.7 pts a game = 5% of NOP's points"
+    },
+    "player": "Yves Missi",
+    "reason": "Left Knee Soreness",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "NOP",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-nop-yves-missi"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "33 min \u00b7 15.9 pts a game = 14% of NOP's points"
+    },
+    "player": "Trey Murphy III",
+    "reason": "Bilateral Patellar Tendinopathy",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "NOP",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-nop-trey-murphy"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "31 min \u00b7 13.4 pts a game = 12% of NOP's points"
+    },
+    "player": "Dejounte Murray",
+    "reason": "Left Ankle Sprain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "NOP",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-nop-dejounte-murray"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "33 min \u00b7 20.3 pts a game = 19% of SAC's points"
+    },
+    "player": "Zach LaVine",
+    "reason": "Right Patellofemoral Pain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "SAC",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-sac-zach-lavine"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Maxime Raynaud",
+    "reason": "Right Patellar Subluxation",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "SAC",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-sac-maxime-raynaud"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NOP",
+    "home": "SAC",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Ben Simmons",
+    "reason": "Right Achilles Tendon Repair/Surgery",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "SAC",
+    "tip": "10:00 PM",
+    "tip_sort": "11302200"
+   },
+   "doc_id": "nba-sac-ben-simmons"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NYK",
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "29 min \u00b7 10.4 pts a game = 9% of CHI's points"
+    },
+    "player": "Josh Giddey",
+    "reason": "Right Ankle Soreness",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Probable",
+    "team": "CHI",
+    "tip": "Tue 8:00 PM",
+    "tip_sort": "12012000"
+   },
+   "doc_id": "nba-chi-josh-giddey"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NYK",
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "14 min \u00b7 5.4 pts a game = 5% of CHI's points"
+    },
+    "player": "Leonard Miller",
+    "reason": "Right Hamstring Tightness/Soreness",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "CHI",
+    "tip": "Tue 8:00 PM",
+    "tip_sort": "12012000"
+   },
+   "doc_id": "nba-chi-leonard-miller"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NYK",
+    "home": "CHI",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "30 min \u00b7 20.8 pts a game = 18% of CHI's points"
+    },
+    "player": "Norman Powell",
+    "reason": "Right Hamstring Strain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Tue 8:00 PM",
+    "tip_sort": "12012000"
+   },
+   "doc_id": "nba-chi-norman-powell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NYK",
+    "home": "CHI",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "31 min \u00b7 18.9 pts a game = 16% of CHI's points"
+    },
+    "player": "Caleb Wilson",
+    "reason": "Right Metacarpal Fracture",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Tue 8:00 PM",
+    "tip_sort": "12012000"
+   },
+   "doc_id": "nba-chi-caleb-wilson"
   }
  ],
- "generated_at": "2026-11-30T07:59:12Z",
- "source": "NBA official injury report (Injury-Report_2026-11-30_02_45AM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
+ "generated_at": "2026-11-30T21:16:52Z",
+ "source": "NBA official injury report (Injury-Report_2026-11-30_04_15PM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
 }
