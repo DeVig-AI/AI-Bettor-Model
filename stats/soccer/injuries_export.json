@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sun Nov 29 \u00b7 12:42 PM ET",
+    "as_of": "Sun Nov 29 \u00b7 7:00 PM ET",
     "date": "2026-11-29",
     "sport": "EPL"
    },
@@ -43,7 +43,7 @@
      "why": "Started 11 of ARS's 11 league matches \u00b7 a goal or assist on 5 of their 17 goals (29%)"
     },
     "player": "Declan Rice",
-    "reason": "Unspecified injury - 75% chance of playing",
+    "reason": "Leg injury - 75% chance of playing",
     "sport": "EPL",
     "starter": true,
     "status": "75% to play",
@@ -502,6 +502,28 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
+     "why": "Started 2 of BHA's 11 league matches"
+    },
+    "player": "Mats Wieffer",
+    "reason": "Ankle injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": false,
+    "status": "75% to play",
+    "team": "BHA",
+    "tip": "Wed 3:15 PM",
+    "tip_sort": "1202-1515"
+   },
+   "doc_id": "epl-bha-mats-wieffer"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BHA",
+    "home": "BOU",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
      "why": "Started 0 of BHA's 11 league matches"
     },
     "player": "Zadok Yohanna",
@@ -526,11 +548,12 @@
      "level": "minor",
      "why": "Started 0 of BHA's 11 league matches"
     },
+    "note": "Upgraded from out",
     "player": "Stefanos Tzimas",
-    "reason": "Knee injury - Unknown return date",
+    "reason": "Lack of match fitness - 25% chance of playing",
     "sport": "EPL",
     "starter": false,
-    "status": "Out",
+    "status": "Doubtful",
     "team": "BHA",
     "tip": "Wed 3:15 PM",
     "tip_sort": "1202-1515"
@@ -571,7 +594,7 @@
      "why": "Started 12 of BHA's 11 league matches \u00b7 a goal or assist on 3 of their 26 goals (12%)"
     },
     "player": "Luka Vu\u0161kovi\u0107",
-    "reason": "Unspecified injury - 75% chance of playing",
+    "reason": "Ankle injury - 75% chance of playing",
     "sport": "EPL",
     "starter": true,
     "status": "75% to play",
@@ -1065,6 +1088,28 @@
     "tip_sort": "1202-1430"
    },
    "doc_id": "epl-hul-charlie-hughes"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NFO",
+    "home": "HUL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 11 of HUL's 11 league matches"
+    },
+    "player": "Lewie Coyle",
+    "reason": "Thigh injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": true,
+    "status": "75% to play",
+    "team": "HUL",
+    "tip": "Wed 2:30 PM",
+    "tip_sort": "1202-1430"
+   },
+   "doc_id": "epl-hul-lewie-coyle"
   },
   {
    "collection": "injuries",
@@ -1826,10 +1871,10 @@
      "why": "Started 12 of SUN's 11 league matches \u00b7 a goal or assist on 4 of their 8 goals (50%)"
     },
     "player": "Enzo Le F\u00e9e",
-    "reason": "Knee injury - 75% chance of playing",
+    "reason": "Knee injury - 25% chance of playing",
     "sport": "EPL",
     "starter": true,
-    "status": "75% to play",
+    "status": "Doubtful",
     "team": "SUN",
     "tip": "Wed 2:30 PM",
     "tip_sort": "1202-1430"
@@ -1925,6 +1970,6 @@
    "doc_id": "epl-sun-brian-brobbey"
   }
  ],
- "generated_at": "2026-11-29T17:43:00Z",
+ "generated_at": "2026-11-30T00:00:36Z",
  "source": "Fantasy Premier League player status; role scale from its starts and goals (tools/injuries_export.py)"
 }
