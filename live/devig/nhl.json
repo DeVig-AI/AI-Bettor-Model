@@ -1,20 +1,20 @@
 {
  "check": {
-  "accuracy": 0.576,
+  "accuracy": 0.575,
   "bands": [
    {
     "hi": 0.4,
     "lo": 0,
     "n": 105,
-    "said": 0.375,
+    "said": 0.374,
     "won": 0.324
    },
    {
     "hi": 0.5,
     "lo": 0.4,
-    "n": 964,
+    "n": 965,
     "said": 0.464,
-    "won": 0.438
+    "won": 0.439
    },
    {
     "hi": 0.6,
@@ -26,7 +26,7 @@
    {
     "hi": 0.7,
     "lo": 0.6,
-    "n": 986,
+    "n": 985,
     "said": 0.635,
     "won": 0.661
    },
@@ -40,7 +40,7 @@
   ],
   "games": 4365,
   "home_rate_log_loss": 0.6899,
-  "log_loss": 0.6723,
+  "log_loss": 0.6724,
   "seasons_from": "2023-24"
  },
  "data_from": "2022-23 season",
@@ -69,12 +69,12 @@
    "game_id": "2026020431",
    "home": "NYR",
    "home_name": "New York Rangers",
-   "home_wp": 0.4012,
+   "home_wp": 0.3965,
    "kickoff": "2026-12-01T00:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": -0.5946,
-    "sh": -0.1637
+    "sh": -0.2011
    }
   },
   {
@@ -84,12 +84,12 @@
    "game_id": "2026020432",
    "home": "PIT",
    "home_name": "Pittsburgh Penguins",
-   "home_wp": 0.5493,
+   "home_wp": 0.5543,
    "kickoff": "2026-12-01T00:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": 0.287,
-    "sh": 0.0
+    "sh": 0.0389
    }
   },
   {
@@ -219,12 +219,12 @@
    "game_id": "2026020441",
    "home": "EDM",
    "home_name": "Edmonton Oilers",
-   "home_wp": 0.5387,
+   "home_wp": 0.5386,
    "kickoff": "2026-12-02T01:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": 0.3336,
-    "sh": -0.1326
+    "sh": -0.1335
    }
   },
   {
@@ -249,12 +249,12 @@
    "game_id": "2026020443",
    "home": "ANA",
    "home_name": "Anaheim Ducks",
-   "home_wp": 0.4464,
+   "home_wp": 0.4463,
    "kickoff": "2026-12-02T03:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": -0.4235,
-    "sh": 0.0
+    "sh": -0.0009
    }
   },
   {
@@ -294,16 +294,31 @@
    "game_id": "2026020446",
    "home": "STL",
    "home_name": "St. Louis Blues",
-   "home_wp": 0.5768,
+   "home_wp": 0.5718,
    "kickoff": "2026-12-03T01:00:00Z",
    "parts": {
     "b2b": 0,
     "elo": 0.4697,
-    "sh": 0.011
+    "sh": -0.0279
+   }
+  },
+  {
+   "away": "WPG",
+   "away_name": "Winnipeg Jets",
+   "date": "2026-12-02",
+   "game_id": "2026020447",
+   "home": "UTA",
+   "home_name": "Utah Mammoth",
+   "home_wp": 0.5457,
+   "kickoff": "2026-12-03T02:30:00Z",
+   "parts": {
+    "b2b": 0,
+    "elo": 0.2622,
+    "sh": 0.0
    }
   }
  ],
- "generated_at": "2026-11-30T02:00:22Z",
+ "generated_at": "2026-11-30T11:51:54Z",
  "model": {
   "elo": {
    "carry": 0.85,
