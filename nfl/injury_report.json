@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:27:45.487006Z",
+ "generated_at": "2026-11-30T04:56:27.119274Z",
  "rule": "key = avg snap share >= 60% (QB >= 50%) in games played; every status except Active",
  "source": "ESPN injury feed + nflverse snap counts",
  "teams": {
@@ -189,24 +189,34 @@
   ],
   "CLE": [
    {
-    "espn_updated": "2026-11-28T02:28Z",
-    "injury": "Knee",
-    "name": "Austin Barber",
-    "pos": "OT",
-    "return_date": "2026-11-29",
+    "espn_updated": "2026-11-30T00:08Z",
+    "injury": "Coach's Decision",
+    "name": "Dillon Gabriel",
+    "pos": "QB",
+    "return_date": "2026-12-06",
+    "share_basis": "last season",
+    "snap_share": 0.56,
+    "status": "Out"
+   },
+   {
+    "espn_updated": "2026-11-30T04:23Z",
+    "injury": "Undisclosed",
+    "name": "Deshaun Watson",
+    "pos": "QB",
+    "return_date": "2026-12-06",
     "share_basis": "this season",
-    "snap_share": 1.0,
+    "snap_share": 0.99,
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-11-29T14:07Z",
+    "espn_updated": "2026-11-29T23:58Z",
     "injury": "Quadriceps",
     "name": "Denzel Boston",
     "pos": "WR",
-    "return_date": "2026-11-29",
+    "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.9,
-    "status": "Questionable"
+    "status": "Out"
    }
   ],
   "DAL": [
@@ -531,14 +541,14 @@
   ],
   "LV": [
    {
-    "espn_updated": "2026-11-29T15:58Z",
+    "espn_updated": "2026-11-29T23:56Z",
     "injury": "Ankle",
     "name": "Brock Bowers",
     "pos": "TE",
-    "return_date": "2026-11-29",
+    "return_date": "2026-12-13",
     "share_basis": "this season",
     "snap_share": 0.77,
-    "status": "Questionable"
+    "status": "Out"
    }
   ],
   "MIA": [
@@ -655,6 +665,16 @@
     "share_basis": "this season",
     "snap_share": 0.65,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-11-30T00:09Z",
+    "injury": "Ankle",
+    "name": "Mack Hollins",
+    "pos": "WR",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.7,
+    "status": "Questionable"
    }
   ],
   "NO": [
@@ -711,7 +731,7 @@
     "status": "Injured Reserve"
    },
    {
-    "espn_updated": "2026-11-29T22:17Z",
+    "espn_updated": "2026-11-29T23:24Z",
     "injury": "Calf",
     "name": "Cam Skattebo",
     "pos": "RB",
@@ -808,6 +828,26 @@
     "share_basis": "this season",
     "snap_share": 0.93,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-11-30T00:12Z",
+    "injury": "Knee",
+    "name": "Dominick Puni",
+    "pos": "G",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.99,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-11-29T23:48Z",
+    "injury": "Knee",
+    "name": "Renardo Green",
+    "pos": "CB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.93,
+    "status": "Questionable"
    }
   ],
   "TB": [
@@ -844,7 +884,7 @@
     "status": "Injured Reserve"
    },
    {
-    "espn_updated": "2026-11-29T19:53Z",
+    "espn_updated": "2026-11-29T20:44Z",
     "injury": "Hamstring",
     "name": "Chandler Zavala",
     "pos": "G",
@@ -894,6 +934,16 @@
     "share_basis": "last season",
     "snap_share": 0.89,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-11-30T01:21Z",
+    "injury": "Knee",
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.67,
+    "status": "Questionable"
    }
   ]
  }
