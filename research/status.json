@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T00:32:53Z",
+ "updated_at": "2026-12-01T16:58:48Z",
  "scope": "NFL",
  "effect_name": "Edge beyond the closing line",
  "effect_unit": "pts",
@@ -1911,6 +1911,61 @@
    "updated_at": "2026-11-16T23:24:20Z"
   },
   {
+   "id": "s-678853d3",
+   "name": "Elo · K25 · fixed home edge · 538 margin · revert 0.07 · QB · bye 55 · travel 8 · market blend 0.5",
+   "market": "spread",
+   "family": "Elo family · search",
+   "reason": "Found by search round 1005: on 2006–2016 it beat the line by +1.19 pts a game (t = 3.48), positive in all three search periods. Now confirmed on 2017–2024, which the search never saw.",
+   "state": "queued",
+   "fail_reason": "",
+   "gate_now": null,
+   "started_at": null,
+   "eta_at": null,
+   "gates": [
+    {
+     "name": "2017–19",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    },
+    {
+     "name": "2020–22",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    },
+    {
+     "name": "2023–24",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    }
+   ],
+   "pooled": null,
+   "attempts": 30,
+   "p_bar": 0.05,
+   "fade_ratio": null,
+   "fade_needed": 0.5,
+   "kalshi": null,
+   "rule_split": [],
+   "exam": {
+    "state": "not_taken",
+    "effect": null,
+    "ci": null,
+    "taken_at": null,
+    "note": ""
+   },
+   "verdict": "Registered; runs in the next nightly lab run.",
+   "graded_at": null,
+   "run_number": null,
+   "run_url": null,
+   "file_url": "https://github.com/DeVig-AI/AI-Bettor-Model/blob/main/research/candidates/s-678853d3.yaml",
+   "updated_at": null
+  },
+  {
    "id": "s-72bd1682",
    "name": "Blend of 2: s-b4ff1842 + s-1314e7a1",
    "market": "spread",
@@ -2191,6 +2246,61 @@
    "run_url": "https://github.com/DeVig-AI/AI-Bettor-Model/actions/runs/40279939942",
    "file_url": "https://github.com/DeVig-AI/AI-Bettor-Model/blob/main/research/results/s-b07a5742.json",
    "updated_at": "2026-10-26T06:48:16Z"
+  },
+  {
+   "id": "s-b9f41161",
+   "name": "Elo · K20 · fixed home edge · nfelo margin · revert 0.40 · QB · market-resist 0.75 · bye 40 · travel 12 · market blend 0.5",
+   "market": "spread",
+   "family": "Elo family · search",
+   "reason": "Found by search round 1005: on 2006–2016 it beat the line by +1.03 pts a game (t = 3.48), positive in all three search periods. Now confirmed on 2017–2024, which the search never saw.",
+   "state": "queued",
+   "fail_reason": "",
+   "gate_now": null,
+   "started_at": null,
+   "eta_at": null,
+   "gates": [
+    {
+     "name": "2017–19",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    },
+    {
+     "name": "2020–22",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    },
+    {
+     "name": "2023–24",
+     "effect": null,
+     "ci": null,
+     "games": null,
+     "passed": null
+    }
+   ],
+   "pooled": null,
+   "attempts": 30,
+   "p_bar": 0.05,
+   "fade_ratio": null,
+   "fade_needed": 0.5,
+   "kalshi": null,
+   "rule_split": [],
+   "exam": {
+    "state": "not_taken",
+    "effect": null,
+    "ci": null,
+    "taken_at": null,
+    "note": ""
+   },
+   "verdict": "Registered; runs in the next nightly lab run.",
+   "graded_at": null,
+   "run_number": null,
+   "run_url": null,
+   "file_url": "https://github.com/DeVig-AI/AI-Bettor-Model/blob/main/research/candidates/s-b9f41161.yaml",
+   "updated_at": null
   },
   {
    "id": "s-c0f9abbb",
@@ -3809,6 +3919,35 @@
  "runs": [
   {
    "kind": "search",
+   "name": "Search round 1005",
+   "started_at": "2026-12-01T16:58:12Z",
+   "finished_at": "2026-12-01T16:58:12Z",
+   "duration_s": null,
+   "run_number": null,
+   "run_url": "https://github.com/DeVig-AI/AI-Bettor-Model/actions/runs/46693013421",
+   "summary": "1,999 models scored → 494 consistent → 26 strong (t ≥ 2.5) → 2 sent to confirmation",
+   "funnel": [
+    {
+     "label": "models scored",
+     "count": 1999
+    },
+    {
+     "label": "consistent",
+     "count": 494
+    },
+    {
+     "label": "strong (t ≥ 2.5)",
+     "count": 26
+    },
+    {
+     "label": "sent to confirmation",
+     "count": 2
+    }
+   ],
+   "steps": []
+  },
+  {
+   "kind": "search",
    "name": "Search round 1004",
    "started_at": "2026-11-30T23:48:37Z",
    "finished_at": "2026-11-30T23:48:37Z",
@@ -4067,40 +4206,11 @@
     }
    ],
    "steps": []
-  },
-  {
-   "kind": "search",
-   "name": "Search round 995",
-   "started_at": "2026-11-27T22:24:17Z",
-   "finished_at": "2026-11-27T22:24:17Z",
-   "duration_s": null,
-   "run_number": null,
-   "run_url": "https://github.com/DeVig-AI/AI-Bettor-Model/actions/runs/46075790371",
-   "summary": "2,000 models scored → 507 consistent → 12 strong (t ≥ 2.5) → 0 sent to confirmation",
-   "funnel": [
-    {
-     "label": "models scored",
-     "count": 2000
-    },
-    {
-     "label": "consistent",
-     "count": 507
-    },
-    {
-     "label": "strong (t ≥ 2.5)",
-     "count": 12
-    },
-    {
-     "label": "sent to confirmation",
-     "count": 0
-    }
-   ],
-   "steps": []
   }
  ],
  "by_sport": {
   "CFB": {
-   "updated_at": "2026-12-01T00:39:54Z",
+   "updated_at": "2026-12-01T17:06:43Z",
    "scope": "CFB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -6082,7 +6192,7 @@
    ]
   },
   "NBA": {
-   "updated_at": "2026-12-01T00:41:00Z",
+   "updated_at": "2026-12-01T17:07:52Z",
    "scope": "NBA",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -6775,7 +6885,7 @@
    ]
   },
   "NHL": {
-   "updated_at": "2026-12-01T00:41:31Z",
+   "updated_at": "2026-12-01T17:08:22Z",
    "scope": "NHL",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -7321,7 +7431,7 @@
    ]
   },
   "MLB": {
-   "updated_at": "2026-12-01T00:41:54Z",
+   "updated_at": "2026-12-01T17:08:44Z",
    "scope": "MLB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -7724,7 +7834,7 @@
    ]
   },
   "CBB": {
-   "updated_at": "2026-12-01T00:41:54Z",
+   "updated_at": "2026-12-01T17:08:44Z",
    "scope": "CBB",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
@@ -8051,7 +8161,7 @@
    ]
   },
   "SOCCER": {
-   "updated_at": "2026-12-01T00:32:49Z",
+   "updated_at": "2026-12-01T17:08:47Z",
    "scope": "SOCCER",
    "effect_name": "Edge beyond the closing line",
    "effect_unit": "pts",
