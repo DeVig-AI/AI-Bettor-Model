@@ -3,8 +3,8 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Mon Nov 30 \u00b7 4:16 PM ET \u00b7 Week 12",
-    "date": "2026-11-30",
+    "as_of": "Tue Dec 1 \u00b7 5:45 AM ET \u00b7 Week 13",
+    "date": "2026-12-01",
     "sport": "NFL"
    },
    "doc_id": "nfl-meta"
@@ -12,69 +12,384 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "CAR",
-    "confirmed": true,
-    "home": "TB",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "Regular (69% of snaps): about 0.5 points each in DeVig's injury study"
-    },
-    "player": "Patrick Jones II",
-    "reason": "LB \u00b7 Ankle",
-    "sport": "NFL",
-    "starter": true,
-    "status": "Out",
-    "team": "CAR",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
-   },
-   "doc_id": "nfl-car-patrick-jones"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "CAR",
-    "confirmed": true,
-    "home": "TB",
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
     "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "Part-time (4% of snaps)"
+     "why": "Part-time (16% of snaps)"
     },
-    "player": "Feleipe Franks",
-    "reason": "TE \u00b7 Wrist",
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Cody Simon",
+    "reason": "LB \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-ari-cody-simon"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (48% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Zaven Collins",
+    "reason": "LB \u00b7 Groin",
     "sport": "NFL",
     "starter": false,
     "status": "Questionable",
-    "team": "CAR",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
    },
-   "doc_id": "nfl-car-feleipe-franks"
+   "doc_id": "nfl-ari-zaven-collins"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (29% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Harrison Wallace III",
+    "reason": "WR \u00b7 Quadriceps",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-ari-harrison-wallace"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Bam Knight",
+    "reason": "RB \u00b7 Back",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Doubtful",
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-ari-bam-knight"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (100% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Carson Beck",
+    "reason": "QB \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-ari-carson-beck"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (60% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jon Gaines II",
+    "reason": "G \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "ARI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-ari-jon-gaines"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (13% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "DeMarcco Hellams",
+    "reason": "S \u00b7 Foot",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-demarcco-hellams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (70% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jahan Dotson",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-jahan-dotson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (100% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Matthew Bergeron",
+    "reason": "G \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-matthew-bergeron"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (46% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Billy Bowman Jr.",
+    "reason": "CB \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-billy-bowman"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (24% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Zachariah Branch",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-zachariah-branch"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (0% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Mike Ford Jr.",
+    "reason": "CB \u00b7 Ribs",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "ATL",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-atl-mike-ford"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (86% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Christian Benford",
+    "reason": "CB \u00b7 Groin",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "BUF",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-buf-christian-benford"
   },
   {
    "collection": "injuries",
    "data": {
     "away": "CAR",
-    "confirmed": true,
-    "home": "TB",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Haynes King",
+    "reason": "QB \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CAR",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-car-haynes-king"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (100% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Marco Wilson",
+    "reason": "CB \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CAR",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-car-marco-wilson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
     "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
      "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
     },
+    "note": "Practice-week status; the official game status comes out Friday",
     "player": "Bobby Okereke",
     "reason": "LB \u00b7 Foot",
     "sport": "NFL",
     "starter": true,
     "status": "Out",
     "team": "CAR",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
    },
    "doc_id": "nfl-car-bobby-okereke"
   },
@@ -82,8 +397,80 @@
    "collection": "injuries",
    "data": {
     "away": "CAR",
-    "confirmed": true,
-    "home": "TB",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (69% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Patrick Jones II",
+    "reason": "LB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CAR",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-car-patrick-jones"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (31% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "TeRah Edwards",
+    "reason": "DT \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CAR",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-car-terah-edwards"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (2% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Sam Hecht",
+    "reason": "C \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CAR",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-car-sam-hecht"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -96,16 +483,1401 @@
     "starter": false,
     "status": "Injured Reserve",
     "team": "CAR",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
    },
    "doc_id": "nfl-car-brady-christensen"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CAR",
-    "confirmed": true,
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (80% of snaps): about 0.5 points each in DeVig's injury study \u00b7 8% of CHI's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Colston Loveland",
+    "reason": "TE \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-chi-colston-loveland"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (12% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Elijah Hicks",
+    "reason": "S \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-chi-elijah-hicks"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (12% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Roschon Johnson",
+    "reason": "RB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-chi-roschon-johnson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (56% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Kyler Gordon",
+    "reason": "CB \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-chi-kyler-gordon"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (98% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Caleb Williams",
+    "reason": "QB \u00b7 Abdomen",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "CHI",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-chi-caleb-williams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (99% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Joe Burrow",
+    "reason": "QB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "CIN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cin-joe-burrow"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (80% of snaps): about 0.5 points each in DeVig's injury study \u00b7 12% of CIN's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Tee Higgins",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CIN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cin-tee-higgins"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (94% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Dalton Risner",
+    "reason": "G \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CIN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cin-dalton-risner"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (61% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Jalen Davis",
+    "reason": "CB \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "CIN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cin-jalen-davis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (34% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Derek Barnett",
+    "reason": "DE \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "CLE",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cle-derek-barnett"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (90% of snaps): about 0.5 points each in DeVig's injury study \u00b7 10% of CLE's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Denzel Boston",
+    "reason": "WR \u00b7 Quadriceps",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CLE",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cle-denzel-boston"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (99% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Deshaun Watson",
+    "reason": "QB \u00b7 Knee - ACL",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "CLE",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cle-deshaun-watson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": false,
+    "home": "CLE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (14% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Malachi Corley",
+    "reason": "WR \u00b7 Thigh",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "CLE",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cle-malachi-corley"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (55% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "T.J. Bass",
+    "reason": "G \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Doubtful",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-tj-bass"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (56% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Jake Ferguson",
+    "reason": "TE \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-jake-ferguson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (23% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Jonathan Mingo",
+    "reason": "WR \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-jonathan-mingo"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (49% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "P.J. Locke",
+    "reason": "S \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-pj-locke"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (94% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Tyler Booker",
+    "reason": "G \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-tyler-booker"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (64% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Quinnen Williams",
+    "reason": "DT \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "DAL",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-dal-quinnen-williams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (67% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Taylor Rapp",
+    "reason": "S \u00b7 Quadriceps",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "DEN",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-den-taylor-rapp"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (58% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Jonah Elliss",
+    "reason": "LB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Injured Reserve",
+    "team": "DEN",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-den-jonah-elliss"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (29% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Devin White",
+    "reason": "LB \u00b7 Forearm",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "DET",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-det-devin-white"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (97% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Jack Campbell",
+    "reason": "LB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "DET",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-det-jack-campbell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (58% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "DJ Wonnum",
+    "reason": "LB \u00b7 Back",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-det-dj-wonnum"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (29% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Ennis Rakestraw Jr.",
+    "reason": "CB \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-det-ennis-rakestraw"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DET",
+    "confirmed": false,
+    "home": "ATL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Chuck Clark",
+    "reason": "S \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-det-chuck-clark"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (76% of snaps): about 0.5 points each in DeVig's injury study \u00b7 13% of GB's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Christian Watson",
+    "reason": "WR \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "GB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-gb-christian-watson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (46% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Josh Jacobs",
+    "reason": "RB \u00b7 Finger",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "GB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-gb-josh-jacobs"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (99% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Zaire Franklin",
+    "reason": "LB \u00b7 Shin",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "GB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-gb-zaire-franklin"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (48% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Barryn Sorrell",
+    "reason": "DE \u00b7 Thumb",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "GB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-gb-barryn-sorrell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (94% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Azeez Al-Shaair",
+    "reason": "LB \u00b7 Groin",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-azeez-al-shaair"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (76% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Danielle Hunter",
+    "reason": "DE \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-danielle-hunter"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (71% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Will Anderson Jr.",
+    "reason": "DE \u00b7 Eye",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-will-anderson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (98% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Keylan Rutledge",
+    "reason": "G \u00b7 Neck",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-keylan-rutledge"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (9% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Brevin Jordan",
+    "reason": "TE \u00b7 Finger",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-brevin-jordan"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (53% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Kayshon Boutte",
+    "reason": "WR \u00b7 Hip",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-kayshon-boutte"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (92% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Ed Ingram",
+    "reason": "G \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-ed-ingram"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (62% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jake Hansen",
+    "reason": "LB \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-jake-hansen"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (6% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Wade Woodaz",
+    "reason": "LB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-wade-woodaz"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (62% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jarrian Jones",
+    "reason": "CB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-jarrian-jones"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (53% of snaps): about 0.5 points each in DeVig's injury study \u00b7 29% of JAX's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Bhayshul Tuten",
+    "reason": "RB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-bhayshul-tuten"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (75% of snaps): about 0.5 points each in DeVig's injury study \u00b7 13% of JAX's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Parker Washington",
+    "reason": "WR \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-parker-washington"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (56% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Walker Little",
+    "reason": "OT \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-walker-little"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (75% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Brenton Strange",
+    "reason": "TE \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-brenton-strange"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (16% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Wyatt Milum",
+    "reason": "G \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-wyatt-milum"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (40% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Kaevon Merriweather",
+    "reason": "S \u00b7 Foot",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-kaevon-merriweather"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "JAX",
+    "confirmed": false,
+    "home": "CHI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Patrick Mekari",
+    "reason": "G \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "JAX",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-jax-patrick-mekari"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (87% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Jaylon Moore",
+    "reason": "OT \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "KC",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-kc-jaylon-moore"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (34% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Jalen Royals",
+    "reason": "WR \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "KC",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-kc-jalen-royals"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (48% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Joshua Ezeudu",
+    "reason": "G \u00b7 Foot",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "KC",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-kc-joshua-ezeudu"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (26% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Omarr Norman-Lott",
+    "reason": "DT \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "KC",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-kc-omarr-norman-lott"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Trey Smith",
+    "reason": "G \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "KC",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-kc-trey-smith"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (96% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Rashawn Slater",
+    "reason": "OT \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-rashawn-slater"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (18% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Isas Waxter",
+    "reason": "CB \u00b7 Personal",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-isas-waxter"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (94% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Derwin James Jr.",
+    "reason": "S \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-derwin-james"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (98% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Justin Herbert",
+    "reason": "QB \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-justin-herbert"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (31% of snaps) \u00b7 12% of LAC's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Kimani Vidal",
+    "reason": "RB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Doubtful",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-kimani-vidal"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (27% of snaps) \u00b7 12% of LAC's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Keaton Mitchell",
+    "reason": "RB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-keaton-mitchell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
     "home": "TB",
     "impact": {
      "bars": 2,
@@ -113,68 +1885,1529 @@
      "level": "some",
      "why": "Regular (87% of snaps): about 0.5 points each in DeVig's injury study"
     },
-    "player": "Jaycee Horn",
-    "reason": "CB \u00b7 Quadriceps",
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Daiyan Henley",
+    "reason": "LB \u00b7 Knee",
     "sport": "NFL",
     "starter": true,
-    "status": "Injured Reserve",
-    "team": "CAR",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "status": "Out",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
    },
-   "doc_id": "nfl-car-jaycee-horn"
+   "doc_id": "nfl-lac-daiyan-henley"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CAR",
-    "confirmed": true,
+    "away": "LAC",
+    "confirmed": false,
     "home": "TB",
     "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "Part-time (42% of snaps)"
+     "why": "Part-time (10% of snaps)"
     },
-    "player": "Tez Johnson",
-    "reason": "WR \u00b7 Illness",
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Derius Davis",
+    "reason": "WR \u00b7 Concussion",
     "sport": "NFL",
     "starter": false,
     "status": "Questionable",
-    "team": "TB",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
    },
-   "doc_id": "nfl-tb-tez-johnson"
+   "doc_id": "nfl-lac-derius-davis"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CAR",
-    "confirmed": true,
+    "away": "LAC",
+    "confirmed": false,
     "home": "TB",
     "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
+     "why": "Regular (75% of snaps): about 0.5 points each in DeVig's injury study"
     },
-    "player": "Antoine Winfield Jr.",
-    "reason": "S \u00b7 Ankle",
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Logan Taylor",
+    "reason": "G \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "LAC",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-lac-logan-taylor"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Kam Curl",
+    "reason": "S \u00b7 Toe",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-kam-curl"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (60% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Myles Garrett",
+    "reason": "DE \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-myles-garrett"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (62% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Tyler Higbee",
+    "reason": "TE \u00b7 Chest",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-tyler-higbee"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (64% of snaps): about 0.5 points each in DeVig's injury study \u00b7 29% of LA's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Kyren Williams",
+    "reason": "RB \u00b7 Toe",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-kyren-williams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (92% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Coleman Shelton",
+    "reason": "C \u00b7 Hamstring",
     "sport": "NFL",
     "starter": true,
     "status": "Out",
-    "team": "TB",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
    },
-   "doc_id": "nfl-tb-antoine-winfield"
+   "doc_id": "nfl-la-coleman-shelton"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Tuesday",
+    "player": "Steve Avila",
+    "reason": "G \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-steve-avila"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (68% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Bill Murray",
+    "reason": "G \u00b7 Achilles",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-bill-murray"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KC",
+    "confirmed": false,
+    "home": "LA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (74% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Davante Adams",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "LA",
+    "tip": "Thu 8:15 PM",
+    "tip_sort": "1203-2015"
+   },
+   "doc_id": "nfl-la-davante-adams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (100% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "player": "Malik Willis",
+    "reason": "QB \u00b7 Abdomen",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-malik-willis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (76% of snaps): about 0.5 points each in DeVig's injury study \u00b7 12% of MIA's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Malik Washington",
+    "reason": "WR \u00b7 Knee - ACL",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-malik-washington"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (13% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jared Wayne",
+    "reason": "WR \u00b7 Quadriceps",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-jared-wayne"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (0% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Bradley Pinion",
+    "reason": "P \u00b7 Groin",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-bradley-pinion"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "JuJu Brents",
+    "reason": "CB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-juju-brents"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (46% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Willie Gay Jr.",
+    "reason": "LB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-willie-gay"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (0% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Ronnie Harrison Jr.",
+    "reason": "LB \u00b7 Wrist",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-ronnie-harrison"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIA",
+    "confirmed": false,
+    "home": "DEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (94% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Austin Jackson",
+    "reason": "OT \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "MIA",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-mia-austin-jackson"
   },
   {
    "collection": "injuries",
    "data": {
     "away": "CAR",
-    "confirmed": true,
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (83% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Isaiah Rodgers",
+    "reason": "CB \u00b7 Thigh",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "MIN",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-min-isaiah-rodgers"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Christian Darrisaw",
+    "reason": "OT \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "MIN",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-min-christian-darrisaw"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (92% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jordan Addison",
+    "reason": "WR \u00b7 Thumb",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "MIN",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-min-jordan-addison"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CAR",
+    "confirmed": false,
+    "home": "MIN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (95% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Blake Cashman",
+    "reason": "LB \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "MIN",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-min-blake-cashman"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (88% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Drake Maye",
+    "reason": "QB \u00b7 Lower Leg",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-drake-maye"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (87% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Carlton Davis III",
+    "reason": "CB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-carlton-davis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (71% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Mack Hollins",
+    "reason": "WR \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-mack-hollins"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (40% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Walter Rouse",
+    "reason": "OL \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-walter-rouse"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (64% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "A.J. Brown",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-aj-brown"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "confirmed": false,
+    "home": "NE",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (58% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Romeo Doubs",
+    "reason": "WR \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Injured Reserve",
+    "team": "NE",
+    "tip": "Sun 4:25 PM",
+    "tip_sort": "1206-1625"
+   },
+   "doc_id": "nfl-ne-romeo-doubs"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (99% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Tyler Shough",
+    "reason": "QB \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "NO",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-no-tyler-shough"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (61% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Juwan Johnson",
+    "reason": "TE \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "NO",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-no-juwan-johnson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (63% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Quincy Riley",
+    "reason": "CB \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "NO",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-no-quincy-riley"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (68% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Asim Richards",
+    "reason": "OT \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "NO",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-no-asim-richards"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "GB",
+    "confirmed": false,
+    "home": "NO",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (100% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Taliese Fuaga",
+    "reason": "OT \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "NO",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-no-taliese-fuaga"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (100% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Francis Mauigoa",
+    "reason": "OT \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-francis-mauigoa"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (0% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Elijah Campbell",
+    "reason": "S \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-elijah-campbell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (55% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Shelby Harris",
+    "reason": "DT \u00b7 Illness",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-shelby-harris"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (62% of snaps): about 0.5 points each in DeVig's injury study \u00b7 25% of NYG's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Cam Skattebo",
+    "reason": "RB \u00b7 Calf",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-cam-skattebo"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (38% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Tyler Nubin",
+    "reason": "S \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-tyler-nubin"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (23% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Colton Hood",
+    "reason": "CB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-colton-hood"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Dru Phillips",
+    "reason": "CB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "NYG",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-nyg-dru-phillips"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (15% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jonathan Jones",
+    "reason": "CB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-jonathan-jones"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (46% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Arnold Ebiketie",
+    "reason": "LB \u00b7 Oblique",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-arnold-ebiketie"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (84% of snaps): about 0.5 points each in DeVig's injury study \u00b7 11% of PHI's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "DeVonta Smith",
+    "reason": "WR \u00b7 Back",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-devonta-smith"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (68% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Dallas Goedert",
+    "reason": "TE \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-dallas-goedert"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (8% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Gabe Hall",
+    "reason": "DT \u00b7 Wrist",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-gabe-hall"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (46% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Marcus Epps",
+    "reason": "S \u00b7 Foot",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-marcus-epps"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (39% of snaps) \u00b7 17% of PHI's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Saquon Barkley",
+    "reason": "RB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-saquon-barkley"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "PHI",
+    "confirmed": false,
+    "home": "ARI",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Cooper DeJean",
+    "reason": "CB \u00b7 Concussion",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "PHI",
+    "tip": "Sun 4:05 PM",
+    "tip_sort": "1206-1605"
+   },
+   "doc_id": "nfl-phi-cooper-dejean"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (60% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Alex Highsmith",
+    "reason": "LB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "PIT",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-pit-alex-highsmith"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (4% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Cole Holcomb",
+    "reason": "LB \u00b7 Heel",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "PIT",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-pit-cole-holcomb"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (5% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Brandin Echols",
+    "reason": "CB \u00b7 Quadriceps",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "PIT",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-pit-brandin-echols"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": false,
+    "home": "PIT",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (33% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jack Sawyer",
+    "reason": "LB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "PIT",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-pit-jack-sawyer"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (96% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Dominick Puni",
+    "reason": "G \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Doubtful",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-dominick-puni"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (56% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Jordan Watkins",
+    "reason": "WR \u00b7 Groin",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-jordan-watkins"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (97% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Brock Purdy",
+    "reason": "QB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-brock-purdy"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (59% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Deebo Samuel Sr.",
+    "reason": "WR \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-deebo-samuel"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (91% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Renardo Green",
+    "reason": "CB \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-renardo-green"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SF",
+    "confirmed": false,
+    "home": "NYG",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (93% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Colton McKivitz",
+    "reason": "OT \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "SF",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-sf-colton-mckivitz"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (100% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Quenton Nelson",
+    "reason": "G \u00b7 Knee",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "SEA",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-sea-quenton-nelson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (48% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Jarran Reed",
+    "reason": "DT \u00b7 Toe",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "SEA",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-sea-jarran-reed"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (92% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Abraham Lucas",
+    "reason": "OT \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "SEA",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-sea-abraham-lucas"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "DAL",
+    "confirmed": false,
+    "home": "SEA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (0% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Saturday",
+    "player": "Chris Stoll",
+    "reason": "LS \u00b7 Neck",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "SEA",
+    "tip": "Mon 8:15 PM",
+    "tip_sort": "1207-2015"
+   },
+   "doc_id": "nfl-sea-chris-stoll"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Kenny Gainwell",
+    "reason": "RB \u00b7 Shoulder",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-kenny-gainwell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
     "home": "TB",
     "impact": {
      "bars": 1,
@@ -182,41 +3415,377 @@
      "level": "minor",
      "why": "Part-time (11% of snaps)"
     },
+    "note": "Practice-week status; the official game status comes out Friday",
     "player": "SirVocea Dennis",
     "reason": "LB \u00b7 Back",
     "sport": "NFL",
     "starter": false,
-    "status": "Questionable",
+    "status": "Out",
     "team": "TB",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
    },
    "doc_id": "nfl-tb-sirvocea-dennis"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CAR",
-    "confirmed": true,
+    "away": "LAC",
+    "confirmed": false,
     "home": "TB",
     "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "Part-time (21% of snaps)"
+     "why": "No snaps this season"
     },
-    "player": "Elijah Simmons",
-    "reason": "DT",
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Easton Stick",
+    "reason": "QB \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-easton-stick"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Antoine Winfield Jr.",
+    "reason": "S \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-antoine-winfield"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Billy Schrauth",
+    "reason": "G \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-billy-schrauth"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (5% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Trevor Keegan",
+    "reason": "G \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-trevor-keegan"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "LAC",
+    "confirmed": false,
+    "home": "TB",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "No snaps this season"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "DeMonte Capehart",
+    "reason": "DT \u00b7 Coach's Decision",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "TB",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-tb-demonte-capehart"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (13% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Terrell Burgess",
+    "reason": "S \u00b7 Knee",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Out",
+    "team": "TEN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-ten-terrell-burgess"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Cor'Dale Flott",
+    "reason": "CB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "TEN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-ten-cordale-flott"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (82% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Chandler Zavala",
+    "reason": "G \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "TEN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-ten-chandler-zavala"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (83% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Alontae Taylor",
+    "reason": "CB \u00b7 Neck",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Questionable",
+    "team": "TEN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-ten-alontae-taylor"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (67% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Fernando Carmona",
+    "reason": "G \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "TEN",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-ten-fernando-carmona"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (9% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Luke McCaffrey",
+    "reason": "WR \u00b7 Neck",
     "sport": "NFL",
     "starter": false,
     "status": "Questionable",
-    "team": "TB",
-    "tip": "Mon 8:15 PM",
-    "tip_sort": "1130-2015"
+    "team": "WAS",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
    },
-   "doc_id": "nfl-tb-elijah-simmons"
+   "doc_id": "nfl-was-luke-mccaffrey"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (67% of snaps): about 0.5 points each in DeVig's injury study \u00b7 9% of WAS's targets and carries"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Antonio Williams",
+    "reason": "WR \u00b7 Knee - Meniscus",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Doubtful",
+    "team": "WAS",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-was-antonio-williams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (98% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Amik Robertson",
+    "reason": "CB \u00b7 Ankle",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Out",
+    "team": "WAS",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-was-amik-robertson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (1% of snaps)"
+    },
+    "note": "Practice-week status; the official game status comes out Friday",
+    "player": "Ale Kaho",
+    "reason": "LB \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "WAS",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-was-ale-kaho"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WAS",
+    "confirmed": false,
+    "home": "TEN",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Regular (89% of snaps): about 0.5 points each in DeVig's injury study"
+    },
+    "player": "Laremy Tunsil",
+    "reason": "OT \u00b7 Triceps",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "WAS",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-was-laremy-tunsil"
   }
  ],
- "generated_at": "2026-11-30T21:16:54Z",
+ "generated_at": "2026-12-01T10:45:44Z",
  "source": "ESPN injury feed + nflverse snap counts; game changer scale from DeVig's injury study (tools/injuries_export.py)"
 }
