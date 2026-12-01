@@ -1,28 +1,91 @@
 {
- "generated_at": "2026-11-30T11:51:58Z",
+ "generated_at": "2026-12-01T02:34:52Z",
  "slot": "SOCCER.ml",
  "champion": "devigsoccer",
  "model": "soccer-v1",
  "rule": "CHAMPION_CHALLENGER_V4_PREREG.md",
  "note": "Locked at the last hourly run before kickoff; 90-minute result; log loss of the chance given to what happened (lower is better). New, not proven: nothing is bet.",
  "devig": {
-  "games": 141,
-  "log_loss": 0.9807,
-  "picked_right": 0.5745
+  "games": 144,
+  "log_loss": 0.9754,
+  "picked_right": 0.5764
  },
  "shared": {
   "devig": {
-   "games": 141,
-   "log_loss": 0.9807,
-   "picked_right": 0.5745
+   "games": 144,
+   "log_loss": 0.9754,
+   "picked_right": 0.5764
   },
   "kalshi": {
-   "games": 141,
-   "log_loss": 0.9623,
-   "picked_right": 0.5319
+   "games": 144,
+   "log_loss": 0.9592,
+   "picked_right": 0.5347
   }
  },
  "recent": [
+  {
+   "game_id": "401882792",
+   "league": "LALIGA",
+   "kickoff": "2026-11-30T20:00Z",
+   "home_name": "Espanyol",
+   "away_name": "Getafe",
+   "result": [
+    0,
+    0
+   ],
+   "model": [
+    0.4288,
+    0.3289,
+    0.2423
+   ],
+   "kalshi": [
+    0.4975,
+    0.2965,
+    0.206
+   ]
+  },
+  {
+   "game_id": "401875019",
+   "league": "SERIEA",
+   "kickoff": "2026-11-30T19:45Z",
+   "home_name": "Cagliari",
+   "away_name": "AC Milan",
+   "result": [
+    0,
+    1
+   ],
+   "model": [
+    0.1946,
+    0.2316,
+    0.5738
+   ],
+   "kalshi": [
+    0.1841,
+    0.2537,
+    0.5622
+   ]
+  },
+  {
+   "game_id": "401875095",
+   "league": "SERIEA",
+   "kickoff": "2026-11-30T17:30Z",
+   "home_name": "Lecce",
+   "away_name": "Atalanta",
+   "result": [
+    1,
+    2
+   ],
+   "model": [
+    0.1743,
+    0.2292,
+    0.5965
+   ],
+   "kalshi": [
+    0.2261,
+    0.2462,
+    0.5276
+   ]
+  },
   {
    "game_id": "401882788",
    "league": "LALIGA",
@@ -378,69 +441,6 @@
     0.21,
     0.23,
     0.56
-   ]
-  },
-  {
-   "game_id": "401882787",
-   "league": "LALIGA",
-   "kickoff": "2026-11-29T13:00Z",
-   "home_name": "Valencia",
-   "away_name": "Osasuna",
-   "result": [
-    1,
-    1
-   ],
-   "model": [
-    0.4411,
-    0.287,
-    0.2718
-   ],
-   "kalshi": [
-    0.4428,
-    0.3035,
-    0.2537
-   ]
-  },
-  {
-   "game_id": "401879229",
-   "league": "EPL",
-   "kickoff": "2026-11-29T12:00Z",
-   "home_name": "Everton",
-   "away_name": "Liverpool",
-   "result": [
-    1,
-    1
-   ],
-   "model": [
-    0.2691,
-    0.2762,
-    0.4548
-   ],
-   "kalshi": [
-    0.204,
-    0.2338,
-    0.5622
-   ]
-  },
-  {
-   "game_id": "401875031",
-   "league": "SERIEA",
-   "kickoff": "2026-11-29T11:30Z",
-   "home_name": "Udinese",
-   "away_name": "Fiorentina",
-   "result": [
-    1,
-    0
-   ],
-   "model": [
-    0.3814,
-    0.251,
-    0.3675
-   ],
-   "kalshi": [
-    0.2864,
-    0.2764,
-    0.4372
    ]
   }
  ]
