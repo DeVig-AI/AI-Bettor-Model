@@ -1,6 +1,6 @@
 # Research Lab -- lessons, NFL (EXPLORATORY)
 
-_Generated 2026-12-01T17:33:56Z by research/lab/report.py after each run. **Exploratory, not proof**: each line compares a candidate with the one it builds on, gate by gate, with no correction for how many comparisons there are. Only the Inspector General's verdicts and the sealed exam decide anything._
+_Generated 2026-12-01T17:43:38Z by research/lab/report.py after each run. **Exploratory, not proof**: each line compares a candidate with the one it builds on, gate by gate, with no correction for how many comparisons there are. Only the Inspector General's verdicts and the sealed exam decide anything._
 
 - **helped**: beat its parent in all three gates · **faded**: helped in the first gate but by less than half as much (or not at all) in the last · **no effect**: anything else. A candidate is only compared with a parent that ran under the same Constitution version (same seasons).
 - Lines starting **Signal** come from the search, refreshed every round: the signal on a base model vs that base alone in each search period (2006–2016 only); **helped** = better in all three periods on most of the bases it was tried on.
@@ -11,7 +11,7 @@ _Generated 2026-12-01T17:33:56Z by research/lab/report.py after each run. **Expl
 - + Stronger preseason reversion vs Plain Elo: helped in every gate (+0.20 / +0.20 / +0.36 pts in 2016–18 / 2019–21 / 2022–24).
 - Pace × efficiency, fast (half-life 4) vs Pace × efficiency totals: helped in every gate (+0.51 / +0.06 / +0.11 pts in 2016–18 / 2019–21 / 2022–24).
 
-## Faded (51)
+## Faded (52)
 
 - 538-style combination vs Plain Elo: helped in 2016–18, then faded (+0.14 / +0.05 / -0.26 pts in 2016–18 / 2019–21 / 2022–24).
 - + Rest / bye bonus vs Plain Elo: helped in 2016–18, then faded (+0.08 / -0.02 / +0.00 pts in 2016–18 / 2019–21 / 2022–24).
@@ -30,6 +30,7 @@ _Generated 2026-12-01T17:33:56Z by research/lab/report.py after each run. **Expl
 - Elo · K8 · home edge by season · 538 margin · revert 0.37 · QB · market-resist 0.75 · bye 40 · travel 8 vs the line-only baseline: helped in 2017–19, then faded (+0.47 / +0.71 / -1.12 pts in 2017–19 / 2020–22 / 2023–24).
 - Elo · K15 · home edge by season · 538 margin · revert 0.40 · QB · market-resist 1.5039 · bye 55 · travel 3 · market blend 0.125 vs the line-only baseline: helped in 2017–19, then faded (+0.75 / +0.79 / -1.08 pts in 2017–19 / 2020–22 / 2023–24).
 - SRS · carry 0.7 · prior 6 · margin cap 32 vs the line-only baseline: helped in 2017–19, then faded (+0.81 / +0.09 / -0.86 pts in 2017–19 / 2020–22 / 2023–24).
+- Elo · K20 · fixed home edge · nfelo margin · revert 0.40 · QB · market-resist 0.75 · bye 40 · travel 12 · market blend 0.5 vs the line-only baseline: helped in 2017–19, then faded (+0.26 / +0.10 / -1.37 pts in 2017–19 / 2020–22 / 2023–24).
 - Signal def-finishing (total) on top of a base model: helped in 2006–09, then faded (helped in all three on 0 of 2); on average +0.01 / -0.08 / -0.01 pts in 2006–09 / 2010–13 / 2014–16.
 - Signal def-finishing~c0.3 (total) on top of a base model: helped in 2006–09, then faded (helped in all three on 0 of 2); on average +0.01 / -0.08 / -0.01 pts in 2006–09 / 2010–13 / 2014–16.
 - Signal def-finishing~c0.7 (total) on top of a base model: helped in 2006–09, then faded (helped in all three on 0 of 2); on average +0.01 / -0.08 / -0.01 pts in 2006–09 / 2010–13 / 2014–16.
@@ -65,7 +66,7 @@ _Generated 2026-12-01T17:33:56Z by research/lab/report.py after each run. **Expl
 - Signal off-success~h4 (total) on top of a base model: helped in 2006–09, then faded (helped in all three on 0 of 2); on average +0.01 / +0.02 / -0.04 pts in 2006–09 / 2010–13 / 2014–16.
 - Signal off-turnover-epa (total) on top of a base model: helped in 2006–09, then faded (helped in all three on 0 of 2); on average +0.02 / -0.17 / -0.04 pts in 2006–09 / 2010–13 / 2014–16.
 
-## No effect (65)
+## No effect (66)
 
 - Plain Elo vs the line-only baseline: no consistent effect (+0.25 / -0.87 / +0.89 pts in 2016–18 / 2019–21 / 2022–24).
 - + Home field that changes over time vs Plain Elo: no consistent effect (-0.02 / +0.40 / -0.39 pts in 2016–18 / 2019–21 / 2022–24).
@@ -77,6 +78,7 @@ _Generated 2026-12-01T17:33:56Z by research/lab/report.py after each run. **Expl
 - + EPA per play as efficiency vs Pace × efficiency totals: no consistent effect (-0.29 / +0.49 / -1.04 pts in 2016–18 / 2019–21 / 2022–24).
 - Pace × efficiency, slow (half-life 16) vs Pace × efficiency totals: no consistent effect (-0.00 / +0.40 / +0.16 pts in 2016–18 / 2019–21 / 2022–24).
 - Pace × efficiency totals vs the line-only baseline: no consistent effect (-0.39 / -0.81 / -0.30 pts in 2016–18 / 2019–21 / 2022–24).
+- Elo · K25 · fixed home edge · 538 margin · revert 0.07 · QB · bye 55 · travel 8 · market blend 0.5 vs the line-only baseline: no consistent effect (-0.33 / +0.05 / -0.63 pts in 2017–19 / 2020–22 / 2023–24).
 - Signal bye-diff (spread) on top of a base model: no consistent effect (helped in all three on 2 of 4); on average +0.02 / +0.05 / +0.03 pts in 2006–09 / 2010–13 / 2014–16.
 - Signal def-comp-epa (spread) on top of a base model: no consistent effect (helped in all three on 2 of 4); on average -0.05 / +0.06 / +0.01 pts in 2006–09 / 2010–13 / 2014–16.
 - Signal def-comp-epa (total) on top of a base model: no consistent effect (helped in all three on 0 of 2); on average -0.04 / -0.01 / -0.02 pts in 2006–09 / 2010–13 / 2014–16.
