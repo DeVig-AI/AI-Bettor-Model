@@ -1,11 +1,11 @@
 # Research Lab -- status (College football)
 
-_Generated 2026-12-01T00:02:50Z by research/lab/report.py. Constitution v16 (`b3333c768d79`). Do not edit by hand._
+_Generated 2026-12-01T17:59:34Z by research/lab/report.py. Constitution v16 (`b3333c768d79`). Do not edit by hand._
 
 **Expected result: most likely nothing passes the sealed exam.** Effect = cover points per game beyond the line-only baseline (Constitution A5); break-even at Kalshi pricing 51.75%.
 
 - Candidates: 1 registered, 1 tried, 0 running
-- Ledger attempts (all count in the Holm correction): 1 · across all sports: 35 (reported only, Constitution C4)
+- Ledger attempts (all count in the Holm correction): 1 · across all sports: 37 (reported only, Constitution C4)
 - Lab passes: 0 · exam passes: 0 · sealed 2025 exams left: 3 of 3
 
 Gates: 2022 / 2023 / 2024 (confirmation; the search uses 2018, 2019, 2021). Search leaderboard: `research/cfb/search/LEADERBOARD.md`.
@@ -20,10 +20,10 @@ Verdicts (Inspector General):
 
 ## Recent runs
 
+- **Search round 826** 2026-12-01T17:59:28Z: 400 models scored → 12 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 825** 2026-12-01T00:02:46Z: 400 models scored → 16 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 824** 2026-11-30T10:57:32Z: 407 models scored → 9 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 823** 2026-11-30T02:00:12Z: 399 models scored → 12 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 822** 2026-11-29T19:54:22Z: 400 models scored → 12 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
-- **Search round 821** 2026-11-29T11:19:26Z: 400 models scored → 15 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 
 Files: `research/cfb/results/<id>.json` (every number), `research/cfb/LEDGER.csv` (every attempt), `research/cfb/LESSONS.md` (exploratory).
