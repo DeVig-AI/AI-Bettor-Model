@@ -1,28 +1,49 @@
 {
- "generated_at": "2026-12-01T21:31:59Z",
+ "generated_at": "2026-12-02T17:35:47Z",
  "slot": "SOCCER.ml",
  "champion": "devigsoccer",
  "model": "soccer-v1",
  "rule": "CHAMPION_CHALLENGER_V4_PREREG.md",
  "note": "Locked at the last hourly run before kickoff; 90-minute result; log loss of the chance given to what happened (lower is better). New, not proven: nothing is bet.",
  "devig": {
-  "games": 144,
-  "log_loss": 0.9754,
-  "picked_right": 0.5764
+  "games": 145,
+  "log_loss": 0.9748,
+  "picked_right": 0.5793
  },
  "shared": {
   "devig": {
-   "games": 144,
-   "log_loss": 0.9754,
-   "picked_right": 0.5764
+   "games": 145,
+   "log_loss": 0.9748,
+   "picked_right": 0.5793
   },
   "kalshi": {
-   "games": 144,
-   "log_loss": 0.9592,
-   "picked_right": 0.5347
+   "games": 145,
+   "log_loss": 0.9588,
+   "picked_right": 0.5379
   }
  },
  "recent": [
+  {
+   "game_id": "401879221",
+   "league": "EPL",
+   "kickoff": "2026-12-01T20:00Z",
+   "home_name": "Coventry City",
+   "away_name": "Ipswich Town",
+   "result": [
+    2,
+    0
+   ],
+   "model": [
+    0.414,
+    0.2573,
+    0.3287
+   ],
+   "kalshi": [
+    0.403,
+    0.2736,
+    0.3234
+   ]
+  },
   {
    "game_id": "401882792",
    "league": "LALIGA",
@@ -420,27 +441,6 @@
     0.2537,
     0.2537,
     0.4925
-   ]
-  },
-  {
-   "game_id": "401874992",
-   "league": "SERIEA",
-   "kickoff": "2026-11-29T14:00Z",
-   "home_name": "Sassuolo",
-   "away_name": "Napoli",
-   "result": [
-    0,
-    0
-   ],
-   "model": [
-    0.1805,
-    0.2188,
-    0.6007
-   ],
-   "kalshi": [
-    0.21,
-    0.23,
-    0.56
    ]
   }
  ]
