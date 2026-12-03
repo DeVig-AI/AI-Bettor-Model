@@ -14,7 +14,7 @@
 "home": "ARI",
 "player": "Carson Beck",
 "reason": "QB \u00b7 Back",
-"status": "Questionable",
+"status": "Doubtful",
 "team": "ARI",
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
@@ -25,6 +25,16 @@
 "player": "Cody Simon",
 "reason": "LB \u00b7 Shoulder",
 "status": "Out",
+"team": "ARI",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-ari-eku-leota": {
+"away": "PHI",
+"home": "ARI",
+"player": "Eku Leota",
+"reason": "LB \u00b7 Ribs",
+"status": "Questionable",
 "team": "ARI",
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
@@ -99,26 +109,6 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-atl-mike-ford": {
-"away": "DET",
-"home": "ATL",
-"player": "Mike Ford Jr.",
-"reason": "CB \u00b7 Ribs",
-"status": "Questionable",
-"team": "ATL",
-"tip": "Sun 1:00 PM",
-"tip_sort": "1206-1300"
-},
-"nfl-atl-zachariah-branch": {
-"away": "DET",
-"home": "ATL",
-"player": "Zachariah Branch",
-"reason": "WR \u00b7 Hamstring",
-"status": "Questionable",
-"team": "ATL",
-"tip": "Sun 1:00 PM",
-"tip_sort": "1206-1300"
-},
 "nfl-buf-christian-benford": {
 "away": "BUF",
 "home": "NE",
@@ -129,11 +119,21 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
-"nfl-car-bobby-okereke": {
+"nfl-buf-tj-sanders": {
+"away": "BUF",
+"home": "NE",
+"player": "T.J. Sanders",
+"reason": "DT \u00b7 Shoulder",
+"status": "Questionable",
+"team": "BUF",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
+"nfl-car-darren-waller": {
 "away": "CAR",
 "home": "MIN",
-"player": "Bobby Okereke",
-"reason": "LB \u00b7 Foot",
+"player": "Darren Waller",
+"reason": "TE \u00b7 Knee",
 "status": "Questionable",
 "team": "CAR",
 "tip": "Sun 4:25 PM",
@@ -149,6 +149,16 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
+"nfl-car-monroe-freeling": {
+"away": "CAR",
+"home": "MIN",
+"player": "Monroe Freeling",
+"reason": "OT \u00b7 Knee",
+"status": "Questionable",
+"team": "CAR",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
 "nfl-car-patrick-jones": {
 "away": "CAR",
 "home": "MIN",
@@ -158,16 +168,6 @@
 "team": "CAR",
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
-},
-"nfl-chi-caleb-williams": {
-"away": "JAX",
-"home": "CHI",
-"player": "Caleb Williams",
-"reason": "QB \u00b7 Abdomen",
-"status": "Questionable",
-"team": "CHI",
-"tip": "Sun 1:00 PM",
-"tip_sort": "1206-1300"
 },
 "nfl-chi-coby-bryant": {
 "away": "JAX",
@@ -209,21 +209,11 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-chi-roschon-johnson": {
-"away": "JAX",
-"home": "CHI",
-"player": "Roschon Johnson",
-"reason": "RB \u00b7 Ankle",
-"status": "Questionable",
-"team": "CHI",
-"tip": "Sun 1:00 PM",
-"tip_sort": "1206-1300"
-},
-"nfl-cin-dalton-risner": {
+"nfl-cin-bj-hill": {
 "away": "CIN",
 "home": "CLE",
-"player": "Dalton Risner",
-"reason": "G \u00b7 Knee",
+"player": "B.J. Hill",
+"reason": "DT \u00b7 Ankle",
 "status": "Questionable",
 "team": "CIN",
 "tip": "Sun 1:00 PM",
@@ -259,6 +249,16 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-cle-austin-barber": {
+"away": "CIN",
+"home": "CLE",
+"player": "Austin Barber",
+"reason": "OT \u00b7 Knee",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-cle-denzel-boston": {
 "away": "CIN",
 "home": "CLE",
@@ -289,11 +289,71 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-cle-elgton-jenkins": {
+"away": "CIN",
+"home": "CLE",
+"player": "Elgton Jenkins",
+"reason": "C \u00b7 Knee",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-cle-grant-delpit": {
+"away": "CIN",
+"home": "CLE",
+"player": "Grant Delpit",
+"reason": "S \u00b7 Quadriceps",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-cle-harold-fannin": {
+"away": "CIN",
+"home": "CLE",
+"player": "Harold Fannin Jr.",
+"reason": "TE \u00b7 Concussion",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-cle-jerry-jeudy": {
+"away": "CIN",
+"home": "CLE",
+"player": "Jerry Jeudy",
+"reason": "WR \u00b7 Hip",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-cle-kc-concepcion": {
+"away": "CIN",
+"home": "CLE",
+"player": "KC Concepcion",
+"reason": "WR \u00b7 Hamstring",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-cle-malachi-corley": {
 "away": "CIN",
 "home": "CLE",
 "player": "Malachi Corley",
-"reason": "WR \u00b7 Thigh",
+"reason": "WR \u00b7 Quadriceps",
+"status": "Questionable",
+"team": "CLE",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-cle-mason-graham": {
+"away": "CIN",
+"home": "CLE",
+"player": "Mason Graham",
+"reason": "DT \u00b7 Shoulder",
 "status": "Questionable",
 "team": "CLE",
 "tip": "Sun 1:00 PM",
@@ -333,7 +393,7 @@
 "away": "DAL",
 "home": "SEA",
 "player": "Quinnen Williams",
-"reason": "DT \u00b7 Back",
+"reason": "DT \u00b7 Oblique",
 "status": "Questionable",
 "team": "DAL",
 "tip": "Mon 8:15 PM",
@@ -344,7 +404,7 @@
 "home": "SEA",
 "player": "T.J. Bass",
 "reason": "G \u00b7 Knee",
-"status": "Doubtful",
+"status": "Out",
 "team": "DAL",
 "tip": "Mon 8:15 PM",
 "tip_sort": "1207-2015"
@@ -359,31 +419,21 @@
 "tip": "Mon 8:15 PM",
 "tip_sort": "1207-2015"
 },
-"nfl-den-taylor-rapp": {
-"away": "MIA",
-"home": "DEN",
-"player": "Taylor Rapp",
-"reason": "S \u00b7 Quadriceps",
-"status": "Questionable",
-"team": "DEN",
-"tip": "Sun 4:05 PM",
-"tip_sort": "1206-1605"
-},
-"nfl-det-chuck-clark": {
+"nfl-det-brian-branch": {
 "away": "DET",
 "home": "ATL",
-"player": "Chuck Clark",
-"reason": "S \u00b7 Hamstring",
+"player": "Brian Branch",
+"reason": "S \u00b7 Shoulder",
 "status": "Questionable",
 "team": "DET",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-det-devin-white": {
+"nfl-det-derrick-moore": {
 "away": "DET",
 "home": "ATL",
-"player": "Devin White",
-"reason": "LB \u00b7 Forearm",
+"player": "Derrick Moore",
+"reason": "DE \u00b7 Ankle",
 "status": "Questionable",
 "team": "DET",
 "tip": "Sun 1:00 PM",
@@ -409,6 +459,16 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-det-isiah-pacheco": {
+"away": "DET",
+"home": "ATL",
+"player": "Isiah Pacheco",
+"reason": "RB \u00b7 Back",
+"status": "Injured Reserve",
+"team": "DET",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-det-jack-campbell": {
 "away": "DET",
 "home": "ATL",
@@ -419,11 +479,31 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-gb-barryn-sorrell": {
+"nfl-det-malcolm-rodriguez": {
+"away": "DET",
+"home": "ATL",
+"player": "Malcolm Rodriguez",
+"reason": "LB \u00b7 Ankle",
+"status": "Questionable",
+"team": "DET",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-det-tate-ratledge": {
+"away": "DET",
+"home": "ATL",
+"player": "Tate Ratledge",
+"reason": "G \u00b7 Knee",
+"status": "Questionable",
+"team": "DET",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-gb-chris-mcclellan": {
 "away": "GB",
 "home": "NO",
-"player": "Barryn Sorrell",
-"reason": "DE \u00b7 Thumb",
+"player": "Chris McClellan",
+"reason": "DT \u00b7 Ankle",
 "status": "Questionable",
 "team": "GB",
 "tip": "Sun 1:00 PM",
@@ -444,6 +524,46 @@
 "home": "NO",
 "player": "Josh Jacobs",
 "reason": "RB \u00b7 Finger",
+"status": "Questionable",
+"team": "GB",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-gb-kevin-zeitler": {
+"away": "GB",
+"home": "NO",
+"player": "Kevin Zeitler",
+"reason": "G \u00b7 Back",
+"status": "Questionable",
+"team": "GB",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-gb-lukas-van-ness": {
+"away": "GB",
+"home": "NO",
+"player": "Lukas Van Ness",
+"reason": "DE \u00b7 Toe",
+"status": "Questionable",
+"team": "GB",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-gb-matthew-golden": {
+"away": "GB",
+"home": "NO",
+"player": "Matthew Golden",
+"reason": "WR \u00b7 Ankle",
+"status": "Questionable",
+"team": "GB",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-gb-micah-parsons": {
+"away": "GB",
+"home": "NO",
+"player": "Micah Parsons",
+"reason": "DE \u00b7 Knee",
 "status": "Questionable",
 "team": "GB",
 "tip": "Sun 1:00 PM",
@@ -484,6 +604,16 @@
 "home": "PIT",
 "player": "Danielle Hunter",
 "reason": "DE \u00b7 Hamstring",
+"status": "Doubtful",
+"team": "HOU",
+"tip": "Sun 8:20 PM",
+"tip_sort": "1206-2020"
+},
+"nfl-hou-david-montgomery": {
+"away": "HOU",
+"home": "PIT",
+"player": "David Montgomery",
+"reason": "RB \u00b7 Foot",
 "status": "Questionable",
 "team": "HOU",
 "tip": "Sun 8:20 PM",
@@ -509,6 +639,16 @@
 "tip": "Sun 8:20 PM",
 "tip_sort": "1206-2020"
 },
+"nfl-hou-jake-hummel": {
+"away": "HOU",
+"home": "PIT",
+"player": "Jake Hummel",
+"reason": "LB \u00b7 Abdomen",
+"status": "Questionable",
+"team": "HOU",
+"tip": "Sun 8:20 PM",
+"tip_sort": "1206-2020"
+},
 "nfl-hou-kayshon-boutte": {
 "away": "HOU",
 "home": "PIT",
@@ -529,11 +669,21 @@
 "tip": "Sun 8:20 PM",
 "tip_sort": "1206-2020"
 },
-"nfl-hou-wade-woodaz": {
+"nfl-hou-marvin-harrison": {
 "away": "HOU",
 "home": "PIT",
-"player": "Wade Woodaz",
-"reason": "LB \u00b7 Ankle",
+"player": "Marvin Harrison Jr.",
+"reason": "WR \u00b7 Hamstring",
+"status": "Questionable",
+"team": "HOU",
+"tip": "Sun 8:20 PM",
+"tip_sort": "1206-2020"
+},
+"nfl-hou-nikko-remigio": {
+"away": "HOU",
+"home": "PIT",
+"player": "Nikko Remigio",
+"reason": "WR \u00b7 Concussion",
 "status": "Questionable",
 "team": "HOU",
 "tip": "Sun 8:20 PM",
@@ -569,11 +719,31 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-jax-dennis-gardeck": {
+"away": "JAX",
+"home": "CHI",
+"player": "Dennis Gardeck",
+"reason": "LB \u00b7 Neck",
+"status": "Questionable",
+"team": "JAX",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-jax-jakobi-meyers": {
+"away": "JAX",
+"home": "CHI",
+"player": "Jakobi Meyers",
+"reason": "WR \u00b7 Ankle",
+"status": "Questionable",
+"team": "JAX",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-jax-jarrian-jones": {
 "away": "JAX",
 "home": "CHI",
 "player": "Jarrian Jones",
-"reason": "CB \u00b7 Knee",
+"reason": "CB \u00b7 Knee - ACL",
 "status": "Out",
 "team": "JAX",
 "tip": "Sun 1:00 PM",
@@ -599,12 +769,12 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-jax-patrick-mekari": {
+"nfl-jax-quintin-morris": {
 "away": "JAX",
 "home": "CHI",
-"player": "Patrick Mekari",
-"reason": "G \u00b7 Back",
-"status": "Injured Reserve",
+"player": "Quintin Morris",
+"reason": "TE \u00b7 Ankle",
+"status": "Questionable",
 "team": "JAX",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
@@ -629,22 +799,12 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-kc-jalen-royals": {
-"away": "KC",
-"home": "LA",
-"player": "Jalen Royals",
-"reason": "WR \u00b7 Ankle",
-"status": "Questionable",
-"team": "KC",
-"tip": "Thu 8:15 PM",
-"tip_sort": "1203-2015"
-},
 "nfl-kc-jaylon-moore": {
 "away": "KC",
 "home": "LA",
 "player": "Jaylon Moore",
 "reason": "OT \u00b7 Ankle",
-"status": "Questionable",
+"status": "Out",
 "team": "KC",
 "tip": "Thu 8:15 PM",
 "tip_sort": "1203-2015"
@@ -664,7 +824,7 @@
 "home": "LA",
 "player": "Omarr Norman-Lott",
 "reason": "DT \u00b7 Knee",
-"status": "Questionable",
+"status": "Out",
 "team": "KC",
 "tip": "Thu 8:15 PM",
 "tip_sort": "1203-2015"
@@ -684,7 +844,7 @@
 "home": "LA",
 "player": "Trey Smith",
 "reason": "G \u00b7 Ankle",
-"status": "Questionable",
+"status": "Out",
 "team": "KC",
 "tip": "Thu 8:15 PM",
 "tip_sort": "1203-2015"
@@ -719,46 +879,6 @@
 "tip": "Thu 8:15 PM",
 "tip_sort": "1203-2015"
 },
-"nfl-la-kam-curl": {
-"away": "KC",
-"home": "LA",
-"player": "Kam Curl",
-"reason": "S \u00b7 Toe",
-"status": "Questionable",
-"team": "LA",
-"tip": "Thu 8:15 PM",
-"tip_sort": "1203-2015"
-},
-"nfl-la-kyren-williams": {
-"away": "KC",
-"home": "LA",
-"player": "Kyren Williams",
-"reason": "RB \u00b7 Toe",
-"status": "Questionable",
-"team": "LA",
-"tip": "Thu 8:15 PM",
-"tip_sort": "1203-2015"
-},
-"nfl-la-myles-garrett": {
-"away": "KC",
-"home": "LA",
-"player": "Myles Garrett",
-"reason": "DE \u00b7 Knee",
-"status": "Questionable",
-"team": "LA",
-"tip": "Thu 8:15 PM",
-"tip_sort": "1203-2015"
-},
-"nfl-la-tyler-higbee": {
-"away": "KC",
-"home": "LA",
-"player": "Tyler Higbee",
-"reason": "TE \u00b7 Chest",
-"status": "Questionable",
-"team": "LA",
-"tip": "Thu 8:15 PM",
-"tip_sort": "1203-2015"
-},
 "nfl-lac-akheem-mesidor": {
 "away": "LAC",
 "home": "TB",
@@ -779,11 +899,41 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-lac-bud-dupree": {
+"away": "LAC",
+"home": "TB",
+"player": "Bud Dupree",
+"reason": "LB \u00b7 Illness",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-lac-daiyan-henley": {
 "away": "LAC",
 "home": "TB",
 "player": "Daiyan Henley",
 "reason": "LB \u00b7 Knee",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-lac-dalvin-tomlinson": {
+"away": "LAC",
+"home": "TB",
+"player": "Dalvin Tomlinson",
+"reason": "DT \u00b7 Knee",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-lac-david-njoku": {
+"away": "LAC",
+"home": "TB",
+"player": "David Njoku",
+"reason": "TE \u00b7 Shoulder",
 "status": "Questionable",
 "team": "LAC",
 "tip": "Sun 1:00 PM",
@@ -833,18 +983,8 @@
 "away": "LAC",
 "home": "TB",
 "player": "Kimani Vidal",
-"reason": "RB \u00b7 Knee",
+"reason": "RB \u00b7 Knee - MCL",
 "status": "Doubtful",
-"team": "LAC",
-"tip": "Sun 1:00 PM",
-"tip_sort": "1206-1300"
-},
-"nfl-lac-logan-taylor": {
-"away": "LAC",
-"home": "TB",
-"player": "Logan Taylor",
-"reason": "G \u00b7 Concussion",
-"status": "Questionable",
 "team": "LAC",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
@@ -869,6 +1009,46 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-lac-travis-burke": {
+"away": "LAC",
+"home": "TB",
+"player": "Travis Burke",
+"reason": "OT \u00b7 Shoulder",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-lac-tre-harris": {
+"away": "LAC",
+"home": "TB",
+"player": "Tre' Harris",
+"reason": "WR \u00b7 Back",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-lac-tuli-tuipulotu": {
+"away": "LAC",
+"home": "TB",
+"player": "Tuli Tuipulotu",
+"reason": "LB \u00b7 Ankle",
+"status": "Questionable",
+"team": "LAC",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-mia-aaron-brewer": {
+"away": "MIA",
+"home": "DEN",
+"player": "Aaron Brewer",
+"reason": "C \u00b7 Shoulder",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
 "nfl-mia-austin-jackson": {
 "away": "MIA",
 "home": "DEN",
@@ -889,11 +1069,71 @@
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
 },
+"nfl-mia-chris-johnson": {
+"away": "MIA",
+"home": "DEN",
+"player": "Chris Johnson",
+"reason": "CB \u00b7 Toe",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-dante-trader": {
+"away": "MIA",
+"home": "DEN",
+"player": "Dante Trader Jr.",
+"reason": "S \u00b7 Groin",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-greg-dulcich": {
+"away": "MIA",
+"home": "DEN",
+"player": "Greg Dulcich",
+"reason": "TE \u00b7 Knee",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-jacob-rodriguez": {
+"away": "MIA",
+"home": "DEN",
+"player": "Jacob Rodriguez",
+"reason": "LB \u00b7 Hand",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
 "nfl-mia-jared-wayne": {
 "away": "MIA",
 "home": "DEN",
 "player": "Jared Wayne",
 "reason": "WR \u00b7 Quadriceps",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-jason-marshall": {
+"away": "MIA",
+"home": "DEN",
+"player": "Jason Marshall Jr.",
+"reason": "CB \u00b7 Shoulder",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-jaylin-simpson": {
+"away": "MIA",
+"home": "DEN",
+"player": "Jaylin Simpson",
+"reason": "S \u00b7 Knee",
 "status": "Questionable",
 "team": "MIA",
 "tip": "Sun 4:05 PM",
@@ -929,11 +1169,31 @@
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
 },
+"nfl-mia-ollie-gordon": {
+"away": "MIA",
+"home": "DEN",
+"player": "Ollie Gordon II",
+"reason": "RB \u00b7 Ankle",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
 "nfl-mia-willie-gay": {
 "away": "MIA",
 "home": "DEN",
 "player": "Willie Gay Jr.",
 "reason": "LB \u00b7 Neck",
+"status": "Questionable",
+"team": "MIA",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-mia-zayne-anderson": {
+"away": "MIA",
+"home": "DEN",
+"player": "Zayne Anderson",
+"reason": "S \u00b7 Neck",
 "status": "Questionable",
 "team": "MIA",
 "tip": "Sun 4:05 PM",
@@ -969,6 +1229,16 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
+"nfl-min-jalen-redmond": {
+"away": "CAR",
+"home": "MIN",
+"player": "Jalen Redmond",
+"reason": "DT \u00b7 Ankle",
+"status": "Questionable",
+"team": "MIN",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
 "nfl-min-jordan-addison": {
 "away": "CAR",
 "home": "MIN",
@@ -979,12 +1249,22 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
-"nfl-ne-aj-brown": {
+"nfl-min-myles-price": {
+"away": "CAR",
+"home": "MIN",
+"player": "Myles Price",
+"reason": "WR \u00b7 Groin",
+"status": "Questionable",
+"team": "MIN",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
+"nfl-ne-alijah-vera-tucker": {
 "away": "BUF",
 "home": "NE",
-"player": "A.J. Brown",
-"reason": "WR \u00b7 Hamstring",
-"status": "Injured Reserve",
+"player": "Alijah Vera-Tucker",
+"reason": "G \u00b7 Hamstring",
+"status": "Questionable",
 "team": "NE",
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
@@ -994,6 +1274,26 @@
 "home": "NE",
 "player": "Carlton Davis III",
 "reason": "CB \u00b7 Knee",
+"status": "Questionable",
+"team": "NE",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
+"nfl-ne-christian-barmore": {
+"away": "BUF",
+"home": "NE",
+"player": "Christian Barmore",
+"reason": "DT \u00b7 Knee",
+"status": "Questionable",
+"team": "NE",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
+"nfl-ne-christian-elliss": {
+"away": "BUF",
+"home": "NE",
+"player": "Christian Elliss",
+"reason": "LB \u00b7 Foot",
 "status": "Questionable",
 "team": "NE",
 "tip": "Sun 4:25 PM",
@@ -1019,6 +1319,26 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
+"nfl-ne-morgan-moses": {
+"away": "BUF",
+"home": "NE",
+"player": "Morgan Moses",
+"reason": "OT \u00b7 Foot",
+"status": "Questionable",
+"team": "NE",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
+"nfl-ne-reggie-gilliam": {
+"away": "BUF",
+"home": "NE",
+"player": "Reggie Gilliam",
+"reason": "FB \u00b7 Knee",
+"status": "Questionable",
+"team": "NE",
+"tip": "Sun 4:25 PM",
+"tip_sort": "1206-1625"
+},
 "nfl-ne-romeo-doubs": {
 "away": "BUF",
 "home": "NE",
@@ -1029,11 +1349,11 @@
 "tip": "Sun 4:25 PM",
 "tip_sort": "1206-1625"
 },
-"nfl-ne-walter-rouse": {
+"nfl-ne-will-campbell": {
 "away": "BUF",
 "home": "NE",
-"player": "Walter Rouse",
-"reason": "OL \u00b7 Concussion",
+"player": "Will Campbell",
+"reason": "OT \u00b7 Ankle",
 "status": "Questionable",
 "team": "NE",
 "tip": "Sun 4:25 PM",
@@ -1049,11 +1369,31 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-no-david-edwards": {
+"away": "GB",
+"home": "NO",
+"player": "David Edwards",
+"reason": "G \u00b7 Hamstring",
+"status": "Questionable",
+"team": "NO",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-no-juwan-johnson": {
 "away": "GB",
 "home": "NO",
 "player": "Juwan Johnson",
 "reason": "TE \u00b7 Hamstring",
+"status": "Questionable",
+"team": "NO",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-no-noah-fant": {
+"away": "GB",
+"home": "NO",
+"player": "Noah Fant",
+"reason": "TE \u00b7 Calf",
 "status": "Questionable",
 "team": "NO",
 "tip": "Sun 1:00 PM",
@@ -1089,6 +1429,16 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-nyg-abdul-carter": {
+"away": "SF",
+"home": "NYG",
+"player": "Abdul Carter",
+"reason": "LB \u00b7 Neck",
+"status": "Questionable",
+"team": "NYG",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-nyg-cam-skattebo": {
 "away": "SF",
 "home": "NYG",
@@ -1099,11 +1449,21 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-nyg-colton-hood": {
+"nfl-nyg-deonte-banks": {
 "away": "SF",
 "home": "NYG",
-"player": "Colton Hood",
-"reason": "CB \u00b7 Ankle",
+"player": "Deonte Banks",
+"reason": "CB \u00b7 Hamstring",
+"status": "Questionable",
+"team": "NYG",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-nyg-dj-reader": {
+"away": "SF",
+"home": "NYG",
+"player": "DJ Reader",
+"reason": "DT \u00b7 Knee",
 "status": "Questionable",
 "team": "NYG",
 "tip": "Sun 1:00 PM",
@@ -1133,27 +1493,47 @@
 "away": "SF",
 "home": "NYG",
 "player": "Francis Mauigoa",
-"reason": "OT \u00b7 Shoulder",
+"reason": "OT \u00b7 Neck",
 "status": "Questionable",
 "team": "NYG",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-nyg-shelby-harris": {
+"nfl-nyg-jameis-winston": {
 "away": "SF",
 "home": "NYG",
-"player": "Shelby Harris",
-"reason": "DT \u00b7 Illness",
+"player": "Jameis Winston",
+"reason": "QB \u00b7 Hamstring",
 "status": "Questionable",
 "team": "NYG",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-nyg-tyler-nubin": {
+"nfl-nyg-jevon-holland": {
 "away": "SF",
 "home": "NYG",
-"player": "Tyler Nubin",
-"reason": "S \u00b7 Concussion",
+"player": "Jevon Holland",
+"reason": "S \u00b7 Groin",
+"status": "Questionable",
+"team": "NYG",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-nyg-malik-nabers": {
+"away": "SF",
+"home": "NYG",
+"player": "Malik Nabers",
+"reason": "WR \u00b7 Heel",
+"status": "Questionable",
+"team": "NYG",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-nyg-tavierre-thomas": {
+"away": "SF",
+"home": "NYG",
+"player": "Tavierre Thomas",
+"reason": "S \u00b7 Hamstring",
 "status": "Questionable",
 "team": "NYG",
 "tip": "Sun 1:00 PM",
@@ -1184,7 +1564,7 @@
 "home": "ARI",
 "player": "Dallas Goedert",
 "reason": "TE \u00b7 Shoulder",
-"status": "Questionable",
+"status": "Doubtful",
 "team": "PHI",
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
@@ -1193,17 +1573,17 @@
 "away": "PHI",
 "home": "ARI",
 "player": "DeVonta Smith",
-"reason": "WR \u00b7 Back",
+"reason": "WR",
 "status": "Questionable",
 "team": "PHI",
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
 },
-"nfl-phi-gabe-hall": {
+"nfl-phi-drew-kendall": {
 "away": "PHI",
 "home": "ARI",
-"player": "Gabe Hall",
-"reason": "DT \u00b7 Wrist",
+"player": "Drew Kendall",
+"reason": "C \u00b7 Heel",
 "status": "Questionable",
 "team": "PHI",
 "tip": "Sun 4:05 PM",
@@ -1229,6 +1609,26 @@
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
 },
+"nfl-phi-markel-bell": {
+"away": "PHI",
+"home": "ARI",
+"player": "Markel Bell",
+"reason": "OT \u00b7 Illness",
+"status": "Questionable",
+"team": "PHI",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-phi-michael-carter": {
+"away": "PHI",
+"home": "ARI",
+"player": "Michael Carter II",
+"reason": "CB \u00b7 Abdomen",
+"status": "Questionable",
+"team": "PHI",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
 "nfl-phi-saquon-barkley": {
 "away": "PHI",
 "home": "ARI",
@@ -1239,15 +1639,25 @@
 "tip": "Sun 4:05 PM",
 "tip_sort": "1206-1605"
 },
-"nfl-pit-alex-highsmith": {
-"away": "HOU",
-"home": "PIT",
-"player": "Alex Highsmith",
+"nfl-phi-smael-mondon": {
+"away": "PHI",
+"home": "ARI",
+"player": "Smael Mondon Jr.",
 "reason": "LB \u00b7 Ankle",
 "status": "Questionable",
-"team": "PIT",
-"tip": "Sun 8:20 PM",
-"tip_sort": "1206-2020"
+"team": "PHI",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
+},
+"nfl-phi-will-shipley": {
+"away": "PHI",
+"home": "ARI",
+"player": "Will Shipley",
+"reason": "RB \u00b7 Foot",
+"status": "Questionable",
+"team": "PHI",
+"tip": "Sun 4:05 PM",
+"tip_sort": "1206-1605"
 },
 "nfl-pit-brandin-echols": {
 "away": "HOU",
@@ -1259,12 +1669,12 @@
 "tip": "Sun 8:20 PM",
 "tip_sort": "1206-2020"
 },
-"nfl-pit-cole-holcomb": {
+"nfl-pit-deshon-elliott": {
 "away": "HOU",
 "home": "PIT",
-"player": "Cole Holcomb",
-"reason": "LB \u00b7 Heel",
-"status": "Questionable",
+"player": "DeShon Elliott",
+"reason": "S \u00b7 Knee",
+"status": "Out",
 "team": "PIT",
 "tip": "Sun 8:20 PM",
 "tip_sort": "1206-2020"
@@ -1329,11 +1739,31 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-sf-cj-west": {
+"away": "SF",
+"home": "NYG",
+"player": "C.J. West",
+"reason": "DT \u00b7 Knee",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-sf-deebo-samuel": {
 "away": "SF",
 "home": "NYG",
 "player": "Deebo Samuel Sr.",
 "reason": "WR \u00b7 Shoulder",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-sf-deforest-buckner": {
+"away": "SF",
+"home": "NYG",
+"player": "DeForest Buckner",
+"reason": "DT \u00b7 Neck",
 "status": "Questionable",
 "team": "SF",
 "tip": "Sun 1:00 PM",
@@ -1349,6 +1779,16 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-sf-jiayir-brown": {
+"away": "SF",
+"home": "NYG",
+"player": "Ji'Ayir Brown",
+"reason": "S \u00b7 Illness",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-sf-jordan-watkins": {
 "away": "SF",
 "home": "NYG",
@@ -1359,11 +1799,41 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-sf-renardo-green": {
+"nfl-sf-mac-jones": {
 "away": "SF",
 "home": "NYG",
-"player": "Renardo Green",
-"reason": "CB \u00b7 Knee",
+"player": "Mac Jones",
+"reason": "QB \u00b7 Ankle",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-sf-mike-evans": {
+"away": "SF",
+"home": "NYG",
+"player": "Mike Evans",
+"reason": "WR \u00b7 Achilles",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-sf-siran-neal": {
+"away": "SF",
+"home": "NYG",
+"player": "Siran Neal",
+"reason": "S \u00b7 Knee",
+"status": "Questionable",
+"team": "SF",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-sf-upton-stout": {
+"away": "SF",
+"home": "NYG",
+"player": "Upton Stout",
+"reason": "CB \u00b7 Shoulder",
 "status": "Questionable",
 "team": "SF",
 "tip": "Sun 1:00 PM",
@@ -1379,11 +1849,11 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-tb-kenny-gainwell": {
+"nfl-tb-calijah-kancey": {
 "away": "LAC",
 "home": "TB",
-"player": "Kenny Gainwell",
-"reason": "RB \u00b7 Shoulder",
+"player": "Calijah Kancey",
+"reason": "DT \u00b7 Ankle",
 "status": "Questionable",
 "team": "TB",
 "tip": "Sun 1:00 PM",
@@ -1409,6 +1879,16 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-ten-carnell-tate": {
+"away": "WAS",
+"home": "TEN",
+"player": "Carnell Tate",
+"reason": "WR \u00b7 Shoulder",
+"status": "Questionable",
+"team": "TEN",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-ten-chandler-zavala": {
 "away": "WAS",
 "home": "TEN",
@@ -1419,11 +1899,21 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
-"nfl-ten-cordale-flott": {
+"nfl-ten-chimere-dike": {
 "away": "WAS",
 "home": "TEN",
-"player": "Cor'Dale Flott",
-"reason": "CB \u00b7 Neck",
+"player": "Chimere Dike",
+"reason": "WR \u00b7 Shoulder",
+"status": "Questionable",
+"team": "TEN",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-ten-dan-moore": {
+"away": "WAS",
+"home": "TEN",
+"player": "Dan Moore Jr.",
+"reason": "OT \u00b7 Biceps",
 "status": "Questionable",
 "team": "TEN",
 "tip": "Sun 1:00 PM",
@@ -1435,6 +1925,16 @@
 "player": "Fernando Carmona",
 "reason": "G \u00b7 Ankle",
 "status": "Injured Reserve",
+"team": "TEN",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-ten-john-franklin-myers": {
+"away": "WAS",
+"home": "TEN",
+"player": "John Franklin-Myers",
+"reason": "DE \u00b7 Back",
+"status": "Questionable",
 "team": "TEN",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
@@ -1469,12 +1969,42 @@
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
 },
+"nfl-was-andrew-wylie": {
+"away": "WAS",
+"home": "TEN",
+"player": "Andrew Wylie",
+"reason": "G \u00b7 Hip",
+"status": "Questionable",
+"team": "WAS",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
 "nfl-was-antonio-williams": {
 "away": "WAS",
 "home": "TEN",
 "player": "Antonio Williams",
 "reason": "WR \u00b7 Knee - Meniscus",
-"status": "Doubtful",
+"status": "Out",
+"team": "WAS",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-was-austin-ekeler": {
+"away": "WAS",
+"home": "TEN",
+"player": "Austin Ekeler",
+"reason": "RB \u00b7 Knee",
+"status": "Questionable",
+"team": "WAS",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-was-lucas-patrick": {
+"away": "WAS",
+"home": "TEN",
+"player": "Lucas Patrick",
+"reason": "G \u00b7 Back",
+"status": "Questionable",
 "team": "WAS",
 "tip": "Sun 1:00 PM",
 "tip_sort": "1206-1300"
@@ -1484,6 +2014,26 @@
 "home": "TEN",
 "player": "Luke McCaffrey",
 "reason": "WR \u00b7 Neck",
+"status": "Questionable",
+"team": "WAS",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-was-odafe-oweh": {
+"away": "WAS",
+"home": "TEN",
+"player": "Odafe Oweh",
+"reason": "LB \u00b7 Hip",
+"status": "Questionable",
+"team": "WAS",
+"tip": "Sun 1:00 PM",
+"tip_sort": "1206-1300"
+},
+"nfl-was-sam-cosmi": {
+"away": "WAS",
+"home": "TEN",
+"player": "Sam Cosmi",
+"reason": "G \u00b7 Knee",
 "status": "Questionable",
 "team": "WAS",
 "tip": "Sun 1:00 PM",
