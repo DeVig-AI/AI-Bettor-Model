@@ -1,28 +1,238 @@
 {
- "generated_at": "2026-12-02T17:35:47Z",
+ "generated_at": "2026-12-03T19:40:43Z",
  "slot": "SOCCER.ml",
  "champion": "devigsoccer",
  "model": "soccer-v1",
  "rule": "CHAMPION_CHALLENGER_V4_PREREG.md",
  "note": "Locked at the last hourly run before kickoff; 90-minute result; log loss of the chance given to what happened (lower is better). New, not proven: nothing is bet.",
  "devig": {
-  "games": 145,
-  "log_loss": 0.9748,
-  "picked_right": 0.5793
+  "games": 155,
+  "log_loss": 0.9621,
+  "picked_right": 0.5871
  },
  "shared": {
   "devig": {
-   "games": 145,
-   "log_loss": 0.9748,
-   "picked_right": 0.5793
+   "games": 155,
+   "log_loss": 0.9621,
+   "picked_right": 0.5871
   },
   "kalshi": {
-   "games": 145,
-   "log_loss": 0.9588,
-   "picked_right": 0.5379
+   "games": 155,
+   "log_loss": 0.946,
+   "picked_right": 0.5484
   }
  },
  "recent": [
+  {
+   "game_id": "401882700",
+   "league": "LALIGA",
+   "kickoff": "2026-12-02T20:30Z",
+   "home_name": "Barcelona",
+   "away_name": "Atl\u00e9tico Madrid",
+   "result": [
+    2,
+    1
+   ],
+   "model": [
+    0.6221,
+    0.195,
+    0.1829
+   ],
+   "kalshi": [
+    0.6915,
+    0.1642,
+    0.1443
+   ]
+  },
+  {
+   "game_id": "401879223",
+   "league": "EPL",
+   "kickoff": "2026-12-02T20:15Z",
+   "home_name": "AFC Bournemouth",
+   "away_name": "Brighton & Hove Albion",
+   "result": [
+    0,
+    0
+   ],
+   "model": [
+    0.3785,
+    0.2635,
+    0.358
+   ],
+   "kalshi": [
+    0.4527,
+    0.2637,
+    0.2836
+   ]
+  },
+  {
+   "game_id": "401879217",
+   "league": "EPL",
+   "kickoff": "2026-12-02T20:15Z",
+   "home_name": "Newcastle United",
+   "away_name": "Manchester United",
+   "result": [
+    2,
+    1
+   ],
+   "model": [
+    0.4856,
+    0.2352,
+    0.2791
+   ],
+   "kalshi": [
+    0.4171,
+    0.2462,
+    0.3367
+   ]
+  },
+  {
+   "game_id": "401878751",
+   "league": "EPL",
+   "kickoff": "2026-12-02T20:15Z",
+   "home_name": "Aston Villa",
+   "away_name": "Everton",
+   "result": [
+    2,
+    1
+   ],
+   "model": [
+    0.4598,
+    0.276,
+    0.2642
+   ],
+   "kalshi": [
+    0.4925,
+    0.2537,
+    0.2537
+   ]
+  },
+  {
+   "game_id": "401878750",
+   "league": "EPL",
+   "kickoff": "2026-12-02T20:15Z",
+   "home_name": "Brentford",
+   "away_name": "Arsenal",
+   "result": [
+    1,
+    1
+   ],
+   "model": [
+    0.2715,
+    0.2749,
+    0.4536
+   ],
+   "kalshi": [
+    0.2438,
+    0.2637,
+    0.4925
+   ]
+  },
+  {
+   "game_id": "401879222",
+   "league": "EPL",
+   "kickoff": "2026-12-02T19:30Z",
+   "home_name": "Chelsea",
+   "away_name": "Crystal Palace",
+   "result": [
+    2,
+    1
+   ],
+   "model": [
+    0.5744,
+    0.2193,
+    0.2063
+   ],
+   "kalshi": [
+    0.6181,
+    0.206,
+    0.1759
+   ]
+  },
+  {
+   "game_id": "401879220",
+   "league": "EPL",
+   "kickoff": "2026-12-02T19:30Z",
+   "home_name": "Hull City",
+   "away_name": "Nottingham Forest",
+   "result": [
+    1,
+    1
+   ],
+   "model": [
+    0.3649,
+    0.2885,
+    0.3467
+   ],
+   "kalshi": [
+    0.2438,
+    0.2637,
+    0.4925
+   ]
+  },
+  {
+   "game_id": "401879219",
+   "league": "EPL",
+   "kickoff": "2026-12-02T19:30Z",
+   "home_name": "Liverpool",
+   "away_name": "Sunderland",
+   "result": [
+    2,
+    1
+   ],
+   "model": [
+    0.6392,
+    0.2197,
+    0.1411
+   ],
+   "kalshi": [
+    0.7588,
+    0.1558,
+    0.0854
+   ]
+  },
+  {
+   "game_id": "401879218",
+   "league": "EPL",
+   "kickoff": "2026-12-02T19:30Z",
+   "home_name": "Manchester City",
+   "away_name": "Leeds United",
+   "result": [
+    2,
+    0
+   ],
+   "model": [
+    0.6307,
+    0.2199,
+    0.1494
+   ],
+   "kalshi": [
+    0.5879,
+    0.2261,
+    0.1859
+   ]
+  },
+  {
+   "game_id": "401882698",
+   "league": "LALIGA",
+   "kickoff": "2026-12-02T18:00Z",
+   "home_name": "Real Sociedad",
+   "away_name": "Real Madrid",
+   "result": [
+    0,
+    4
+   ],
+   "model": [
+    0.1758,
+    0.2014,
+    0.6228
+   ],
+   "kalshi": [
+    0.1357,
+    0.1658,
+    0.6985
+   ]
+  },
   {
    "game_id": "401879221",
    "league": "EPL",
@@ -231,216 +441,6 @@
     0.8191,
     0.1156,
     0.0653
-   ]
-  },
-  {
-   "game_id": "401884725",
-   "league": "BUND",
-   "kickoff": "2026-11-29T16:30Z",
-   "home_name": "TSG Hoffenheim",
-   "away_name": "FC Augsburg",
-   "result": [
-    0,
-    4
-   ],
-   "model": [
-    0.5014,
-    0.2223,
-    0.2763
-   ],
-   "kalshi": [
-    0.5477,
-    0.206,
-    0.2462
-   ]
-  },
-  {
-   "game_id": "401878753",
-   "league": "EPL",
-   "kickoff": "2026-11-29T16:30Z",
-   "home_name": "Arsenal",
-   "away_name": "Manchester City",
-   "result": [
-    2,
-    2
-   ],
-   "model": [
-    0.4447,
-    0.2843,
-    0.271
-   ],
-   "kalshi": [
-    0.4874,
-    0.2563,
-    0.2563
-   ]
-  },
-  {
-   "game_id": "401876386",
-   "league": "LIGUE1",
-   "kickoff": "2026-11-29T16:15Z",
-   "home_name": "Toulouse",
-   "away_name": "Stade Rennais",
-   "result": [
-    3,
-    2
-   ],
-   "model": [
-    0.4027,
-    0.2419,
-    0.3553
-   ],
-   "kalshi": [
-    0.4293,
-    0.2626,
-    0.3081
-   ]
-  },
-  {
-   "game_id": "401882794",
-   "league": "LALIGA",
-   "kickoff": "2026-11-29T15:15Z",
-   "home_name": "Deportivo",
-   "away_name": "Barcelona",
-   "result": [
-    1,
-    5
-   ],
-   "model": [
-    0.1027,
-    0.153,
-    0.7443
-   ],
-   "kalshi": [
-    0.0746,
-    0.1144,
-    0.8109
-   ]
-  },
-  {
-   "game_id": "401884724",
-   "league": "BUND",
-   "kickoff": "2026-11-29T14:30Z",
-   "home_name": "SC Freiburg",
-   "away_name": "RB Leipzig",
-   "result": [
-    2,
-    2
-   ],
-   "model": [
-    0.3297,
-    0.2461,
-    0.4242
-   ],
-   "kalshi": [
-    0.3668,
-    0.2563,
-    0.3769
-   ]
-  },
-  {
-   "game_id": "401879231",
-   "league": "EPL",
-   "kickoff": "2026-11-29T14:05Z",
-   "home_name": "Brighton & Hove Albion",
-   "away_name": "Newcastle United",
-   "result": [
-    0,
-    1
-   ],
-   "model": [
-    0.5536,
-    0.2276,
-    0.2187
-   ],
-   "kalshi": [
-    0.625,
-    0.21,
-    0.165
-   ]
-  },
-  {
-   "game_id": "401879230",
-   "league": "EPL",
-   "kickoff": "2026-11-29T14:05Z",
-   "home_name": "Crystal Palace",
-   "away_name": "Hull City",
-   "result": [
-    2,
-    3
-   ],
-   "model": [
-    0.3985,
-    0.2783,
-    0.3233
-   ],
-   "kalshi": [
-    0.495,
-    0.26,
-    0.245
-   ]
-  },
-  {
-   "game_id": "401879228",
-   "league": "EPL",
-   "kickoff": "2026-11-29T14:05Z",
-   "home_name": "Fulham",
-   "away_name": "AFC Bournemouth",
-   "result": [
-    1,
-    2
-   ],
-   "model": [
-    0.3442,
-    0.28,
-    0.3759
-   ],
-   "kalshi": [
-    0.3266,
-    0.2764,
-    0.397
-   ]
-  },
-  {
-   "game_id": "401879224",
-   "league": "EPL",
-   "kickoff": "2026-11-29T14:05Z",
-   "home_name": "Sunderland",
-   "away_name": "Tottenham Hotspur",
-   "result": [
-    0,
-    2
-   ],
-   "model": [
-    0.3543,
-    0.2898,
-    0.3559
-   ],
-   "kalshi": [
-    0.2315,
-    0.2808,
-    0.4877
-   ]
-  },
-  {
-   "game_id": "401876393",
-   "league": "LIGUE1",
-   "kickoff": "2026-11-29T14:00Z",
-   "home_name": "AJ Auxerre",
-   "away_name": "Marseille",
-   "result": [
-    0,
-    2
-   ],
-   "model": [
-    0.2598,
-    0.2357,
-    0.5044
-   ],
-   "kalshi": [
-    0.2537,
-    0.2537,
-    0.4925
    ]
   }
  ]
