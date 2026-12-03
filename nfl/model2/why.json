@@ -3434,16 +3434,16 @@
   "2026_13_CAR_MIN": {
    "away": "CAR",
    "home": "MIN",
-   "home_wp": 0.5695,
+   "home_wp": 0.552,
    "injuries": {
-    "d_out": 0.0,
+    "d_out": 1.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.5699,
     "home_field": 0.5484,
-    "who_is_out": 0.5695
+    "who_is_out": 0.552
    },
    "teams": {
     "away": {
@@ -3481,16 +3481,16 @@
   "2026_13_CIN_CLE": {
    "away": "CIN",
    "home": "CLE",
-   "home_wp": 0.3058,
+   "home_wp": 0.1943,
    "injuries": {
     "d_out": 0.0,
     "d_q": 0.0,
-    "d_qb": 0.0
+    "d_qb": 1.0
    },
    "steps": {
     "form": 0.3061,
     "home_field": 0.5484,
-    "who_is_out": 0.3058
+    "who_is_out": 0.1943
    },
    "teams": {
     "away": {
@@ -3669,16 +3669,16 @@
   "2026_13_HOU_PIT": {
    "away": "HOU",
    "home": "PIT",
-   "home_wp": 0.4443,
+   "home_wp": 0.4268,
    "injuries": {
-    "d_out": 0.0,
+    "d_out": 1.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.4447,
     "home_field": 0.5484,
-    "who_is_out": 0.4443
+    "who_is_out": 0.4268
    },
    "teams": {
     "away": {
@@ -3763,16 +3763,16 @@
   "2026_13_KC_LA": {
    "away": "KC",
    "home": "LA",
-   "home_wp": 0.6751,
+   "home_wp": 0.6431,
    "injuries": {
-    "d_out": 0.0,
+    "d_out": 2.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.6754,
     "home_field": 0.5484,
-    "who_is_out": 0.6751
+    "who_is_out": 0.6431
    },
    "teams": {
     "away": {
@@ -3857,16 +3857,16 @@
   "2026_13_MIA_DEN": {
    "away": "MIA",
    "home": "DEN",
-   "home_wp": 0.7976,
+   "home_wp": 0.8089,
    "injuries": {
-    "d_out": 0.0,
+    "d_out": -1.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.7979,
     "home_field": 0.5484,
-    "who_is_out": 0.7976
+    "who_is_out": 0.8089
    },
    "teams": {
     "away": {
@@ -4043,7 +4043,7 @@
    }
   }
  },
- "generated_at": "2026-12-02T03:31:27Z",
+ "generated_at": "2026-12-03T03:06:01Z",
  "how": "steps: the home team's chance from home field alone, then with both teams' form (last 6 and 12 games, rest), then with who is out (= home_wp). Exact for the model's logistic regression.",
  "max_gap_vs_upcoming": 0.0,
  "model": "NFL_MODEL_2_0",
