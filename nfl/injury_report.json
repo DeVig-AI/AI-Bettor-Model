@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T18:42:06.684518Z",
+ "generated_at": "2026-12-04T09:22:01.530413Z",
  "rule": "key = avg snap share >= 60% (QB >= 50%) in games played; every status except Active",
  "source": "ESPN injury feed + nflverse snap counts",
  "teams": {
   "ARI": [
    {
-    "espn_updated": "2026-12-02T19:04Z",
+    "espn_updated": "2026-12-03T20:07Z",
     "injury": "Back",
     "name": "Carson Beck",
     "pos": "QB",
@@ -27,13 +27,33 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T21:43Z",
+    "espn_updated": "2026-12-03T20:34Z",
+    "injury": "Achilles",
+    "name": "Kendal Daniels",
+    "pos": "LB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.74,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:52Z",
     "injury": "Hamstring",
     "name": "Jahan Dotson",
     "pos": "WR",
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.7,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:34Z",
+    "injury": "Groin",
+    "name": "Cameron Thomas",
+    "pos": "DE",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.65,
     "status": "Questionable"
    }
   ],
@@ -89,6 +109,16 @@
     "share_basis": "this season",
     "snap_share": 0.86,
     "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:03Z",
+    "injury": "Illness",
+    "name": "James Cook III",
+    "pos": "RB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.63,
+    "status": "Questionable"
    }
   ],
   "CAR": [
@@ -97,10 +127,20 @@
     "injury": "Quadriceps",
     "name": "Jaycee Horn",
     "pos": "CB",
-    "return_date": "2026-12-06",
+    "return_date": "2026-12-13",
     "share_basis": "this season",
     "snap_share": 0.87,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-12-03T19:42Z",
+    "injury": "Groin",
+    "name": "Rasheed Walker",
+    "pos": "OT",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.99,
+    "status": "Questionable"
    },
    {
     "espn_updated": "2026-12-02T20:27Z",
@@ -113,13 +153,33 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-01T12:33Z",
-    "injury": "Ankle",
-    "name": "Patrick Jones II",
+    "espn_updated": "2026-12-03T00:18Z",
+    "injury": "Foot",
+    "name": "Bobby Okereke",
     "pos": "LB",
     "return_date": "2026-12-06",
     "share_basis": "this season",
-    "snap_share": 0.69,
+    "snap_share": 0.89,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T19:41Z",
+    "injury": "Knee",
+    "name": "Jaelan Phillips",
+    "pos": "LB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.71,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:29Z",
+    "injury": "Knee",
+    "name": "Tommy Tremble",
+    "pos": "TE",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.62,
     "status": "Questionable"
    }
   ],
@@ -143,31 +203,21 @@
     "share_basis": "this season",
     "snap_share": 0.8,
     "status": "Out"
+   },
+   {
+    "espn_updated": "2026-12-03T20:36Z",
+    "injury": "Calf",
+    "name": "Darnell Wright",
+    "pos": "OT",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 1.0,
+    "status": "Questionable"
    }
   ],
   "CIN": [
    {
-    "espn_updated": "2026-12-02T21:28Z",
-    "injury": "Ankle",
-    "name": "Joe Burrow",
-    "pos": "QB",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.99,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-11-29T01:54Z",
-    "injury": "Hamstring",
-    "name": "Jalen Davis",
-    "pos": "CB",
-    "return_date": "2026-12-13",
-    "share_basis": "this season",
-    "snap_share": 0.61,
-    "status": "Injured Reserve"
-   },
-   {
-    "espn_updated": "2026-12-02T18:10Z",
+    "espn_updated": "2026-12-03T21:29Z",
     "injury": "Hamstring",
     "name": "Tee Higgins",
     "pos": "WR",
@@ -209,16 +259,6 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T01:06Z",
-    "injury": "Quadriceps",
-    "name": "Grant Delpit",
-    "pos": "S",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.91,
-    "status": "Questionable"
-   },
-   {
     "espn_updated": "2026-12-03T18:28Z",
     "injury": "Quadriceps",
     "name": "Denzel Boston",
@@ -229,7 +269,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T18:21Z",
+    "espn_updated": "2026-12-03T21:33Z",
     "injury": "Concussion",
     "name": "Harold Fannin Jr.",
     "pos": "TE",
@@ -237,11 +277,21 @@
     "share_basis": "this season",
     "snap_share": 0.86,
     "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T21:38Z",
+    "injury": "Hamstring",
+    "name": "KC Concepcion",
+    "pos": "WR",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.75,
+    "status": "Questionable"
    }
   ],
   "DAL": [
    {
-    "espn_updated": "2026-12-01T12:33Z",
+    "espn_updated": "2026-12-04T01:19Z",
     "injury": "Ankle",
     "name": "Tyler Booker",
     "pos": "G",
@@ -251,7 +301,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T02:24Z",
+    "espn_updated": "2026-12-04T00:42Z",
     "injury": "Oblique",
     "name": "Quinnen Williams",
     "pos": "DT",
@@ -306,7 +356,17 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T22:01Z",
+    "espn_updated": "2026-12-03T22:18Z",
+    "injury": "Foot",
+    "name": "Keisean Nixon",
+    "pos": "CB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.97,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T22:00Z",
     "injury": "Ankle",
     "name": "Matthew Golden",
     "pos": "WR",
@@ -316,13 +376,23 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T18:34Z",
+    "espn_updated": "2026-12-03T21:54Z",
     "injury": "Concussion",
     "name": "Christian Watson",
     "pos": "WR",
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.76,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T22:16Z",
+    "injury": "Neck",
+    "name": "Javon Bullard",
+    "pos": "S",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.67,
     "status": "Questionable"
    },
    {
@@ -356,36 +426,6 @@
     "share_basis": "this season",
     "snap_share": 0.76,
     "status": "Doubtful"
-   },
-   {
-    "espn_updated": "2026-12-01T12:33Z",
-    "injury": "Neck",
-    "name": "Keylan Rutledge",
-    "pos": "G",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.98,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-11-29T22:42Z",
-    "injury": "Shoulder",
-    "name": "Ed Ingram",
-    "pos": "G",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.92,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-03T01:47Z",
-    "injury": "Eye",
-    "name": "Will Anderson Jr.",
-    "pos": "DE",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.71,
-    "status": "Questionable"
    },
    {
     "espn_updated": "2026-11-29T19:43Z",
@@ -432,7 +472,7 @@
     "status": "Out"
    },
    {
-    "espn_updated": "2026-12-02T21:10Z",
+    "espn_updated": "2026-12-03T22:49Z",
     "injury": "Ankle",
     "name": "Jakobi Meyers",
     "pos": "WR",
@@ -442,20 +482,20 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T17:46Z",
-    "injury": "Concussion",
-    "name": "Brenton Strange",
-    "pos": "TE",
+    "espn_updated": "2026-12-03T21:06Z",
+    "injury": "Shoulder",
+    "name": "Parker Washington",
+    "pos": "WR",
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.75,
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T17:39Z",
-    "injury": "Shoulder",
-    "name": "Parker Washington",
-    "pos": "WR",
+    "espn_updated": "2026-12-03T17:46Z",
+    "injury": "Concussion",
+    "name": "Brenton Strange",
+    "pos": "TE",
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.75,
@@ -486,7 +526,17 @@
   ],
   "LA": [
    {
-    "espn_updated": "2026-12-03T02:50Z",
+    "espn_updated": "2026-12-04T05:04Z",
+    "injury": "Shoulder",
+    "name": "Matthew Stafford",
+    "pos": "QB",
+    "return_date": "2026-12-13",
+    "share_basis": "this season",
+    "snap_share": 0.99,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T23:54Z",
     "injury": "Hamstring",
     "name": "Coleman Shelton",
     "pos": "C",
@@ -514,11 +564,21 @@
     "share_basis": "this season",
     "snap_share": 0.69,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-12-04T05:03Z",
+    "injury": "Hamstring",
+    "name": "Myles Garrett",
+    "pos": "DE",
+    "return_date": "2026-12-13",
+    "share_basis": "this season",
+    "snap_share": 0.6,
+    "status": "Questionable"
    }
   ],
   "LAC": [
    {
-    "espn_updated": "2026-12-02T22:47Z",
+    "espn_updated": "2026-12-03T22:13Z",
     "injury": "Concussion",
     "name": "Justin Herbert",
     "pos": "QB",
@@ -548,7 +608,7 @@
     "status": "Injured Reserve"
    },
    {
-    "espn_updated": "2026-12-01T12:33Z",
+    "espn_updated": "2026-12-04T00:43Z",
     "injury": "Ankle",
     "name": "Tarheeb Still",
     "pos": "CB",
@@ -568,13 +628,13 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T02:15Z",
-    "injury": "Ankle",
-    "name": "Tuli Tuipulotu",
-    "pos": "LB",
+    "espn_updated": "2026-12-03T23:12Z",
+    "injury": "Back",
+    "name": "Tre' Harris",
+    "pos": "WR",
     "return_date": "2026-12-06",
     "share_basis": "this season",
-    "snap_share": 0.77,
+    "snap_share": 0.72,
     "status": "Questionable"
    }
   ],
@@ -664,7 +724,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T22:48Z",
+    "espn_updated": "2026-12-03T21:57Z",
     "injury": "Thumb",
     "name": "Jordan Addison",
     "pos": "WR",
@@ -692,16 +752,6 @@
     "share_basis": "this season",
     "snap_share": 0.83,
     "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-02T22:18Z",
-    "injury": "Ankle",
-    "name": "Jalen Redmond",
-    "pos": "DT",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.82,
-    "status": "Questionable"
    }
   ],
   "NE": [
@@ -724,6 +774,16 @@
     "share_basis": "this season",
     "snap_share": 0.65,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-12-03T22:16Z",
+    "injury": "Elbow",
+    "name": "Jared Wilson",
+    "pos": "C",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.97,
+    "status": "Questionable"
    },
    {
     "espn_updated": "2026-12-03T01:27Z",
@@ -753,16 +813,6 @@
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.89,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-03T01:32Z",
-    "injury": "Knee",
-    "name": "Carlton Davis III",
-    "pos": "CB",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.87,
     "status": "Questionable"
    }
   ],
@@ -818,7 +868,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T22:24Z",
+    "espn_updated": "2026-12-03T22:13Z",
     "injury": "Hamstring",
     "name": "Juwan Johnson",
     "pos": "TE",
@@ -830,17 +880,7 @@
   ],
   "NYG": [
    {
-    "espn_updated": "2026-12-02T03:31Z",
-    "injury": "Groin",
-    "name": "Jevon Holland",
-    "pos": "S",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 1.0,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-01T01:12Z",
+    "espn_updated": "2026-12-04T01:09Z",
     "injury": "Neck",
     "name": "Francis Mauigoa",
     "pos": "OT",
@@ -870,7 +910,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T18:42Z",
+    "espn_updated": "2026-12-03T21:06Z",
     "injury": "Heel",
     "name": "Malik Nabers",
     "pos": "WR",
@@ -880,7 +920,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T21:19Z",
+    "espn_updated": "2026-12-03T21:14Z",
     "injury": "Calf",
     "name": "Cam Skattebo",
     "pos": "RB",
@@ -904,7 +944,7 @@
   ],
   "PHI": [
    {
-    "espn_updated": "2026-12-02T18:26Z",
+    "espn_updated": "2026-12-03T20:00Z",
     "injury": "Shoulder",
     "name": "Dallas Goedert",
     "pos": "TE",
@@ -934,7 +974,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T20:08Z",
+    "espn_updated": "2026-12-03T22:45Z",
     "injury": null,
     "name": "DeVonta Smith",
     "pos": "WR",
@@ -954,17 +994,58 @@
     "status": "Questionable"
    }
   ],
-  "PIT": [],
+  "PIT": [
+   {
+    "espn_updated": "2026-12-03T20:43Z",
+    "injury": "Groin",
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.89,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:57Z",
+    "injury": "Foot",
+    "name": "Michael Pittman Jr.",
+    "pos": "WR",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.68,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T20:44Z",
+    "injury": "Illness",
+    "name": "Pat Freiermuth",
+    "pos": "TE",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.64,
+    "status": "Questionable"
+   }
+  ],
   "SEA": [
    {
-    "espn_updated": "2026-12-01T22:08Z",
+    "espn_updated": "2026-12-03T20:43Z",
     "injury": "Elbow",
     "name": "Drew Lock",
     "pos": "QB",
-    "return_date": "2027-01-03",
+    "return_date": "2027-02-15",
     "share_basis": "this season",
     "snap_share": 0.97,
     "status": "Injured Reserve"
+   },
+   {
+    "espn_updated": "2026-12-04T00:59Z",
+    "injury": "Knee",
+    "name": "Ernest Jones IV",
+    "pos": "LB",
+    "return_date": "2026-12-07",
+    "share_basis": "this season",
+    "snap_share": 1.0,
+    "status": "Questionable"
    },
    {
     "espn_updated": "2026-12-01T01:47Z",
@@ -985,11 +1066,31 @@
     "share_basis": "this season",
     "snap_share": 0.92,
     "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T23:37Z",
+    "injury": "Knee",
+    "name": "Anthony Bradford",
+    "pos": "G",
+    "return_date": "2026-12-07",
+    "share_basis": "this season",
+    "snap_share": 0.78,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-04T00:31Z",
+    "injury": "Hip",
+    "name": "Cooper Kupp",
+    "pos": "WR",
+    "return_date": "2026-12-07",
+    "share_basis": "this season",
+    "snap_share": 0.71,
+    "status": "Questionable"
    }
   ],
   "SF": [
    {
-    "espn_updated": "2026-12-03T16:29Z",
+    "espn_updated": "2026-12-03T22:59Z",
     "injury": "Ankle",
     "name": "Brock Purdy",
     "pos": "QB",
@@ -1009,13 +1110,33 @@
     "status": "Doubtful"
    },
    {
-    "espn_updated": "2026-12-02T23:15Z",
+    "espn_updated": "2026-12-04T00:54Z",
+    "injury": "Knee",
+    "name": "Renardo Green",
+    "pos": "CB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.91,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T22:41Z",
     "injury": "Illness",
     "name": "Ji'Ayir Brown",
     "pos": "S",
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.85,
+    "status": "Questionable"
+   },
+   {
+    "espn_updated": "2026-12-03T21:52Z",
+    "injury": "Neck",
+    "name": "Dre Greenlaw",
+    "pos": "LB",
+    "return_date": "2026-12-06",
+    "share_basis": "this season",
+    "snap_share": 0.77,
     "status": "Questionable"
    },
    {
@@ -1026,16 +1147,6 @@
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.64,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-02T23:15Z",
-    "injury": "Shoulder",
-    "name": "Upton Stout",
-    "pos": "CB",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.6,
     "status": "Questionable"
    }
   ],
@@ -1048,16 +1159,6 @@
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.89,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-02T23:23Z",
-    "injury": "Ankle",
-    "name": "Calijah Kancey",
-    "pos": "DT",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.61,
     "status": "Questionable"
    }
   ],
@@ -1083,16 +1184,6 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-03T01:01Z",
-    "injury": "Neck",
-    "name": "Alontae Taylor",
-    "pos": "CB",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.83,
-    "status": "Questionable"
-   },
-   {
     "espn_updated": "2026-11-29T20:44Z",
     "injury": "Hamstring",
     "name": "Chandler Zavala",
@@ -1103,7 +1194,7 @@
     "status": "Questionable"
    },
    {
-    "espn_updated": "2026-12-02T21:27Z",
+    "espn_updated": "2026-12-03T21:06Z",
     "injury": "Shoulder",
     "name": "Carnell Tate",
     "pos": "WR",
@@ -1125,7 +1216,7 @@
     "status": "Out"
    },
    {
-    "espn_updated": "2026-12-01T12:33Z",
+    "espn_updated": "2026-12-03T22:03Z",
     "injury": "Ankle",
     "name": "Amik Robertson",
     "pos": "CB",
@@ -1142,16 +1233,6 @@
     "return_date": "2026-12-06",
     "share_basis": "this season",
     "snap_share": 0.81,
-    "status": "Questionable"
-   },
-   {
-    "espn_updated": "2026-12-02T21:22Z",
-    "injury": "Hip",
-    "name": "Odafe Oweh",
-    "pos": "LB",
-    "return_date": "2026-12-06",
-    "share_basis": "this season",
-    "snap_share": 0.63,
     "status": "Questionable"
    }
   ]
