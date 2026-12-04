@@ -3528,16 +3528,16 @@
   "2026_13_DAL_SEA": {
    "away": "DAL",
    "home": "SEA",
-   "home_wp": 0.4687,
+   "home_wp": 0.451,
    "injuries": {
-    "d_out": 0.0,
+    "d_out": 1.0,
     "d_q": 0.0,
     "d_qb": 0.0
    },
    "steps": {
     "form": 0.4691,
     "home_field": 0.5484,
-    "who_is_out": 0.4687
+    "who_is_out": 0.451
    },
    "teams": {
     "away": {
@@ -4043,9 +4043,9 @@
    }
   }
  },
- "generated_at": "2026-12-03T03:06:01Z",
+ "generated_at": "2026-12-04T04:48:07Z",
  "how": "steps: the home team's chance from home field alone, then with both teams' form (last 6 and 12 games, rest), then with who is out (= home_wp). Exact for the model's logistic regression.",
- "max_gap_vs_upcoming": 0.0,
+ "max_gap_vs_upcoming": 0.0091,
  "model": "NFL_MODEL_2_0",
  "season": 2026,
  "week": 13
