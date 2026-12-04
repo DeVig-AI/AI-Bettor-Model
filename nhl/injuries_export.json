@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Fri Dec 4 \u00b7 11:54 AM ET",
+    "as_of": "Fri Dec 4 \u00b7 6:50 PM ET",
     "date": "2026-12-04",
     "sport": "NHL"
    },
@@ -35,28 +35,6 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "SEA",
-    "home": "ANA",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "20 min a game \u00b7 29 points in 24 games = 10% of ANA's points"
-    },
-    "player": "Leo Carlsson",
-    "reason": "C \u00b7 Upper body",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Injured Reserve",
-    "team": "ANA",
-    "tip": "Fri 10:00 PM",
-    "tip_sort": "1204-2200"
-   },
-   "doc_id": "nhl-ana-leo-carlsson"
-  },
-  {
-   "collection": "injuries",
-   "data": {
     "away": "DET",
     "home": "BOS",
     "impact": {
@@ -66,7 +44,7 @@
      "why": "14 min a game \u00b7 15 points in 27 games = 6% of BOS's points"
     },
     "player": "Casey Mittelstadt",
-    "reason": "C",
+    "reason": "C \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
     "status": "Day-To-Day",
@@ -75,28 +53,6 @@
     "tip_sort": "1205-1300"
    },
    "doc_id": "nhl-bos-casey-mittelstadt"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "DET",
-    "home": "BOS",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "17 min a game \u00b7 22 points in 26 games = 9% of BOS's points"
-    },
-    "player": "Elias Lindholm",
-    "reason": "C \u00b7 Wrist",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Injured Reserve",
-    "team": "BOS",
-    "tip": "Sat 1:00 PM",
-    "tip_sort": "1205-1300"
-   },
-   "doc_id": "nhl-bos-elias-lindholm"
   },
   {
    "collection": "injuries",
@@ -123,13 +79,35 @@
   {
    "collection": "injuries",
    "data": {
+    "away": "DET",
+    "home": "BOS",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "17 min a game \u00b7 22 points in 26 games = 9% of BOS's points"
+    },
+    "player": "Elias Lindholm",
+    "reason": "C \u00b7 Wrist",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "BOS",
+    "tip": "Sat 1:00 PM",
+    "tip_sort": "1205-1300"
+   },
+   "doc_id": "nhl-bos-elias-lindholm"
+  },
+  {
+   "collection": "injuries",
+   "data": {
     "away": "BUF",
     "home": "VAN",
     "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "18 min a game \u00b7 15 points in 25 games = 7% of BUF's points"
+     "why": "18 min a game \u00b7 15 points in 25 games = 6% of BUF's points"
     },
     "player": "Noah Ostlund",
     "reason": "C \u00b7 Undisclosed",
@@ -353,7 +331,7 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "20 min a game \u00b7 30 points in 20 games = 10% of COL's points"
+     "why": "20 min a game \u00b7 30 points in 20 games = 9% of COL's points"
     },
     "player": "Nathan MacKinnon",
     "reason": "C \u00b7 Lower body",
@@ -398,19 +376,19 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "11 min a game \u00b7 0 points in 8 games = 0% of DET's points"
+     "why": "14 min a game \u00b7 4 points in 27 games = 2% of DET's points"
     },
-    "note": "Upgraded from out",
-    "player": "Mason Appleton",
+    "note": "Downgraded from day-to-day",
+    "player": "Michael Rasmussen",
     "reason": "C",
     "sport": "NHL",
     "starter": false,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "DET",
     "tip": "Sat 1:00 PM",
     "tip_sort": "1205-1300"
    },
-   "doc_id": "nhl-det-mason-appleton"
+   "doc_id": "nhl-det-michael-rasmussen"
   },
   {
    "collection": "injuries",
@@ -425,7 +403,7 @@
     },
     "note": "Upgraded from out",
     "player": "William Wallinder",
-    "reason": "D",
+    "reason": "D \u00b7 Upper body",
     "sport": "NHL",
     "starter": false,
     "status": "Day-To-Day",
@@ -444,9 +422,10 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "14 min a game \u00b7 4 points in 26 games = 2% of DET's points"
+     "why": "11 min a game \u00b7 0 points in 8 games = 0% of DET's points"
     },
-    "player": "Michael Rasmussen",
+    "note": "Upgraded from out",
+    "player": "Mason Appleton",
     "reason": "C",
     "sport": "NHL",
     "starter": false,
@@ -455,7 +434,7 @@
     "tip": "Sat 1:00 PM",
     "tip_sort": "1205-1300"
    },
-   "doc_id": "nhl-det-michael-rasmussen"
+   "doc_id": "nhl-det-mason-appleton"
   },
   {
    "collection": "injuries",
@@ -600,12 +579,12 @@
      "level": "some",
      "why": "22 min a game \u00b7 6 points in 22 games = 3% of MTL's points"
     },
-    "note": "Upgraded from out",
+    "note": "Downgraded from day-to-day",
     "player": "Kaiden Guhle",
     "reason": "D",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "MTL",
     "tip": "Sat 1:00 PM",
     "tip_sort": "1205-1300"
@@ -663,21 +642,21 @@
     "away": "NJ",
     "home": "PIT",
     "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "14 min a game \u00b7 2 points in 16 games = 1% of NJ's points"
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "17 min a game \u00b7 24 points in 28 games = 9% of NJ's points"
     },
-    "player": "Brenden Dillon",
-    "reason": "D",
+    "player": "Jesper Bratt",
+    "reason": "LW \u00b7 Face",
     "sport": "NHL",
-    "starter": false,
-    "status": "Day-To-Day",
+    "starter": true,
+    "status": "Injured Reserve",
     "team": "NJ",
     "tip": "Sat 3:00 PM",
     "tip_sort": "1205-1500"
    },
-   "doc_id": "nhl-nj-brenden-dillon"
+   "doc_id": "nhl-nj-jesper-bratt"
   },
   {
    "collection": "injuries",
@@ -688,7 +667,7 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "11 min a game \u00b7 7 points in 23 games = 3% of NJ's points"
+     "why": "11 min a game \u00b7 7 points in 24 games = 2% of NJ's points"
     },
     "player": "Amadeus Lombardi",
     "reason": "C",
@@ -700,28 +679,6 @@
     "tip_sort": "1205-1500"
    },
    "doc_id": "nhl-nj-amadeus-lombardi"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "NJ",
-    "home": "PIT",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "17 min a game \u00b7 24 points in 28 games = 9% of NJ's points"
-    },
-    "player": "Jesper Bratt",
-    "reason": "LW \u00b7 Face",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Out",
-    "team": "NJ",
-    "tip": "Sat 3:00 PM",
-    "tip_sort": "1205-1500"
-   },
-   "doc_id": "nhl-nj-jesper-bratt"
   },
   {
    "collection": "injuries",
@@ -751,10 +708,32 @@
     "away": "COL",
     "home": "NYR",
     "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "23 min a game \u00b7 30 points in 28 games = 13% of NYR's points"
+    },
+    "player": "Adam Fox",
+    "reason": "D",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Day-To-Day",
+    "team": "NYR",
+    "tip": "Sat 7:00 PM",
+    "tip_sort": "1205-1900"
+   },
+   "doc_id": "nhl-nyr-adam-fox"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "COL",
+    "home": "NYR",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "17 min a game \u00b7 12 points in 22 games = 6% of NYR's points"
+     "why": "17 min a game \u00b7 12 points in 22 games = 5% of NYR's points"
     },
     "note": "Upgraded from out",
     "player": "Pavel Dorofeyev",
@@ -767,28 +746,6 @@
     "tip_sort": "1205-1900"
    },
    "doc_id": "nhl-nyr-pavel-dorofeyev"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "NJ",
-    "home": "PIT",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "13 min a game \u00b7 7 points in 28 games = 3% of PIT's points"
-    },
-    "player": "Connor Dewar",
-    "reason": "C",
-    "sport": "NHL",
-    "starter": false,
-    "status": "Day-To-Day",
-    "team": "PIT",
-    "tip": "Sat 3:00 PM",
-    "tip_sort": "1205-1500"
-   },
-   "doc_id": "nhl-pit-connor-dewar"
   },
   {
    "collection": "injuries",
@@ -1201,13 +1158,14 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "19 min a game \u00b7 23 points in 27 games = 9% of VGK's points"
+     "why": "19 min a game \u00b7 23 points in 27 games = 8% of VGK's points"
     },
+    "note": "Downgraded from day-to-day",
     "player": "Mark Stone",
     "reason": "RW",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "VGK",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
@@ -1235,30 +1193,8 @@
     "tip_sort": "1205-1530"
    },
    "doc_id": "nhl-wsh-jakob-chychrun"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "WSH",
-    "home": "CGY",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "14 min a game \u00b7 14 points in 21 games = 6% of WSH's points"
-    },
-    "player": "Jordan Kyrou",
-    "reason": "RW \u00b7 Upper body",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Injured Reserve",
-    "team": "WSH",
-    "tip": "Sat 3:30 PM",
-    "tip_sort": "1205-1530"
-   },
-   "doc_id": "nhl-wsh-jordan-kyrou"
   }
  ],
- "generated_at": "2026-12-04T16:54:34Z",
+ "generated_at": "2026-12-04T23:50:26Z",
  "source": "ESPN injury feed; role scale from stats/nhl (tools/injuries_export.py)"
 }

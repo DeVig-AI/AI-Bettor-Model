@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Fri Dec 4 \u00b7 11:54 AM ET",
+    "as_of": "Fri Dec 4 \u00b7 6:50 PM ET",
     "date": "2026-12-04",
     "sport": "EPL"
    },
@@ -986,6 +986,28 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
+     "why": "Started 7 of HUL's 13 league matches"
+    },
+    "player": "Matt Crooks",
+    "reason": "Head injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": false,
+    "status": "75% to play",
+    "team": "HUL",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-hul-matt-crooks"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HUL",
+    "home": "BOU",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
      "why": "Started 0 of HUL's 13 league matches"
     },
     "player": "Eliot Matazo",
@@ -1130,6 +1152,28 @@
     "tip_sort": "1205-1000"
    },
    "doc_id": "epl-hul-elliot-stroud"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HUL",
+    "home": "BOU",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 10 of HUL's 13 league matches \u00b7 a goal or assist on 2 of their 17 goals (12%)"
+    },
+    "player": "Nobel Mendy",
+    "reason": "Head injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": true,
+    "status": "75% to play",
+    "team": "HUL",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-hul-nobel-mendy"
   },
   {
    "collection": "injuries",
@@ -1539,10 +1583,10 @@
      "why": "Started 3 of NEW's 13 league matches"
     },
     "player": "Joelinton",
-    "reason": "Unspecified injury - Unknown return date",
+    "reason": "Unspecified injury - 50% chance of playing",
     "sport": "EPL",
     "starter": false,
-    "status": "Out",
+    "status": "50% to play",
     "team": "NEW",
     "tip": "Sun 9:00 AM",
     "tip_sort": "1206-0900"
@@ -1990,6 +2034,6 @@
    "doc_id": "epl-sun-brian-brobbey"
   }
  ],
- "generated_at": "2026-12-04T16:54:34Z",
+ "generated_at": "2026-12-04T23:50:27Z",
  "source": "Fantasy Premier League player status; role scale from its starts and goals (tools/injuries_export.py)"
 }

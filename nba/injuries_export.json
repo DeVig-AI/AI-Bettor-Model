@@ -3,19 +3,15 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Dec 4 \u00b7 11:45 AM ET report",
+    "as_of": "Dec 4 \u00b7 6:45 PM ET report",
     "date": "2026-12-04",
     "not_submitted": {
-     "BOS@DET": [
-      "BOS",
-      "DET"
-     ],
      "MEM@POR": [
       "MEM",
       "POR"
      ]
     },
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45AM.pdf",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_45PM.pdf",
     "sport": "NBA"
    },
    "doc_id": "nba-meta"
@@ -349,8 +345,96 @@
     "tip_sort": "12042130"
    },
    "doc_id": "nba-dal-marcus-sasser"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DET",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "35 min \u00b7 24.2 pts a game = 22% of DET's points"
+    },
+    "player": "Cade Cunningham",
+    "reason": "Right Knee Tendinopathy",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sat 7:30 PM",
+    "tip_sort": "12051930"
+   },
+   "doc_id": "nba-det-cade-cunningham"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DET",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "28 min \u00b7 19.5 pts a game = 17% of DET's points (last season)"
+    },
+    "player": "Jalen Duren",
+    "reason": "Right Hamstring Strain, Left Ankle Sprain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sat 7:30 PM",
+    "tip_sort": "12051930"
+   },
+   "doc_id": "nba-det-jalen-duren"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DET",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "4 min \u00b7 2.2 pts a game = 2% of DET's points"
+    },
+    "player": "Ebuka Okorie",
+    "reason": "Left Oblique Strain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Questionable",
+    "team": "DET",
+    "tip": "Sat 7:30 PM",
+    "tip_sort": "12051930"
+   },
+   "doc_id": "nba-det-ebuka-okorie"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BOS",
+    "home": "DET",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "7 min \u00b7 2.0 pts a game = 2% of DET's points"
+    },
+    "player": "Taurean Prince",
+    "reason": "Right Knee Arthroscopy",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "DET",
+    "tip": "Sat 7:30 PM",
+    "tip_sort": "12051930"
+   },
+   "doc_id": "nba-det-taurean-prince"
   }
  ],
- "generated_at": "2026-12-04T16:54:32Z",
- "source": "NBA official injury report (Injury-Report_2026-12-04_11_45AM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
+ "generated_at": "2026-12-04T23:50:25Z",
+ "source": "NBA official injury report (Injury-Report_2026-12-04_06_45PM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
 }
