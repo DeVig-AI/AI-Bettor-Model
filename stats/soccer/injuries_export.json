@@ -3,8 +3,8 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Thu Dec 3 \u00b7 6:23 AM ET",
-    "date": "2026-12-03",
+    "as_of": "Fri Dec 4 \u00b7 2:49 AM ET",
+    "date": "2026-12-04",
     "sport": "EPL"
    },
    "doc_id": "epl-meta"
@@ -741,6 +741,28 @@
     "away": "CRY",
     "home": "AVL",
     "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 13 of CRY's 12 league matches \u00b7 a goal or assist on 2 of their 14 goals (14%)"
+    },
+    "player": "Tyrick Mitchell",
+    "reason": "Unspecified injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": true,
+    "status": "75% to play",
+    "team": "CRY",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-cry-tyrick-mitchell"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CRY",
+    "home": "AVL",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -791,10 +813,10 @@
      "why": "Started 2 of CRY's 12 league matches"
     },
     "player": "Takehiro Tomiyasu",
-    "reason": "Calf injury - 25% chance of playing",
+    "reason": "Calf injury - 50% chance of playing",
     "sport": "EPL",
     "starter": false,
-    "status": "Doubtful",
+    "status": "50% to play",
     "team": "CRY",
     "tip": "Sat 10:00 AM",
     "tip_sort": "1205-1000"
@@ -983,6 +1005,28 @@
     "away": "HUL",
     "home": "BOU",
     "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 8 of HUL's 12 league matches \u00b7 a goal or assist on 1 of their 16 goals (6%)"
+    },
+    "player": "Ryan Giles",
+    "reason": "Thigh injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": true,
+    "status": "75% to play",
+    "team": "HUL",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-hul-ryan-giles"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HUL",
+    "home": "BOU",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -1112,6 +1156,50 @@
   {
    "collection": "injuries",
    "data": {
+    "away": "HUL",
+    "home": "BOU",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Started 10 of HUL's 12 league matches \u00b7 a goal or assist on 1 of their 16 goals (6%)"
+    },
+    "player": "Elliot Stroud",
+    "reason": "Calf injury - 25% chance of playing",
+    "sport": "EPL",
+    "starter": true,
+    "status": "Doubtful",
+    "team": "HUL",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-hul-elliot-stroud"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HUL",
+    "home": "BOU",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Started 2 of HUL's 12 league matches"
+    },
+    "player": "Brooke Norton-Cuffy",
+    "reason": "Knee injury - 75% chance of playing",
+    "sport": "EPL",
+    "starter": false,
+    "status": "75% to play",
+    "team": "HUL",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-hul-brooke-norton-cuffy"
+  },
+  {
+   "collection": "injuries",
+   "data": {
     "away": "IPS",
     "home": "LEE",
     "impact": {
@@ -1121,15 +1209,37 @@
      "why": "Started 10 of LEE's 12 league matches \u00b7 a goal or assist on 2 of their 17 goals (12%)"
     },
     "player": "Gabriel Gudmundsson",
-    "reason": "Back injury - 75% chance of playing",
+    "reason": "Back injury - 50% chance of playing",
     "sport": "EPL",
     "starter": true,
-    "status": "75% to play",
+    "status": "50% to play",
     "team": "LEE",
     "tip": "Sat 10:00 AM",
     "tip_sort": "1205-1000"
    },
    "doc_id": "epl-lee-gabriel-gudmundsson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "IPS",
+    "home": "LEE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Started 1 of LEE's 12 league matches"
+    },
+    "player": "Daniel James",
+    "reason": "Hamstring injury - Unknown return date",
+    "sport": "EPL",
+    "starter": false,
+    "status": "Out",
+    "team": "LEE",
+    "tip": "Sat 10:00 AM",
+    "tip_sort": "1205-1000"
+   },
+   "doc_id": "epl-lee-daniel-james"
   },
   {
    "collection": "injuries",
@@ -1624,28 +1734,6 @@
      "bars": 1,
      "label": "Minor",
      "level": "minor",
-     "why": "Started 1 of TOT's 12 league matches"
-    },
-    "player": "Tosin Adarabioyo",
-    "reason": "Calf injury - 75% chance of playing",
-    "sport": "EPL",
-    "starter": false,
-    "status": "75% to play",
-    "team": "TOT",
-    "tip": "Sun 11:30 AM",
-    "tip_sort": "1206-1130"
-   },
-   "doc_id": "epl-tot-tosin-adarabioyo"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "ARS",
-    "home": "TOT",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
      "why": "Started 4 of TOT's 12 league matches"
     },
     "player": "S\u00e1vio",
@@ -1724,28 +1812,6 @@
     "tip_sort": "1206-1130"
    },
    "doc_id": "epl-tot-wilson-odobert"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "ARS",
-    "home": "TOT",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "Started 2 of TOT's 12 league matches"
-    },
-    "player": "Lucas Bergvall",
-    "reason": "Illness - 75% chance of playing",
-    "sport": "EPL",
-    "starter": false,
-    "status": "75% to play",
-    "team": "TOT",
-    "tip": "Sun 11:30 AM",
-    "tip_sort": "1206-1130"
-   },
-   "doc_id": "epl-tot-lucas-bergvall"
   },
   {
    "collection": "injuries",
@@ -1891,10 +1957,10 @@
      "why": "Started 0 of SUN's 12 league matches \u00b7 a goal or assist on 1 of their 8 goals (12%)"
     },
     "player": "Habib Diarra",
-    "reason": "Muscular injury - Unknown return date",
+    "reason": "Muscular injury - 50% chance of playing",
     "sport": "EPL",
     "starter": false,
-    "status": "Out",
+    "status": "50% to play",
     "team": "SUN",
     "tip": "Sun 9:00 AM",
     "tip_sort": "1206-0900"
@@ -1957,10 +2023,10 @@
      "why": "Started 8 of SUN's 12 league matches \u00b7 a goal or assist on 4 of their 8 goals (50%)"
     },
     "player": "Brian Brobbey",
-    "reason": "Muscular injury - Unknown return date",
+    "reason": "Muscular injury - 50% chance of playing",
     "sport": "EPL",
     "starter": true,
-    "status": "Out",
+    "status": "50% to play",
     "team": "SUN",
     "tip": "Sun 9:00 AM",
     "tip_sort": "1206-0900"
@@ -1968,6 +2034,6 @@
    "doc_id": "epl-sun-brian-brobbey"
   }
  ],
- "generated_at": "2026-12-03T11:23:51Z",
+ "generated_at": "2026-12-04T07:49:43Z",
  "source": "Fantasy Premier League player status; role scale from its starts and goals (tools/injuries_export.py)"
 }
