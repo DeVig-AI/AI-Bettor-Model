@@ -1,28 +1,49 @@
 {
- "generated_at": "2026-12-03T19:40:43Z",
+ "generated_at": "2026-12-04T10:20:50Z",
  "slot": "SOCCER.ml",
  "champion": "devigsoccer",
  "model": "soccer-v1",
  "rule": "CHAMPION_CHALLENGER_V4_PREREG.md",
  "note": "Locked at the last hourly run before kickoff; 90-minute result; log loss of the chance given to what happened (lower is better). New, not proven: nothing is bet.",
  "devig": {
-  "games": 155,
-  "log_loss": 0.9621,
-  "picked_right": 0.5871
+  "games": 156,
+  "log_loss": 0.964,
+  "picked_right": 0.5833
  },
  "shared": {
   "devig": {
-   "games": 155,
-   "log_loss": 0.9621,
-   "picked_right": 0.5871
+   "games": 156,
+   "log_loss": 0.964,
+   "picked_right": 0.5833
   },
   "kalshi": {
-   "games": 155,
-   "log_loss": 0.946,
-   "picked_right": 0.5484
+   "games": 156,
+   "log_loss": 0.9486,
+   "picked_right": 0.5449
   }
  },
  "recent": [
+  {
+   "game_id": "401878749",
+   "league": "EPL",
+   "kickoff": "2026-12-03T20:00Z",
+   "home_name": "Tottenham Hotspur",
+   "away_name": "Fulham",
+   "result": [
+    1,
+    1
+   ],
+   "model": [
+    0.4214,
+    0.2824,
+    0.2962
+   ],
+   "kalshi": [
+    0.5477,
+    0.2563,
+    0.196
+   ]
+  },
   {
    "game_id": "401882700",
    "league": "LALIGA",
@@ -420,27 +441,6 @@
     0.3568,
     0.2764,
     0.3668
-   ]
-  },
-  {
-   "game_id": "401874769",
-   "league": "SERIEA",
-   "kickoff": "2026-11-29T17:00Z",
-   "home_name": "AS Roma",
-   "away_name": "Monza",
-   "result": [
-    4,
-    0
-   ],
-   "model": [
-    0.8011,
-    0.1274,
-    0.0715
-   ],
-   "kalshi": [
-    0.8191,
-    0.1156,
-    0.0653
    ]
   }
  ]

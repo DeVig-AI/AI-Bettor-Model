@@ -4,7 +4,7 @@
  "version": "v0",
  "kind": "spread",
  "tested": true,
- "updated": "2026-12-03T19:40:48+00:00",
+ "updated": "2026-12-04T10:20:51+00:00",
  "live_since": "2026-11-04",
  "tests": [
   {
@@ -22,6 +22,30 @@
  ],
  "picks": [
   {
+   "id": "401909450",
+   "date": "2026-12-04",
+   "start": "2026-12-05T00:00Z",
+   "game": "PHI @ ATL",
+   "home": "ATL",
+   "away": "PHI",
+   "home_id": "1",
+   "away_id": "20",
+   "book": "DraftKings",
+   "result": null,
+   "final": null,
+   "type": "side",
+   "pick": "PHI",
+   "line": -1.5,
+   "score": 2.5,
+   "why_for": [
+    "Jaylen Brown (21 points a game) is out",
+    "Line tell: the line rates PHI 4.5 points better than results so far",
+    "Fade the line move: PHI went from -3.5 to -1.5",
+    "ATL: CJ McCollum (14 points a game) is out"
+   ],
+   "why_opp": []
+  },
+  {
    "id": "401910087",
    "date": "2026-12-03",
    "start": "2026-12-04T01:00Z",
@@ -31,8 +55,8 @@
    "home_id": "4",
    "away_id": "5",
    "book": "DraftKings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "CLE 116, CHI 104",
    "type": "side",
    "pick": "CLE",
    "line": -4.5,
@@ -2191,6 +2215,28 @@
  ],
  "reads": [
   {
+   "id": "401909453",
+   "date": "2026-12-05",
+   "start": "2026-12-06T03:00Z",
+   "game": "MEM @ POR",
+   "home": "POR",
+   "away": "MEM",
+   "home_id": "22",
+   "away_id": "29",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
+   "id": "401909452",
+   "date": "2026-12-05",
+   "start": "2026-12-06T00:30Z",
+   "game": "BOS @ DET",
+   "home": "DET",
+   "away": "BOS",
+   "home_id": "8",
+   "away_id": "2",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
    "id": "401909451",
    "date": "2026-12-04",
    "start": "2026-12-05T02:30Z",
@@ -2199,7 +2245,25 @@
    "away": "SA",
    "home_id": "6",
    "away_id": "24",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "SA",
+    "score": 1.5,
+    "capped": false,
+    "why_for": [
+     "Line tell: the line rates SA 5.5 points better than results so far"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": "UNDER",
+    "line": 224.5,
+    "score": 1.0,
+    "why_for": [
+     "Fade the inflated total: 221.5 to 224.5"
+    ],
+    "why_opp": []
+   }
   },
   {
    "id": "401909450",
@@ -2210,7 +2274,26 @@
    "away": "PHI",
    "home_id": "1",
    "away_id": "20",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "PHI",
+    "score": 2.5,
+    "capped": false,
+    "why_for": [
+     "Jaylen Brown (21 points a game) is out",
+     "Line tell: the line rates PHI 4.5 points better than results so far",
+     "Fade the line move: PHI went from -3.5 to -1.5",
+     "ATL: CJ McCollum (14 points a game) is out"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": null,
+    "line": 226.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401910089",
@@ -2639,245 +2722,6 @@
     "why_opp": [
      "PHI on tired legs (back-to-back)"
     ]
-   }
-  },
-  {
-   "id": "401910074",
-   "date": "2026-12-01",
-   "start": "2026-12-02T04:00Z",
-   "game": "MIN @ POR",
-   "home": "POR",
-   "away": "MIN",
-   "home_id": "22",
-   "away_id": "16",
-   "note": null,
-   "side": {
-    "lean": null,
-    "score": 0.0,
-    "capped": false,
-    "why_for": [
-     "Anthony Edwards (33 points a game) is out",
-     "POR: Damian Lillard (21 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "OVER",
-    "line": 217.5,
-    "score": 2.5,
-    "why_for": [
-     "Pace: their games average 224 points, the total is 217.5",
-     "Buy low on the dropping total: 221.5 to 217.5"
-    ],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910075",
-   "date": "2026-12-01",
-   "start": "2026-12-02T03:00Z",
-   "game": "UTAH @ GS",
-   "home": "GS",
-   "away": "UTAH",
-   "home_id": "9",
-   "away_id": "26",
-   "note": null,
-   "side": {
-    "lean": null,
-    "score": 0.0,
-    "capped": false,
-    "why_for": [
-     "Lauri Markkanen (18 points a game) is out",
-     "GS: Stephen Curry (28 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "OVER",
-    "line": 216.5,
-    "score": 1.5,
-    "why_for": [
-     "Pace: their games average 223 points, the total is 216.5"
-    ],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910073",
-   "date": "2026-12-01",
-   "start": "2026-12-02T02:00Z",
-   "game": "LAC @ PHX",
-   "home": "PHX",
-   "away": "LAC",
-   "home_id": "21",
-   "away_id": "12",
-   "note": null,
-   "side": {
-    "lean": null,
-    "score": 0.0,
-    "capped": false,
-    "why_for": [],
-    "why_opp": []
-   },
-   "total": {
-    "lean": null,
-    "line": 222.5,
-    "score": 0.0,
-    "why_for": [],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910072",
-   "date": "2026-12-01",
-   "start": "2026-12-02T01:30Z",
-   "game": "TOR @ HOU",
-   "home": "HOU",
-   "away": "TOR",
-   "home_id": "10",
-   "away_id": "28",
-   "note": null,
-   "side": {
-    "lean": "HOU",
-    "score": 1.5,
-    "capped": false,
-    "why_for": [
-     "Second night of a back-to-back",
-     "TOR: RJ Barrett (21 points a game) is out",
-     "TOR: Kawhi Leonard (20 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "OVER",
-    "line": 214.5,
-    "score": 3.0,
-    "why_for": [
-     "HOU on tired legs (back-to-back)",
-     "Pace: their games average 225 points, the total is 214.5",
-     "Buy low on the dropping total: 220.5 to 214.5"
-    ],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910071",
-   "date": "2026-12-01",
-   "start": "2026-12-02T01:00Z",
-   "game": "NY @ CHI",
-   "home": "CHI",
-   "away": "NY",
-   "home_id": "4",
-   "away_id": "18",
-   "note": null,
-   "side": {
-    "lean": "NY",
-    "score": 5.5,
-    "capped": false,
-    "why_for": [
-     "Bounce-back spot after losing by 24",
-     "Line tell: the line rates NY 5.9 points better than results so far",
-     "CHI: Norman Powell (21 points a game) is out",
-     "CHI: Caleb Wilson (19 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": null,
-    "line": 221.5,
-    "score": 0.0,
-    "why_for": [],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910070",
-   "date": "2026-12-01",
-   "start": "2026-12-02T00:30Z",
-   "game": "ATL @ MIA",
-   "home": "MIA",
-   "away": "ATL",
-   "home_id": "14",
-   "away_id": "1",
-   "note": null,
-   "side": {
-    "lean": "MIA",
-    "score": 1.5,
-    "capped": false,
-    "why_for": [
-     "ATL: CJ McCollum (14 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": null,
-    "line": 235.5,
-    "score": 0.0,
-    "why_for": [],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910068",
-   "date": "2026-12-01",
-   "start": "2026-12-02T00:00Z",
-   "game": "IND @ CLE",
-   "home": "CLE",
-   "away": "IND",
-   "home_id": "5",
-   "away_id": "11",
-   "note": null,
-   "side": {
-    "lean": "CLE",
-    "score": 1.0,
-    "capped": false,
-    "why_for": [
-     "Evan Mobley (17 points a game) is out",
-     "Fade the line move: CLE went from -5.5 to -3.5",
-     "IND: Tyrese Haliburton (22 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "UNDER",
-    "line": 238.5,
-    "score": 1.5,
-    "why_for": [
-     "Pace: their games average 230 points, the total is 238.5"
-    ],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910069",
-   "date": "2026-12-01",
-   "start": "2026-12-02T00:00Z",
-   "game": "MEM @ PHI",
-   "home": "PHI",
-   "away": "MEM",
-   "home_id": "20",
-   "away_id": "29",
-   "note": null,
-   "side": {
-    "lean": "PHI",
-    "score": 2.5,
-    "capped": false,
-    "why_for": [
-     "Bounce-back spot after losing by 38",
-     "Jaylen Brown (21 points a game) is out",
-     "Line tell: the line rates PHI 5.5 points better than results so far",
-     "MEM: Cameron Boozer (17 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "OVER",
-    "line": 225.5,
-    "score": 1.0,
-    "why_for": [
-     "Buy low on the dropping total: 228.5 to 225.5"
-    ],
-    "why_opp": []
    }
   }
  ]
