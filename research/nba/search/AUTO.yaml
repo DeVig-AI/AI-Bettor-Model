@@ -127,3 +127,377 @@ generations:
     - 0.6125
     - 0.85
     - 1.0
+- generation: 4
+  at: '2026-12-05T19:26:02Z'
+  round: 628
+  ladders:
+    carry:
+    - 0.0
+    - 0.15
+    - 0.225
+    hfa_elo:
+    - 3
+    - 9
+    - 15
+    - 22
+    hfa_pts:
+    - 0.25
+    - 0.625
+    - 0.875
+    k:
+    - 3
+    margin_cap:
+    - 9
+    market_blend:
+    - 0.9062
+    - 0.9688
+    prior_w:
+    - 30.0
+    - 36.0
+    - 48.0
+    revert:
+    - 0.725
+    - 0.775
+    - 0.85
+    - 1.0
+    season_carry:
+    - 0.6062
+    - 0.6188
+    - 0.95
+  signals:
+  - id: off-3pa-rate~h5
+    kind: team
+    side: offense
+    num: &id001
+      fg3a: 1
+    den: fga
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of off-3pa-rate (half-life 5, carry 0.5): Share of shots that are threes; shot selection drives
+      efficiency and how much a team''s scoring varies.'
+    variant_of: off-3pa-rate
+    markets:
+    - spread
+    - total
+  - id: off-3pa-rate~h20
+    kind: team
+    side: offense
+    num: *id001
+    den: fga
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of off-3pa-rate (half-life 20, carry 0.5): Share of shots that are threes; shot selection drives
+      efficiency and how much a team''s scoring varies.'
+    variant_of: off-3pa-rate
+    markets:
+    - spread
+    - total
+  - id: off-3pa-rate~c0.3
+    kind: team
+    side: offense
+    num: *id001
+    den: fga
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of off-3pa-rate (half-life 10, carry 0.3): Share of shots that are threes; shot selection drives
+      efficiency and how much a team''s scoring varies.'
+    variant_of: off-3pa-rate
+    markets:
+    - spread
+    - total
+  - id: off-3pa-rate~c0.7
+    kind: team
+    side: offense
+    num: *id001
+    den: fga
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of off-3pa-rate (half-life 10, carry 0.7): Share of shots that are threes; shot selection drives
+      efficiency and how much a team''s scoring varies.'
+    variant_of: off-3pa-rate
+    markets:
+    - spread
+    - total
+  - id: def-tov-rate~h5
+    kind: team
+    side: defense
+    num: &id002
+      tov: 1
+    den: poss
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of def-tov-rate (half-life 5, carry 0.5): Turnovers forced per possession, the defensive side
+      of the second factor.'
+    variant_of: def-tov-rate
+    markets:
+    - spread
+    - total
+  - id: def-tov-rate~h20
+    kind: team
+    side: defense
+    num: *id002
+    den: poss
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of def-tov-rate (half-life 20, carry 0.5): Turnovers forced per possession, the defensive side
+      of the second factor.'
+    variant_of: def-tov-rate
+    markets:
+    - spread
+    - total
+  - id: def-tov-rate~c0.3
+    kind: team
+    side: defense
+    num: *id002
+    den: poss
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of def-tov-rate (half-life 10, carry 0.3): Turnovers forced per possession, the defensive side
+      of the second factor.'
+    variant_of: def-tov-rate
+    markets:
+    - spread
+    - total
+  - id: def-tov-rate~c0.7
+    kind: team
+    side: defense
+    num: *id002
+    den: poss
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of def-tov-rate (half-life 10, carry 0.7): Turnovers forced per possession, the defensive side
+      of the second factor.'
+    variant_of: def-tov-rate
+    markets:
+    - spread
+    - total
+  - id: def-oreb~h5
+    kind: team
+    side: defense
+    num: &id003
+      oreb: 1
+    den: poss
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of def-oreb (half-life 5, carry 0.5): Offensive rebounds allowed per possession, how well a
+      defense finishes possessions with a rebound.'
+    variant_of: def-oreb
+    markets:
+    - spread
+    - total
+  - id: def-oreb~h20
+    kind: team
+    side: defense
+    num: *id003
+    den: poss
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of def-oreb (half-life 20, carry 0.5): Offensive rebounds allowed per possession, how well
+      a defense finishes possessions with a rebound.'
+    variant_of: def-oreb
+    markets:
+    - spread
+    - total
+  - id: def-oreb~c0.3
+    kind: team
+    side: defense
+    num: *id003
+    den: poss
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of def-oreb (half-life 10, carry 0.3): Offensive rebounds allowed per possession, how well
+      a defense finishes possessions with a rebound.'
+    variant_of: def-oreb
+    markets:
+    - spread
+    - total
+  - id: def-oreb~c0.7
+    kind: team
+    side: defense
+    num: *id003
+    den: poss
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of def-oreb (half-life 10, carry 0.7): Offensive rebounds allowed per possession, how well
+      a defense finishes possessions with a rebound.'
+    variant_of: def-oreb
+    markets:
+    - spread
+    - total
+  - id: off-tov-rate~h5
+    kind: team
+    side: offense
+    num: &id004
+      tov: 1
+    den: poss
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of off-tov-rate (half-life 5, carry 0.5): Turnovers per possession, the second of the four
+      factors; a turnover is a possession with no shot.'
+    variant_of: off-tov-rate
+    markets:
+    - spread
+    - total
+  - id: off-tov-rate~h20
+    kind: team
+    side: offense
+    num: *id004
+    den: poss
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of off-tov-rate (half-life 20, carry 0.5): Turnovers per possession, the second of the four
+      factors; a turnover is a possession with no shot.'
+    variant_of: off-tov-rate
+    markets:
+    - spread
+    - total
+  - id: off-tov-rate~c0.3
+    kind: team
+    side: offense
+    num: *id004
+    den: poss
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of off-tov-rate (half-life 10, carry 0.3): Turnovers per possession, the second of the four
+      factors; a turnover is a possession with no shot.'
+    variant_of: off-tov-rate
+    markets:
+    - spread
+    - total
+  - id: off-tov-rate~c0.7
+    kind: team
+    side: offense
+    num: *id004
+    den: poss
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of off-tov-rate (half-life 10, carry 0.7): Turnovers per possession, the second of the four
+      factors; a turnover is a possession with no shot.'
+    variant_of: off-tov-rate
+    markets:
+    - spread
+    - total
+  - id: def-ft-rate~h5
+    kind: team
+    side: defense
+    num: &id005
+      fta: 1
+    den: fga
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of def-ft-rate (half-life 5, carry 0.5): Free-throw attempts allowed per field-goal attempt,
+      how often a defense fouls.'
+    variant_of: def-ft-rate
+    markets:
+    - spread
+    - total
+  - id: def-ft-rate~h20
+    kind: team
+    side: defense
+    num: *id005
+    den: fga
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of def-ft-rate (half-life 20, carry 0.5): Free-throw attempts allowed per field-goal attempt,
+      how often a defense fouls.'
+    variant_of: def-ft-rate
+    markets:
+    - spread
+    - total
+  - id: def-ft-rate~c0.3
+    kind: team
+    side: defense
+    num: *id005
+    den: fga
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of def-ft-rate (half-life 10, carry 0.3): Free-throw attempts allowed per field-goal attempt,
+      how often a defense fouls.'
+    variant_of: def-ft-rate
+    markets:
+    - spread
+    - total
+  - id: def-ft-rate~c0.7
+    kind: team
+    side: defense
+    num: *id005
+    den: fga
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of def-ft-rate (half-life 10, carry 0.7): Free-throw attempts allowed per field-goal attempt,
+      how often a defense fouls.'
+    variant_of: def-ft-rate
+    markets:
+    - spread
+    - total
+  - id: off-oreb~h5
+    kind: team
+    side: offense
+    num: &id006
+      oreb: 1
+    den: poss
+    halflife: 5
+    carry: 0.5
+    reason: 'Automatic variant of off-oreb (half-life 5, carry 0.5): Offensive rebounds per possession, the third factor (second
+      chances), per possession so pace does not inflate it.'
+    variant_of: off-oreb
+    markets:
+    - spread
+    - total
+  - id: off-oreb~h20
+    kind: team
+    side: offense
+    num: *id006
+    den: poss
+    halflife: 20
+    carry: 0.5
+    reason: 'Automatic variant of off-oreb (half-life 20, carry 0.5): Offensive rebounds per possession, the third factor
+      (second chances), per possession so pace does not inflate it.'
+    variant_of: off-oreb
+    markets:
+    - spread
+    - total
+  - id: off-oreb~c0.3
+    kind: team
+    side: offense
+    num: *id006
+    den: poss
+    halflife: 10.0
+    carry: 0.3
+    reason: 'Automatic variant of off-oreb (half-life 10, carry 0.3): Offensive rebounds per possession, the third factor
+      (second chances), per possession so pace does not inflate it.'
+    variant_of: off-oreb
+    markets:
+    - spread
+    - total
+  - id: off-oreb~c0.7
+    kind: team
+    side: offense
+    num: *id006
+    den: poss
+    halflife: 10.0
+    carry: 0.7
+    reason: 'Automatic variant of off-oreb (half-life 10, carry 0.7): Offensive rebounds per possession, the third factor
+      (second chances), per possession so pace does not inflate it.'
+    variant_of: off-oreb
+    markets:
+    - spread
+    - total
+  signal_bases:
+    spread:
+    - type: srs
+      params:
+        carry: 0.5
+        hfa_pts: 0.5
+        margin_cap: null
+        prior_w: 28.0
+    total:
+    - type: team_rating
+      params:
+        def_weight: 0.5
+        halflife: 10
+        league_window: 2460
+        metric: points
+        pace: none
+        season_carry: 0.85
+  signal_sets: 1
