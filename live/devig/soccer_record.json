@@ -1,28 +1,112 @@
 {
- "generated_at": "2026-12-04T19:15:07Z",
+ "generated_at": "2026-12-05T01:54:30Z",
  "slot": "SOCCER.ml",
  "champion": "devigsoccer",
  "model": "soccer-v1",
  "rule": "CHAMPION_CHALLENGER_V4_PREREG.md",
  "note": "Locked at the last hourly run before kickoff; 90-minute result; log loss of the chance given to what happened (lower is better). New, not proven: nothing is bet.",
  "devig": {
-  "games": 156,
-  "log_loss": 0.964,
-  "picked_right": 0.5833
+  "games": 160,
+  "log_loss": 0.9622,
+  "picked_right": 0.5813
  },
  "shared": {
   "devig": {
-   "games": 156,
-   "log_loss": 0.964,
-   "picked_right": 0.5833
+   "games": 160,
+   "log_loss": 0.9622,
+   "picked_right": 0.5813
   },
   "kalshi": {
-   "games": 156,
-   "log_loss": 0.9486,
-   "picked_right": 0.5449
+   "games": 160,
+   "log_loss": 0.9465,
+   "picked_right": 0.5437
   }
  },
  "recent": [
+  {
+   "game_id": "401882786",
+   "league": "LALIGA",
+   "kickoff": "2026-12-04T20:00Z",
+   "home_name": "Alav\u00e9s",
+   "away_name": "Espanyol",
+   "result": [
+    2,
+    2
+   ],
+   "model": [
+    0.4489,
+    0.2952,
+    0.2558
+   ],
+   "kalshi": [
+    0.5025,
+    0.2736,
+    0.2239
+   ]
+  },
+  {
+   "game_id": "401876378",
+   "league": "LIGUE1",
+   "kickoff": "2026-12-04T19:45Z",
+   "home_name": "Toulouse",
+   "away_name": "Paris Saint-Germain",
+   "result": [
+    0,
+    2
+   ],
+   "model": [
+    0.2096,
+    0.233,
+    0.5574
+   ],
+   "kalshi": [
+    0.1256,
+    0.1759,
+    0.6985
+   ]
+  },
+  {
+   "game_id": "401874984",
+   "league": "SERIEA",
+   "kickoff": "2026-12-04T19:45Z",
+   "home_name": "Bologna",
+   "away_name": "AS Roma",
+   "result": [
+    1,
+    0
+   ],
+   "model": [
+    0.2047,
+    0.2314,
+    0.5639
+   ],
+   "kalshi": [
+    0.194,
+    0.2537,
+    0.5522
+   ]
+  },
+  {
+   "game_id": "401884718",
+   "league": "BUND",
+   "kickoff": "2026-12-04T19:30Z",
+   "home_name": "Bayern Munich",
+   "away_name": "SC Paderborn 07",
+   "result": [
+    1,
+    0
+   ],
+   "model": [
+    0.8423,
+    0.1055,
+    0.0522
+   ],
+   "kalshi": [
+    0.8492,
+    0.0955,
+    0.0553
+   ]
+  },
   {
    "game_id": "401878749",
    "league": "EPL",
@@ -357,90 +441,6 @@
     0.455,
     0.265,
     0.28
-   ]
-  },
-  {
-   "game_id": "401876389",
-   "league": "LIGUE1",
-   "kickoff": "2026-11-29T19:45Z",
-   "home_name": "Lyon",
-   "away_name": "AS Monaco",
-   "result": [
-    1,
-    3
-   ],
-   "model": [
-    0.4645,
-    0.2487,
-    0.2868
-   ],
-   "kalshi": [
-    0.4229,
-    0.2736,
-    0.3035
-   ]
-  },
-  {
-   "game_id": "401874994",
-   "league": "SERIEA",
-   "kickoff": "2026-11-29T19:45Z",
-   "home_name": "Como",
-   "away_name": "Juventus",
-   "result": [
-    3,
-    0
-   ],
-   "model": [
-    0.364,
-    0.2835,
-    0.3525
-   ],
-   "kalshi": [
-    0.4975,
-    0.2764,
-    0.2261
-   ]
-  },
-  {
-   "game_id": "401884727",
-   "league": "BUND",
-   "kickoff": "2026-11-29T18:30Z",
-   "home_name": "Borussia Dortmund",
-   "away_name": "Bayer Leverkusen",
-   "result": [
-    1,
-    2
-   ],
-   "model": [
-    0.5099,
-    0.2328,
-    0.2574
-   ],
-   "kalshi": [
-    0.4573,
-    0.2362,
-    0.3065
-   ]
-  },
-  {
-   "game_id": "401882795",
-   "league": "LALIGA",
-   "kickoff": "2026-11-29T17:30Z",
-   "home_name": "Celta Vigo",
-   "away_name": "Villarreal",
-   "result": [
-    1,
-    2
-   ],
-   "model": [
-    0.3583,
-    0.2647,
-    0.377
-   ],
-   "kalshi": [
-    0.3568,
-    0.2764,
-    0.3668
    ]
   }
  ]
