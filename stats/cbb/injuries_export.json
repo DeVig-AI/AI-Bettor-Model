@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sat Dec 5 \u00b7 2:30 AM ET",
+    "as_of": "Sat Dec 5 \u00b7 12:05 PM ET",
     "date": "2026-12-05",
     "sport": "CBB"
    },
@@ -457,6 +457,23 @@
     "away": "KU",
     "home": "MIZ",
     "impact": null,
+    "player": "Dennis Parker Jr.",
+    "reason": "G \u00b7 Knee \u00b7 reported Dec 4",
+    "sport": "CBB",
+    "starter": false,
+    "status": "Out",
+    "team": "KU",
+    "tip": "Sun 5:00 PM",
+    "tip_sort": "1206-1700"
+   },
+   "doc_id": "cbb-ku-dennis-parker"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "KU",
+    "home": "MIZ",
+    "impact": null,
     "player": "Tyran Stokes",
     "reason": "G \u00b7 Ankle \u00b7 reported Nov 16",
     "sport": "CBB",
@@ -607,31 +624,15 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "MEM",
-    "home": "BAY",
-    "impact": null,
-    "player": "Luke Almodovar",
-    "reason": "G \u00b7 Undisclosed \u00b7 reported Nov 28",
-    "sport": "CBB",
-    "starter": false,
-    "status": "Questionable",
-    "team": "MEM",
-    "tip": "Sat 12:00 PM",
-    "tip_sort": "1205-1200"
-   },
-   "doc_id": "cbb-mem-luke-almodovar"
-  },
-  {
-   "collection": "injuries",
-   "data": {
     "away": "LOU",
     "home": "MICH",
     "impact": null,
+    "note": "Upgraded from questionable",
     "player": "Roddy Gayle Jr.",
     "reason": "G \u00b7 Ankle \u00b7 reported Nov 26",
     "sport": "CBB",
     "starter": false,
-    "status": "Questionable",
+    "status": "Probable",
     "team": "MICH",
     "tip": "Sat 12:00 PM",
     "tip_sort": "1205-1200"
@@ -1523,6 +1524,6 @@
    "doc_id": "cbb-xav-braden-appelhans"
   }
  ],
- "generated_at": "2026-12-05T07:30:51Z",
+ "generated_at": "2026-12-05T17:05:38Z",
  "source": "Covers.com injury report (tools/injuries_export.py)"
 }

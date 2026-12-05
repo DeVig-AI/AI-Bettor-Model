@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sat Dec 5 \u00b7 2:30 AM ET \u00b7 Week 13",
+    "as_of": "Sat Dec 5 \u00b7 12:05 PM ET \u00b7 Week 13",
     "date": "2026-12-05",
     "sport": "NFL"
    },
@@ -687,6 +687,29 @@
     "confirmed": true,
     "home": "CLE",
     "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "Starting QB (99% of snaps): about 3.8 points of final margin in DeVig's injury study"
+    },
+    "player": "Deshaun Watson",
+    "reason": "QB \u00b7 Knee - ACL",
+    "sport": "NFL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "CLE",
+    "tip": "Sun 1:00 PM",
+    "tip_sort": "1206-1300"
+   },
+   "doc_id": "nfl-cle-deshaun-watson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "CIN",
+    "confirmed": true,
+    "home": "CLE",
+    "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
@@ -773,29 +796,6 @@
     "tip_sort": "1206-1300"
    },
    "doc_id": "nfl-cle-denzel-boston"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "CIN",
-    "confirmed": true,
-    "home": "CLE",
-    "impact": {
-     "bars": 4,
-     "label": "Game changer",
-     "level": "gamechanger",
-     "why": "Starting QB (99% of snaps): about 3.8 points of final margin in DeVig's injury study"
-    },
-    "player": "Deshaun Watson",
-    "reason": "QB \u00b7 Knee - ACL",
-    "sport": "NFL",
-    "starter": true,
-    "status": "Injured Reserve",
-    "team": "CLE",
-    "tip": "Sun 1:00 PM",
-    "tip_sort": "1206-1300"
-   },
-   "doc_id": "nfl-cle-deshaun-watson"
   },
   {
    "collection": "injuries",
@@ -1413,6 +1413,29 @@
     "confirmed": true,
     "home": "PIT",
     "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Part-time (38% of snaps)"
+    },
+    "player": "Marvin Harrison Jr.",
+    "reason": "WR \u00b7 Hamstring",
+    "sport": "NFL",
+    "starter": false,
+    "status": "Questionable",
+    "team": "HOU",
+    "tip": "Sun 8:20 PM",
+    "tip_sort": "1206-2020"
+   },
+   "doc_id": "nfl-hou-marvin-harrison"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "HOU",
+    "confirmed": true,
+    "home": "PIT",
+    "impact": {
      "bars": 2,
      "label": "Some",
      "level": "some",
@@ -1548,29 +1571,6 @@
     "tip_sort": "1206-2020"
    },
    "doc_id": "nfl-hou-kayshon-boutte"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "HOU",
-    "confirmed": true,
-    "home": "PIT",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "Part-time (38% of snaps)"
-    },
-    "player": "Marvin Harrison Jr.",
-    "reason": "WR \u00b7 Hamstring",
-    "sport": "NFL",
-    "starter": false,
-    "status": "Questionable",
-    "team": "HOU",
-    "tip": "Sun 8:20 PM",
-    "tip_sort": "1206-2020"
-   },
-   "doc_id": "nfl-hou-marvin-harrison"
   },
   {
    "collection": "injuries",
@@ -3816,6 +3816,6 @@
    "doc_id": "nfl-was-antonio-williams"
   }
  ],
- "generated_at": "2026-12-05T07:30:49Z",
+ "generated_at": "2026-12-05T17:05:37Z",
  "source": "ESPN injury feed + nflverse snap counts; game changer scale from DeVig's injury study (tools/injuries_export.py)"
 }

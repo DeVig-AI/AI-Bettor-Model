@@ -3,55 +3,11 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Sat Dec 5 \u00b7 2:30 AM ET",
+    "as_of": "Sat Dec 5 \u00b7 12:05 PM ET",
     "date": "2026-12-05",
     "sport": "NHL"
    },
    "doc_id": "nhl-meta"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "WPG",
-    "home": "ANA",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "12 min a game \u00b7 5 points in 23 games = 2% of ANA's points"
-    },
-    "player": "Roger McQueen",
-    "reason": "C",
-    "sport": "NHL",
-    "starter": false,
-    "status": "Out",
-    "team": "ANA",
-    "tip": "Sun 8:00 PM",
-    "tip_sort": "1206-2000"
-   },
-   "doc_id": "nhl-ana-roger-mcqueen"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "DET",
-    "home": "BOS",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "14 min a game \u00b7 15 points in 27 games = 6% of BOS's points"
-    },
-    "player": "Casey Mittelstadt",
-    "reason": "C \u00b7 Lower body",
-    "sport": "NHL",
-    "starter": true,
-    "status": "Day-To-Day",
-    "team": "BOS",
-    "tip": "Sat 1:00 PM",
-    "tip_sort": "1205-1300"
-   },
-   "doc_id": "nhl-bos-casey-mittelstadt"
   },
   {
    "collection": "injuries",
@@ -195,19 +151,19 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "16 min a game \u00b7 22 points in 23 games = 7% of CAR's points"
+     "why": "17 min a game \u00b7 24 points in 27 games = 8% of CAR's points"
     },
-    "note": "Upgraded from out",
-    "player": "Nikolaj Ehlers",
+    "note": "Downgraded from day-to-day",
+    "player": "Andrei Svechnikov",
     "reason": "LW",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "CAR",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
    },
-   "doc_id": "nhl-car-nikolaj-ehlers"
+   "doc_id": "nhl-car-andrei-svechnikov"
   },
   {
    "collection": "injuries",
@@ -218,19 +174,19 @@
      "bars": 2,
      "label": "Some",
      "level": "some",
-     "why": "17 min a game \u00b7 24 points in 27 games = 8% of CAR's points"
+     "why": "16 min a game \u00b7 22 points in 23 games = 7% of CAR's points"
     },
-    "note": "Upgraded from out",
-    "player": "Andrei Svechnikov",
-    "reason": "LW",
+    "note": "Downgraded from day-to-day",
+    "player": "Nikolaj Ehlers",
+    "reason": "LW \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "CAR",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
    },
-   "doc_id": "nhl-car-andrei-svechnikov"
+   "doc_id": "nhl-car-nikolaj-ehlers"
   },
   {
    "collection": "injuries",
@@ -477,28 +433,6 @@
     "tip_sort": "1205-1300"
    },
    "doc_id": "nhl-det-sam-montembeault"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "EDM",
-    "home": "CHI",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "17 min a game \u00b7 6 points in 14 games = 2% of EDM's points"
-    },
-    "player": "Zach Hyman",
-    "reason": "LW",
-    "sport": "NHL",
-    "starter": false,
-    "status": "Out",
-    "team": "EDM",
-    "tip": "Sun 7:00 PM",
-    "tip_sort": "1206-1900"
-   },
-   "doc_id": "nhl-edm-zach-hyman"
   },
   {
    "collection": "injuries",
@@ -866,11 +800,12 @@
      "level": "some",
      "why": "17 min a game \u00b7 15 points in 26 games = 6% of STL's points"
     },
+    "note": "Upgraded from out",
     "player": "Pavel Buchnevich",
     "reason": "LW",
     "sport": "NHL",
     "starter": true,
-    "status": "Out",
+    "status": "Day-To-Day",
     "team": "STL",
     "tip": "Sun 5:00 PM",
     "tip_sort": "1206-1700"
@@ -888,12 +823,12 @@
      "level": "big",
      "why": "21 min a game \u00b7 33 points in 26 games = 14% of TB's points"
     },
-    "note": "Upgraded from out",
+    "note": "Downgraded from day-to-day",
     "player": "Nikita Kucherov",
     "reason": "RW",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "TB",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
@@ -911,12 +846,12 @@
      "level": "some",
      "why": "17 min a game \u00b7 16 points in 24 games = 7% of TB's points"
     },
-    "note": "Upgraded from out",
+    "note": "Downgraded from day-to-day",
     "player": "Anthony Cirelli",
-    "reason": "C",
+    "reason": "C \u00b7 Undisclosed",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "TB",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
@@ -934,12 +869,11 @@
      "level": "some",
      "why": "20 min a game \u00b7 25 points in 22 games = 10% of TB's points"
     },
-    "note": "Upgraded from out",
     "player": "Brandon Hagel",
-    "reason": "LW",
+    "reason": "LW \u00b7 Lower body",
     "sport": "NHL",
     "starter": true,
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "team": "TB",
     "tip": "Sat 7:00 PM",
     "tip_sort": "1205-1900"
@@ -1279,6 +1213,6 @@
    "doc_id": "nhl-wpg-dylan-demelo"
   }
  ],
- "generated_at": "2026-12-05T07:30:50Z",
+ "generated_at": "2026-12-05T17:05:37Z",
  "source": "ESPN injury feed; role scale from stats/nhl (tools/injuries_export.py)"
 }

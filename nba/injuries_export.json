@@ -3,7 +3,7 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Dec 5 \u00b7 2:30 AM ET report",
+    "as_of": "Dec 5 \u00b7 12:00 PM ET report",
     "date": "2026-12-05",
     "not_submitted": {
      "LAC@MIN": [
@@ -19,7 +19,6 @@
       "UTA"
      ],
      "ORL@CLE": [
-      "ORL",
       "CLE"
      ],
      "PHX@HOU": [
@@ -35,7 +34,7 @@
       "NYK"
      ]
     },
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_02_30AM.pdf",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf",
     "sport": "NBA"
    },
    "doc_id": "nba-meta"
@@ -369,8 +368,96 @@
     "tip_sort": "12052200"
    },
    "doc_id": "nba-por-hansen-yang"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "ORL",
+    "home": "CLE",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "35 min \u00b7 22.2 pts a game = 21% of ORL's points (last season)"
+    },
+    "player": "Paolo Banchero",
+    "reason": "Right High Ankle Spain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "ORL",
+    "tip": "Sun 6:00 PM",
+    "tip_sort": "12061800"
+   },
+   "doc_id": "nba-orl-paolo-banchero"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "ORL",
+    "home": "CLE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Jonathan Isaac",
+    "reason": "Left Knee Injury Management",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "ORL",
+    "tip": "Sun 6:00 PM",
+    "tip_sort": "12061800"
+   },
+   "doc_id": "nba-orl-jonathan-isaac"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "ORL",
+    "home": "CLE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Izaiyah Nelson",
+    "reason": "Left Ankle Injury Recovery",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "ORL",
+    "tip": "Sun 6:00 PM",
+    "tip_sort": "12061800"
+   },
+   "doc_id": "nba-orl-izaiyah-nelson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "ORL",
+    "home": "CLE",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Noah Penda",
+    "reason": "Right Partially Torn Hamstring",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "ORL",
+    "tip": "Sun 6:00 PM",
+    "tip_sort": "12061800"
+   },
+   "doc_id": "nba-orl-noah-penda"
   }
  ],
- "generated_at": "2026-12-05T07:30:48Z",
- "source": "NBA official injury report (Injury-Report_2026-12-05_02_30AM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
+ "generated_at": "2026-12-05T17:05:36Z",
+ "source": "NBA official injury report (Injury-Report_2026-12-05_12_00PM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
 }
