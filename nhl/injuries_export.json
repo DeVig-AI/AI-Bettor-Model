@@ -3,8 +3,8 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Fri Dec 4 \u00b7 6:50 PM ET",
-    "date": "2026-12-04",
+    "as_of": "Sat Dec 5 \u00b7 2:30 AM ET",
+    "date": "2026-12-05",
     "sport": "NHL"
    },
    "doc_id": "nhl-meta"
@@ -12,7 +12,7 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "SEA",
+    "away": "WPG",
     "home": "ANA",
     "impact": {
      "bars": 1,
@@ -20,15 +20,14 @@
      "level": "minor",
      "why": "12 min a game \u00b7 5 points in 23 games = 2% of ANA's points"
     },
-    "note": "Upgraded from out",
     "player": "Roger McQueen",
     "reason": "C",
     "sport": "NHL",
     "starter": false,
-    "status": "Day-To-Day",
+    "status": "Out",
     "team": "ANA",
-    "tip": "Fri 10:00 PM",
-    "tip_sort": "1204-2200"
+    "tip": "Sun 8:00 PM",
+    "tip_sort": "1206-2000"
    },
    "doc_id": "nhl-ana-roger-mcqueen"
   },
@@ -102,7 +101,29 @@
    "collection": "injuries",
    "data": {
     "away": "BUF",
-    "home": "VAN",
+    "home": "SEA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "23 min a game \u00b7 16 points in 28 games = 7% of BUF's points"
+    },
+    "player": "Mattias Samuelsson",
+    "reason": "D \u00b7 Lower body",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Out",
+    "team": "BUF",
+    "tip": "Sun 8:00 PM",
+    "tip_sort": "1206-2000"
+   },
+   "doc_id": "nhl-buf-mattias-samuelsson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "BUF",
+    "home": "SEA",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -115,8 +136,8 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "BUF",
-    "tip": "Fri 9:00 PM",
-    "tip_sort": "1204-2100"
+    "tip": "Sun 8:00 PM",
+    "tip_sort": "1206-2000"
    },
    "doc_id": "nhl-buf-noah-ostlund"
   },
@@ -214,8 +235,30 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "CHI",
-    "home": "STL",
+    "away": "EDM",
+    "home": "CHI",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "10 min a game \u00b7 1 point in 8 games = 0% of CHI's points"
+    },
+    "player": "Kevin Korchinski",
+    "reason": "D \u00b7 Undisclosed",
+    "sport": "NHL",
+    "starter": false,
+    "status": "Out",
+    "team": "CHI",
+    "tip": "Sun 7:00 PM",
+    "tip_sort": "1206-1900"
+   },
+   "doc_id": "nhl-chi-kevin-korchinski"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "EDM",
+    "home": "CHI",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -228,16 +271,16 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "CHI",
-    "tip": "Fri 8:00 PM",
-    "tip_sort": "1204-2000"
+    "tip": "Sun 7:00 PM",
+    "tip_sort": "1206-1900"
    },
    "doc_id": "nhl-chi-patrick-kane"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CHI",
-    "home": "STL",
+    "away": "EDM",
+    "home": "CHI",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -250,16 +293,16 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "CHI",
-    "tip": "Fri 8:00 PM",
-    "tip_sort": "1204-2000"
+    "tip": "Sun 7:00 PM",
+    "tip_sort": "1206-1900"
    },
    "doc_id": "nhl-chi-connor-bedard"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "CHI",
-    "home": "STL",
+    "away": "EDM",
+    "home": "CHI",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -272,8 +315,8 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "CHI",
-    "tip": "Fri 8:00 PM",
-    "tip_sort": "1204-2000"
+    "tip": "Sun 7:00 PM",
+    "tip_sort": "1206-1900"
    },
    "doc_id": "nhl-chi-bowen-byram"
   },
@@ -412,29 +455,6 @@
     "tip_sort": "1205-1300"
    },
    "doc_id": "nhl-det-william-wallinder"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "DET",
-    "home": "BOS",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "11 min a game \u00b7 0 points in 8 games = 0% of DET's points"
-    },
-    "note": "Upgraded from out",
-    "player": "Mason Appleton",
-    "reason": "C",
-    "sport": "NHL",
-    "starter": false,
-    "status": "Day-To-Day",
-    "team": "DET",
-    "tip": "Sat 1:00 PM",
-    "tip_sort": "1205-1300"
-   },
-   "doc_id": "nhl-det-mason-appleton"
   },
   {
    "collection": "injuries",
@@ -683,7 +703,7 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "SJ",
+    "away": "COL",
     "home": "NYI",
     "impact": {
      "bars": 1,
@@ -697,8 +717,8 @@
     "starter": false,
     "status": "Out",
     "team": "NYI",
-    "tip": "Fri 7:00 PM",
-    "tip_sort": "1204-1900"
+    "tip": "Mon 1:00 PM",
+    "tip_sort": "1207-1300"
    },
    "doc_id": "nhl-nyi-ryan-pulock"
   },
@@ -750,8 +770,30 @@
   {
    "collection": "injuries",
    "data": {
+    "away": "COL",
+    "home": "NYR",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Goalie (DeVig has no goalie stats, so starter or backup isn't told apart)"
+    },
+    "player": "Igor Shesterkin",
+    "reason": "G",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "NYR",
+    "tip": "Sat 7:00 PM",
+    "tip_sort": "1205-1900"
+   },
+   "doc_id": "nhl-nyr-igor-shesterkin"
+  },
+  {
+   "collection": "injuries",
+   "data": {
     "away": "SJ",
-    "home": "NYI",
+    "home": "PIT",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -764,16 +806,16 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "SJ",
-    "tip": "Fri 7:00 PM",
-    "tip_sort": "1204-1900"
+    "tip": "Sun 3:00 PM",
+    "tip_sort": "1206-1500"
    },
    "doc_id": "nhl-sj-kyle-keyser"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "SEA",
-    "home": "ANA",
+    "away": "BUF",
+    "home": "SEA",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -786,16 +828,16 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "SEA",
-    "tip": "Fri 10:00 PM",
-    "tip_sort": "1204-2200"
+    "tip": "Sun 8:00 PM",
+    "tip_sort": "1206-2000"
    },
    "doc_id": "nhl-sea-berkly-catton"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "SEA",
-    "home": "ANA",
+    "away": "BUF",
+    "home": "SEA",
     "impact": {
      "bars": 2,
      "label": "Some",
@@ -808,10 +850,32 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "SEA",
-    "tip": "Fri 10:00 PM",
-    "tip_sort": "1204-2200"
+    "tip": "Sun 8:00 PM",
+    "tip_sort": "1206-2000"
    },
    "doc_id": "nhl-sea-philipp-grubauer"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "NSH",
+    "home": "STL",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "17 min a game \u00b7 15 points in 26 games = 6% of STL's points"
+    },
+    "player": "Pavel Buchnevich",
+    "reason": "LW",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Out",
+    "team": "STL",
+    "tip": "Sun 5:00 PM",
+    "tip_sort": "1206-1700"
+   },
+   "doc_id": "nhl-stl-pavel-buchnevich"
   },
   {
    "collection": "injuries",
@@ -1062,7 +1126,7 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "BUF",
+    "away": "DAL",
     "home": "VAN",
     "impact": {
      "bars": 2,
@@ -1070,22 +1134,21 @@
      "level": "some",
      "why": "22 min a game \u00b7 10 points in 29 games = 5% of VAN's points"
     },
-    "note": "Downgraded from day-to-day",
     "player": "Zeev Buium",
     "reason": "D",
     "sport": "NHL",
     "starter": true,
     "status": "Out",
     "team": "VAN",
-    "tip": "Fri 9:00 PM",
-    "tip_sort": "1204-2100"
+    "tip": "Sat 10:00 PM",
+    "tip_sort": "1205-2200"
    },
    "doc_id": "nhl-van-zeev-buium"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "BUF",
+    "away": "DAL",
     "home": "VAN",
     "impact": {
      "bars": 2,
@@ -1099,15 +1162,15 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "VAN",
-    "tip": "Fri 9:00 PM",
-    "tip_sort": "1204-2100"
+    "tip": "Sat 10:00 PM",
+    "tip_sort": "1205-2200"
    },
    "doc_id": "nhl-van-filip-chytil"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "BUF",
+    "away": "DAL",
     "home": "VAN",
     "impact": {
      "bars": 2,
@@ -1121,33 +1184,32 @@
     "starter": true,
     "status": "Injured Reserve",
     "team": "VAN",
-    "tip": "Fri 9:00 PM",
-    "tip_sort": "1204-2100"
+    "tip": "Sat 10:00 PM",
+    "tip_sort": "1205-2200"
    },
    "doc_id": "nhl-van-elias-pettersson"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "BUF",
+    "away": "DAL",
     "home": "VAN",
     "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "No games for him in this season's stats"
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "Goalie (DeVig has no goalie stats, so starter or backup isn't told apart)"
     },
-    "note": "Upgraded from out",
-    "player": "Elias N. Pettersson",
-    "reason": "D",
+    "player": "Thatcher Demko",
+    "reason": "G \u00b7 Hip",
     "sport": "NHL",
-    "starter": false,
-    "status": "Day-To-Day",
+    "starter": true,
+    "status": "Injured Reserve",
     "team": "VAN",
-    "tip": "Fri 9:00 PM",
-    "tip_sort": "1204-2100"
+    "tip": "Sat 10:00 PM",
+    "tip_sort": "1205-2200"
    },
-   "doc_id": "nhl-van-elias-n-pettersson"
+   "doc_id": "nhl-van-thatcher-demko"
   },
   {
    "collection": "injuries",
@@ -1193,8 +1255,30 @@
     "tip_sort": "1205-1530"
    },
    "doc_id": "nhl-wsh-jakob-chychrun"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "WPG",
+    "home": "VGK",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "19 min a game \u00b7 8 points in 20 games = 3% of WPG's points"
+    },
+    "player": "Dylan DeMelo",
+    "reason": "D \u00b7 Lower body",
+    "sport": "NHL",
+    "starter": true,
+    "status": "Injured Reserve",
+    "team": "WPG",
+    "tip": "Sat 7:00 PM",
+    "tip_sort": "1205-1900"
+   },
+   "doc_id": "nhl-wpg-dylan-demelo"
   }
  ],
- "generated_at": "2026-12-04T23:50:26Z",
+ "generated_at": "2026-12-05T07:30:50Z",
  "source": "ESPN injury feed; role scale from stats/nhl (tools/injuries_export.py)"
 }
