@@ -4,7 +4,7 @@
  "version": "v0",
  "kind": "ml",
  "tested": false,
- "updated": "2026-12-05T10:54:21+00:00",
+ "updated": "2026-12-05T19:23:36+00:00",
  "live_since": "2026-11-04",
  "tests": [],
  "picks": [
@@ -1148,10 +1148,12 @@
     "why_opp": []
    },
    "total": {
-    "lean": null,
-    "line": 6.5,
-    "score": 0.0,
-    "why_for": [],
+    "lean": "OVER",
+    "line": 5.5,
+    "score": 1.0,
+    "why_for": [
+     "Buy low on the dropping total: 6.5 to 5.5"
+    ],
     "why_opp": []
    }
   },
@@ -1167,12 +1169,15 @@
    "note": null,
    "side": {
     "lean": "OTT",
-    "score": 1.0,
+    "score": 1.5,
     "capped": false,
     "why_for": [
-     "Bounce-back spot after losing by 4"
+     "Bounce-back spot after losing by 4",
+     "TB: Nikita Kucherov (1.3 points a game) is out"
     ],
-    "why_opp": []
+    "why_opp": [
+     "TB: Fade the line move: the price moved 8 points of chance away from TB"
+    ]
    },
    "total": {
     "lean": "OVER",
@@ -1220,10 +1225,12 @@
    "away_id": "21",
    "note": null,
    "side": {
-    "lean": null,
-    "score": 0.0,
+    "lean": "TOR",
+    "score": 1.5,
     "capped": false,
-    "why_for": [],
+    "why_for": [
+     "CAR: Nikolaj Ehlers (1.1 points a game) is out"
+    ],
     "why_opp": []
    },
    "total": {
