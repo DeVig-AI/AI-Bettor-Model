@@ -3,22 +3,27 @@
   {
    "collection": "injury_meta",
    "data": {
-    "as_of": "Dec 5 \u00b7 6:00 PM ET report",
-    "date": "2026-12-05",
+    "as_of": "Dec 6 \u00b7 2:15 AM ET report",
+    "date": "2026-12-06",
     "not_submitted": {
-     "MIL@UTA": [
-      "MIL",
-      "UTA"
+     "BKN@CHI": [
+      "BKN",
+      "CHI"
      ],
-     "PHX@HOU": [
-      "PHX"
+     "CHA@TOR": [
+      "CHA",
+      "TOR"
      ],
-     "SAC@DEN": [
-      "SAC",
-      "DEN"
+     "GSW@NOP": [
+      "GSW",
+      "NOP"
+     ],
+     "MIA@IND": [
+      "MIA",
+      "IND"
      ]
     },
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_00PM.pdf",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_02_15AM.pdf",
     "sport": "NBA"
    },
    "doc_id": "nba-meta"
@@ -26,311 +31,46 @@
   {
    "collection": "injuries",
    "data": {
-    "away": "BOS",
-    "home": "DET",
-    "impact": {
-     "bars": 4,
-     "label": "Game changer",
-     "level": "gamechanger",
-     "why": "35 min \u00b7 24.2 pts a game = 22% of DET's points"
-    },
-    "player": "Cade Cunningham",
-    "reason": "Right Knee Tendinopathy",
-    "sport": "NBA",
-    "starter": true,
-    "status": "Out",
-    "team": "DET",
-    "tip": "7:30 PM",
-    "tip_sort": "12051930"
-   },
-   "doc_id": "nba-det-cade-cunningham"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "BOS",
-    "home": "DET",
-    "impact": {
-     "bars": 3,
-     "label": "Big",
-     "level": "big",
-     "why": "28 min \u00b7 19.5 pts a game = 17% of DET's points (last season)"
-    },
-    "player": "Jalen Duren",
-    "reason": "Right Hamstring Strain, Left Ankle Sprain",
-    "sport": "NBA",
-    "starter": true,
-    "status": "Out",
-    "team": "DET",
-    "tip": "7:30 PM",
-    "tip_sort": "12051930"
-   },
-   "doc_id": "nba-det-jalen-duren"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "BOS",
-    "home": "DET",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "3 min \u00b7 0.4 pts a game = 0% of DET's points"
-    },
-    "player": "Isaac Jones",
-    "reason": "Coach's Decision",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "DET",
-    "tip": "7:30 PM",
-    "tip_sort": "12051930"
-   },
-   "doc_id": "nba-det-isaac-jones"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "BOS",
-    "home": "DET",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "7 min \u00b7 2.0 pts a game = 2% of DET's points"
-    },
-    "player": "Taurean Prince",
-    "reason": "Right Knee Arthroscopy",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "DET",
-    "tip": "7:30 PM",
-    "tip_sort": "12051930"
-   },
-   "doc_id": "nba-det-taurean-prince"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 3,
-     "label": "Big",
-     "level": "big",
-     "why": "31 min \u00b7 16.6 pts a game = 14% of MEM's points"
-    },
-    "player": "Cameron Boozer",
-    "reason": "Right Medial Ankle Sprain",
-    "sport": "NBA",
-    "starter": true,
-    "status": "Out",
-    "team": "MEM",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-mem-cameron-boozer"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 2,
-     "label": "Some",
-     "level": "some",
-     "why": "22 min \u00b7 10.6 pts a game = 9% of MEM's points"
-    },
-    "player": "Jerami Grant",
-    "reason": "Left Calf Strain",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "MEM",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-mem-jerami-grant"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "15 min \u00b7 6.7 pts a game = 6% of MEM's points"
-    },
-    "player": "GG Jackson",
-    "reason": "Left 5th Metatarsal Fracture",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "MEM",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-mem-gg-jackson"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "16 min \u00b7 6.4 pts a game = 6% of MEM's points"
-    },
-    "player": "Scotty Pippen Jr.",
-    "reason": "Lumbar Disc Herniation",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "MEM",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-mem-scotty-pippen"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
+    "away": "PHX",
+    "home": "HOU",
     "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
      "why": "Not in his team's rotation stats"
     },
-    "player": "Richie Saunders",
-    "reason": "Right Knee Surgery",
+    "player": "Dejounte Murray",
+    "reason": "Return to Competition Reconditioning",
     "sport": "NBA",
     "starter": false,
-    "status": "Out",
-    "team": "MEM",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
+    "status": "Questionable",
+    "team": "PHX",
+    "tip": "3:30 PM",
+    "tip_sort": "12061530"
    },
-   "doc_id": "nba-mem-richie-saunders"
+   "doc_id": "nba-phx-dejounte-murray"
   },
   {
    "collection": "injuries",
    "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 3,
-     "label": "Big",
-     "level": "big",
-     "why": "28 min \u00b7 13.8 pts a game = 12% of POR's points"
-    },
-    "note": "Downgraded from questionable",
-    "player": "Jrue Holiday",
-    "reason": "Left Shoulder Inflammation/Soreness",
-    "sport": "NBA",
-    "starter": true,
-    "status": "Out",
-    "team": "POR",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-por-jrue-holiday"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "10 min \u00b7 2.7 pts a game = 2% of POR's points"
-    },
-    "player": "Vit Krejci",
-    "reason": "Left Ankle Fracture",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "POR",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-por-vit-krejci"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 4,
-     "label": "Game changer",
-     "level": "gamechanger",
-     "why": "30 min \u00b7 20.9 pts a game = 18% of POR's points"
-    },
-    "player": "Damian Lillard",
-    "reason": "Right Calf Injury Management",
-    "sport": "NBA",
-    "starter": true,
-    "status": "Out",
-    "team": "POR",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-por-damian-lillard"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
+    "away": "PHX",
+    "home": "HOU",
     "impact": {
      "bars": 1,
      "label": "Minor",
      "level": "minor",
      "why": "Not in his team's rotation stats"
     },
-    "player": "Shaedon Sharpe",
-    "reason": "Right Meniscus Surgery",
+    "player": "Mark Williams",
+    "reason": "Left Shoulder Surgery",
     "sport": "NBA",
     "starter": false,
     "status": "Out",
-    "team": "POR",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
+    "team": "PHX",
+    "tip": "3:30 PM",
+    "tip_sort": "12061530"
    },
-   "doc_id": "nba-por-shaedon-sharpe"
-  },
-  {
-   "collection": "injuries",
-   "data": {
-    "away": "MEM",
-    "home": "POR",
-    "impact": {
-     "bars": 1,
-     "label": "Minor",
-     "level": "minor",
-     "why": "Not in his team's rotation stats"
-    },
-    "player": "Hansen Yang",
-    "reason": "Left Ankle Sprain",
-    "sport": "NBA",
-    "starter": false,
-    "status": "Out",
-    "team": "POR",
-    "tip": "10:00 PM",
-    "tip_sort": "12052200"
-   },
-   "doc_id": "nba-por-hansen-yang"
+   "doc_id": "nba-phx-mark-williams"
   },
   {
    "collection": "injuries",
@@ -349,7 +89,7 @@
     "starter": false,
     "status": "Questionable",
     "team": "HOU",
-    "tip": "Sun 3:30 PM",
+    "tip": "3:30 PM",
     "tip_sort": "12061530"
    },
    "doc_id": "nba-hou-isaiah-crawford"
@@ -371,10 +111,142 @@
     "starter": false,
     "status": "Questionable",
     "team": "HOU",
-    "tip": "Sun 3:30 PM",
+    "tip": "3:30 PM",
     "tip_sort": "12061530"
    },
    "doc_id": "nba-hou-tari-eason"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "18 min \u00b7 8.2 pts a game = 7% of MIL's points"
+    },
+    "player": "Kasparas Jakucionis",
+    "reason": "Left Ankle Tenosynovitis",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Probable",
+    "team": "MIL",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-mil-kasparas-jakucionis"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "26 min \u00b7 7.9 pts a game = 7% of MIL's points"
+    },
+    "player": "Myles Turner",
+    "reason": "Right MCL Sprain",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "MIL",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-mil-myles-turner"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "20 min \u00b7 4.4 pts a game = 4% of UTA's points"
+    },
+    "player": "Josh Green",
+    "reason": "Right Ankle Sprain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-uta-josh-green"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "26 min \u00b7 16.2 pts a game = 15% of UTA's points"
+    },
+    "player": "Jaren Jackson Jr.",
+    "reason": "Right MCL Tear",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-uta-jaren-jackson"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 3,
+     "label": "Big",
+     "level": "big",
+     "why": "31 min \u00b7 18.0 pts a game = 17% of UTA's points"
+    },
+    "player": "Lauri Markkanen",
+    "reason": "Right Hand Fracture",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-uta-lauri-markkanen"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "MIL",
+    "home": "UTA",
+    "impact": {
+     "bars": 2,
+     "label": "Some",
+     "level": "some",
+     "why": "20 min \u00b7 7.2 pts a game = 7% of UTA's points"
+    },
+    "player": "Svi Mykhailiuk",
+    "reason": "Left Calf Strain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "UTA",
+    "tip": "5:00 PM",
+    "tip_sort": "12061700"
+   },
+   "doc_id": "nba-uta-svi-mykhailiuk"
   },
   {
    "collection": "injuries",
@@ -393,7 +265,7 @@
     "starter": true,
     "status": "Out",
     "team": "ORL",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-orl-paolo-banchero"
@@ -415,7 +287,7 @@
     "starter": false,
     "status": "Out",
     "team": "ORL",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-orl-jonathan-isaac"
@@ -437,7 +309,7 @@
     "starter": false,
     "status": "Out",
     "team": "ORL",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-orl-izaiyah-nelson"
@@ -459,7 +331,7 @@
     "starter": false,
     "status": "Out",
     "team": "ORL",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-orl-noah-penda"
@@ -481,7 +353,7 @@
     "starter": true,
     "status": "Questionable",
     "team": "CLE",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-cle-jarrett-allen"
@@ -503,7 +375,7 @@
     "starter": true,
     "status": "Out",
     "team": "CLE",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-cle-evan-mobley"
@@ -525,7 +397,7 @@
     "starter": false,
     "status": "Out",
     "team": "CLE",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-cle-naeqwan-tomlin"
@@ -547,7 +419,7 @@
     "starter": false,
     "status": "Questionable",
     "team": "WAS",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-was-deandre-ayton"
@@ -569,7 +441,7 @@
     "starter": false,
     "status": "Out",
     "team": "WAS",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-was-justin-champagnie"
@@ -591,7 +463,7 @@
     "starter": false,
     "status": "Out",
     "team": "WAS",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-was-tristan-vukcevic"
@@ -613,7 +485,7 @@
     "starter": false,
     "status": "Out",
     "team": "WAS",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-was-jamir-watkins"
@@ -635,7 +507,7 @@
     "starter": true,
     "status": "Questionable",
     "team": "NYK",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-nyk-og-anunoby"
@@ -657,7 +529,7 @@
     "starter": false,
     "status": "Out",
     "team": "NYK",
-    "tip": "Sun 6:00 PM",
+    "tip": "6:00 PM",
     "tip_sort": "12061800"
    },
    "doc_id": "nba-nyk-jordan-clarkson"
@@ -679,7 +551,7 @@
     "starter": false,
     "status": "Out",
     "team": "LAC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-lac-bradley-beal"
@@ -701,7 +573,7 @@
     "starter": false,
     "status": "Out",
     "team": "LAC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-lac-jordan-miller"
@@ -723,7 +595,7 @@
     "starter": false,
     "status": "Out",
     "team": "LAC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-lac-yanic-konan-niederhauser"
@@ -745,7 +617,7 @@
     "starter": false,
     "status": "Out",
     "team": "MIN",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-min-lamelo-ball"
@@ -767,7 +639,7 @@
     "starter": false,
     "status": "Out",
     "team": "MIN",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-min-jaylen-clark"
@@ -789,7 +661,7 @@
     "starter": false,
     "status": "Out",
     "team": "MIN",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-min-donte-divincenzo"
@@ -811,7 +683,7 @@
     "starter": true,
     "status": "Out",
     "team": "MIN",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-min-anthony-edwards"
@@ -833,7 +705,7 @@
     "starter": true,
     "status": "Out",
     "team": "OKC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-okc-chet-holmgren"
@@ -855,7 +727,7 @@
     "starter": false,
     "status": "Out",
     "team": "OKC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-okc-thomas-sorber"
@@ -877,7 +749,7 @@
     "starter": false,
     "status": "Out",
     "team": "OKC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-okc-cason-wallace"
@@ -899,7 +771,7 @@
     "starter": true,
     "status": "Out",
     "team": "OKC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-okc-jalen-williams"
@@ -921,12 +793,78 @@
     "starter": false,
     "status": "Out",
     "team": "OKC",
-    "tip": "Sun 7:00 PM",
+    "tip": "7:00 PM",
     "tip_sort": "12061900"
    },
    "doc_id": "nba-okc-jaylin-williams"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAC",
+    "home": "DEN",
+    "impact": {
+     "bars": 4,
+     "label": "Game changer",
+     "level": "gamechanger",
+     "why": "33 min \u00b7 20.3 pts a game = 19% of SAC's points"
+    },
+    "player": "Zach LaVine",
+    "reason": "Right Patellofemoral Pain Syndrome",
+    "sport": "NBA",
+    "starter": true,
+    "status": "Out",
+    "team": "SAC",
+    "tip": "9:00 PM",
+    "tip_sort": "12062100"
+   },
+   "doc_id": "nba-sac-zach-lavine"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAC",
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "Not in his team's rotation stats"
+    },
+    "player": "Ben Simmons",
+    "reason": "Right Achilles Tendon Repair/Surgery",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "SAC",
+    "tip": "9:00 PM",
+    "tip_sort": "12062100"
+   },
+   "doc_id": "nba-sac-ben-simmons"
+  },
+  {
+   "collection": "injuries",
+   "data": {
+    "away": "SAC",
+    "home": "DEN",
+    "impact": {
+     "bars": 1,
+     "label": "Minor",
+     "level": "minor",
+     "why": "18 min \u00b7 3.5 pts a game = 3% of DEN's points"
+    },
+    "player": "Spencer Jones",
+    "reason": "Left Thumb Sprain",
+    "sport": "NBA",
+    "starter": false,
+    "status": "Out",
+    "team": "DEN",
+    "tip": "9:00 PM",
+    "tip_sort": "12062100"
+   },
+   "doc_id": "nba-den-spencer-jones"
   }
  ],
- "generated_at": "2026-12-05T23:09:48Z",
- "source": "NBA official injury report (Injury-Report_2026-12-05_06_00PM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
+ "generated_at": "2026-12-06T07:18:48Z",
+ "source": "NBA official injury report (Injury-Report_2026-12-06_02_15AM.pdf); game changer scale from stats/nba (tools/injuries_export.py)"
 }
