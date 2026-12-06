@@ -4,7 +4,7 @@
  "version": "v0",
  "kind": "spread",
  "tested": true,
- "updated": "2026-12-06T01:04:13+00:00",
+ "updated": "2026-12-06T08:58:20+00:00",
  "live_since": "2026-11-04",
  "tests": [
   {
@@ -31,8 +31,8 @@
    "home_id": "8",
    "away_id": "2",
    "book": "DraftKings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "BOS 117, DET 103",
    "type": "total",
    "pick": "OVER",
    "line": 206.5,
@@ -53,8 +53,8 @@
    "home_id": "8",
    "away_id": "2",
    "book": "DraftKings",
-   "result": null,
-   "final": null,
+   "result": "W",
+   "final": "BOS 117, DET 103",
    "type": "side",
    "pick": "BOS",
    "line": -5.5,
@@ -2261,6 +2261,50 @@
  ],
  "reads": [
   {
+   "id": "401937105",
+   "date": "2026-12-07",
+   "start": "2026-12-08T01:00Z",
+   "game": "BKN @ CHI",
+   "home": "CHI",
+   "away": "BKN",
+   "home_id": "4",
+   "away_id": "17",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
+   "id": "401937106",
+   "date": "2026-12-07",
+   "start": "2026-12-08T01:00Z",
+   "game": "GS @ NO",
+   "home": "NO",
+   "away": "GS",
+   "home_id": "3",
+   "away_id": "9",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
+   "id": "401937104",
+   "date": "2026-12-07",
+   "start": "2026-12-08T00:30Z",
+   "game": "CHA @ TOR",
+   "home": "TOR",
+   "away": "CHA",
+   "home_id": "28",
+   "away_id": "30",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
+   "id": "401937103",
+   "date": "2026-12-07",
+   "start": "2026-12-08T00:00Z",
+   "game": "MIA @ IND",
+   "home": "IND",
+   "away": "MIA",
+   "home_id": "11",
+   "away_id": "14",
+   "note": "The read comes on game day, once tonight's results are in"
+  },
+  {
    "id": "401937102",
    "date": "2026-12-06",
    "start": "2026-12-07T02:00Z",
@@ -2269,7 +2313,28 @@
    "away": "SAC",
    "home_id": "7",
    "away_id": "23",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "DEN",
+    "score": 3.0,
+    "capped": true,
+    "why_for": [
+     "Bounce-back spot after losing by 16",
+     "Line tell: the line rates DEN 6.0 points better than results so far",
+     "Never lay 12 or more",
+     "SAC: Zach LaVine (20 points a game) is out"
+    ],
+    "why_opp": [
+     "SAC: Bounce-back spot after losing by 15"
+    ]
+   },
+   "total": {
+    "lean": null,
+    "line": 229.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401937100",
@@ -2280,7 +2345,25 @@
    "away": "LAC",
    "home_id": "16",
    "away_id": "12",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "LAC",
+    "score": 1.5,
+    "capped": false,
+    "why_for": [
+     "MIN: Anthony Edwards (33 points a game) is out"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": "OVER",
+    "line": 218.5,
+    "score": 1.0,
+    "why_for": [
+     "Buy low on the dropping total: 221.5 to 218.5"
+    ],
+    "why_opp": []
+   }
   },
   {
    "id": "401937101",
@@ -2291,7 +2374,21 @@
    "away": "LAL",
    "home_id": "25",
    "away_id": "13",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": null,
+    "score": 0.0,
+    "capped": false,
+    "why_for": [],
+    "why_opp": []
+   },
+   "total": {
+    "lean": null,
+    "line": 224.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401937098",
@@ -2302,7 +2399,24 @@
    "away": "ORL",
    "home_id": "5",
    "away_id": "19",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": null,
+    "score": 0.0,
+    "capped": false,
+    "why_for": [
+     "Paolo Banchero (24 points a game) is out",
+     "CLE: Evan Mobley (17 points a game) is out"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": null,
+    "line": 222.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401937099",
@@ -2313,7 +2427,25 @@
    "away": "WSH",
    "home_id": "18",
    "away_id": "27",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "NY",
+    "score": 1.0,
+    "capped": false,
+    "why_for": [
+     "Fade the line move: NY went from -12.5 to -10.5"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": "UNDER",
+    "line": 218.5,
+    "score": 1.0,
+    "why_for": [
+     "Fade the inflated total: 215.5 to 218.5"
+    ],
+    "why_opp": []
+   }
   },
   {
    "id": "401937097",
@@ -2324,7 +2456,25 @@
    "away": "MIL",
    "home_id": "26",
    "away_id": "15",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": "MIL",
+    "score": 1.5,
+    "capped": false,
+    "why_for": [
+     "UTAH: Lauri Markkanen (18 points a game) is out"
+    ],
+    "why_opp": []
+   },
+   "total": {
+    "lean": "OVER",
+    "line": 229.5,
+    "score": 1.0,
+    "why_for": [
+     "Buy low on the dropping total: 232.5 to 229.5"
+    ],
+    "why_opp": []
+   }
   },
   {
    "id": "401937096",
@@ -2335,7 +2485,21 @@
    "away": "PHX",
    "home_id": "10",
    "away_id": "21",
-   "note": "The read comes on game day, once tonight's results are in"
+   "note": null,
+   "side": {
+    "lean": null,
+    "score": 0.0,
+    "capped": false,
+    "why_for": [],
+    "why_opp": []
+   },
+   "total": {
+    "lean": null,
+    "line": 221.5,
+    "score": 0.0,
+    "why_for": [],
+    "why_opp": []
+   }
   },
   {
    "id": "401909453",
@@ -2454,92 +2618,6 @@
    "total": {
     "lean": null,
     "line": 227.5,
-    "score": 0.0,
-    "why_for": [],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910089",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00Z",
-   "game": "UTAH @ POR",
-   "home": "POR",
-   "away": "UTAH",
-   "home_id": "22",
-   "away_id": "26",
-   "note": null,
-   "side": {
-    "lean": null,
-    "score": 0.0,
-    "capped": false,
-    "why_for": [
-     "Lauri Markkanen (18 points a game) is out",
-     "POR: Damian Lillard (21 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": null,
-    "line": 225.5,
-    "score": 0.0,
-    "why_for": [],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910087",
-   "date": "2026-12-03",
-   "start": "2026-12-04T01:00Z",
-   "game": "CLE @ CHI",
-   "home": "CHI",
-   "away": "CLE",
-   "home_id": "4",
-   "away_id": "5",
-   "note": null,
-   "side": {
-    "lean": "CLE",
-    "score": 4.0,
-    "capped": false,
-    "why_for": [
-     "Bounce-back spot after losing by 17",
-     "Evan Mobley (17 points a game) is out",
-     "Line tell: the line rates CLE 4.8 points better than results so far",
-     "CHI: Norman Powell (21 points a game) is out",
-     "CHI: Caleb Wilson (19 points a game) is out"
-    ],
-    "why_opp": []
-   },
-   "total": {
-    "lean": "OVER",
-    "line": 237.5,
-    "score": 1.0,
-    "why_for": [
-     "Buy low on the dropping total: 240.5 to 237.5"
-    ],
-    "why_opp": []
-   }
-  },
-  {
-   "id": "401910086",
-   "date": "2026-12-03",
-   "start": "2026-12-04T00:30Z",
-   "game": "WSH @ MIA",
-   "home": "MIA",
-   "away": "WSH",
-   "home_id": "14",
-   "away_id": "27",
-   "note": null,
-   "side": {
-    "lean": null,
-    "score": 0.0,
-    "capped": false,
-    "why_for": [],
-    "why_opp": []
-   },
-   "total": {
-    "lean": null,
-    "line": 231.5,
     "score": 0.0,
     "why_for": [],
     "why_opp": []
