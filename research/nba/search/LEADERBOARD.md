@@ -1,10 +1,10 @@
 # Research Lab search (NBA) -- leaderboard (EXPLORATORY)
 
-_Generated 2026-12-06T01:54:23Z by research/lab/search.py. Scores are on the search seasons 2014–2016 only: effect = cover points (moneyline: win-chance points) per game beyond the line-only baseline, t = effect ÷ its standard error. Thousands of tries mean the best t here is partly luck: that is why only the shortlist is confirmed, on seasons the search never saw._
+_Generated 2026-12-06T10:12:09Z by research/lab/search.py. Scores are on the search seasons 2014–2016 only: effect = cover points (moneyline: win-chance points) per game beyond the line-only baseline, t = effect ÷ its standard error. Thousands of tries mean the best t here is partly luck: that is why only the shortlist is confirmed, on seasons the search never saw._
 
-186940 configurations scored so far.
+187340 configurations scored so far.
 
-## Spread -- top 25 of 185228
+## Spread -- top 25 of 185506
 
 | # | id | model | effect | t | 2014 | 2015 | 2016 |
 |---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ _Generated 2026-12-06T01:54:23Z by research/lab/search.py. Scores are on the sea
 | 24 | `s-36c5ab97` | Blend of 2: s-50ee038d + s-ab5f1ae3 | +0.51 | 2.87 | +0.43 | +0.68 | +0.43 |
 | 25 | `s-f9a771fc` | Blend of 2: s-a6e97be3 + s-8e4e7b61 | +0.51 | 2.87 | +0.47 | +0.67 | +0.40 |
 
-## Total -- top 25 of 1712
+## Total -- top 25 of 1834
 
 | # | id | model | effect | t | 2014 | 2015 | 2016 |
 |---|---|---|---|---|---|---|---|
@@ -66,22 +66,22 @@ _Generated 2026-12-06T01:54:23Z by research/lab/search.py. Scores are on the sea
 
 ## What the search learned (exploratory)
 
-- spread · elo · `hfa_elo`: best 15 (median t +1.85), worst 150 (+0.44) over 133311 configurations
-- spread · elo · `k`: best 3 (median t +1.85), worst 40 (-1.26) over 133311 configurations
-- spread · elo · `market_blend`: best 0.9688 (median t +1.85), worst 0.0 (+0.84) over 133311 configurations
-- spread · elo · `mov`: best none (median t +1.15), worst 538 (+0.56) over 133311 configurations
-- spread · elo · `revert`: best 0.775 (median t +1.85), worst 0.15 (+0.56) over 133311 configurations
+- spread · elo · `hfa_elo`: best 15 (median t +1.83), worst 150 (+0.44) over 133433 configurations
+- spread · elo · `k`: best 3 (median t +1.83), worst 40 (-1.26) over 133433 configurations
+- spread · elo · `market_blend`: best 0.9688 (median t +1.84), worst 0.0 (+0.84) over 133433 configurations
+- spread · elo · `mov`: best none (median t +1.15), worst 538 (+0.56) over 133433 configurations
+- spread · elo · `revert`: best 0.775 (median t +1.82), worst 0.15 (+0.56) over 133433 configurations
 - spread · signals · `base`: best {'params': {'carry': 0.75, 'hfa_pts': 0.0, 'margin_cap': 22, 'prior_w': 40.0}, 'type': 'srs'} (median t +2.42), worst {'params': {'carry': 0.5, 'hfa_pts': 0.5, 'margin_cap': None, 'prior_w': 28.0}, 'type': 'srs'} (+2.02) over 332 configurations
 - spread · signals · `signals`: best [{'carry': 0.5, 'den': 'fga', 'halflife': 20, 'id': 'def-ft-rate~h20', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fta': 1}, 'reason': 'Automatic variant of def-ft-rate (half-life 20, carry 0.5): Free-throw attempts allowed per field-goal attempt, how often a defense fouls.', 'side': 'defense', 'variant_of': 'def-ft-rate'}, {'carry': 0.5, 'den': 'poss', 'halflife': 20, 'id': 'def-oreb~h20', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'oreb': 1}, 'reason': 'Automatic variant of def-oreb (half-life 20, carry 0.5): Offensive rebounds allowed per possession, how well a defense finishes possessions with a rebound.', 'side': 'defense', 'variant_of': 'def-oreb'}] (median t +2.74), worst [{'carry': 0.5, 'den': 'poss', 'halflife': 10, 'id': 'off-ortg', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'points': 1}, 'reason': 'Points per possession (offensive rating) separates scoring quality from pace; scoring margin mixes both.', 'side': 'offense'}] (+0.76) over 332 configurations
-- spread · srs · `carry`: best 0.15 (median t +1.80), worst 1.0 (+1.19) over 49488 configurations
-- spread · srs · `hfa_pts`: best 0.875 (median t +1.90), worst 4.0 (+0.94) over 49488 configurations
-- spread · srs · `margin_cap`: best 8 (median t +1.45), worst None (+0.95) over 49488 configurations
-- spread · srs · `prior_w`: best 48.0 (median t +2.13), worst 0.5 (+0.74) over 49488 configurations
-- spread · team_rating · `def_weight`: best 1.0 (median t +0.63), worst 0.5 (+0.29) over 689 configurations
-- spread · team_rating · `halflife`: best 1 (median t +1.08), worst 5 (-0.22) over 689 configurations
-- spread · team_rating · `season_carry`: best 0.6062 (median t +0.89), worst 0.2 (+0.07) over 689 configurations
-- total · pace_eff · `halflife`: best 1 (median t +0.46), worst 5 (-0.49) over 245 configurations
-- total · pace_eff · `season_carry`: best 0.625 (median t +0.05), worst 0.85 (-0.23) over 245 configurations
-- total · signals · `signals`: best [{'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'def-efg', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fg3m': 0.5, 'fgm': 1}, 'reason': 'Effective field-goal percentage allowed, the defensive version of the first factor.', 'side': 'defense'}, {'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'off-3pa-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fg3a': 1}, 'reason': "Share of shots that are threes; shot selection drives efficiency and how much a team's scoring varies.", 'side': 'offense'}] (median t +1.60), worst [{'carry': 0.5, 'den': 'poss', 'halflife': 10, 'id': 'def-tov-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'tov': 1}, 'reason': 'Turnovers forced per possession, the defensive side of the second factor.', 'side': 'defense'}, {'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'off-ft-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fta': 1}, 'reason': 'Free-throw attempts per field-goal attempt, the fourth factor (getting to the line).', 'side': 'offense'}] (+0.65) over 159 configurations
-- total · team_rating · `halflife`: best 1 (median t +0.87), worst 40 (-0.12) over 686 configurations
-- total · team_rating · `season_carry`: best 0.6062 (median t +0.70), worst 0.2 (+0.15) over 686 configurations
+- spread · srs · `carry`: best 0.0 (median t +1.81), worst 1.0 (+1.19) over 49627 configurations
+- spread · srs · `hfa_pts`: best 0.875 (median t +1.89), worst 4.0 (+0.94) over 49627 configurations
+- spread · srs · `margin_cap`: best 9 (median t +1.61), worst None (+0.95) over 49627 configurations
+- spread · srs · `prior_w`: best 36.0 (median t +1.89), worst 0.5 (+0.74) over 49627 configurations
+- spread · team_rating · `def_weight`: best 1.0 (median t +0.65), worst 0.5 (+0.29) over 706 configurations
+- spread · team_rating · `halflife`: best 1 (median t +1.08), worst 5 (-0.22) over 706 configurations
+- spread · team_rating · `season_carry`: best 0.6062 (median t +0.89), worst 0.2 (+0.07) over 706 configurations
+- total · pace_eff · `halflife`: best 1 (median t +0.46), worst 5 (-0.49) over 253 configurations
+- total · pace_eff · `season_carry`: best 0.625 (median t +0.05), worst 0.85 (-0.23) over 253 configurations
+- total · signals · `signals`: best [{'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'def-efg', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fg3m': 0.5, 'fgm': 1}, 'reason': 'Effective field-goal percentage allowed, the defensive version of the first factor.', 'side': 'defense'}, {'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'off-3pa-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fg3a': 1}, 'reason': "Share of shots that are threes; shot selection drives efficiency and how much a team's scoring varies.", 'side': 'offense'}] (median t +1.60), worst [{'carry': 0.5, 'den': 'poss', 'halflife': 10, 'id': 'def-tov-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'tov': 1}, 'reason': 'Turnovers forced per possession, the defensive side of the second factor.', 'side': 'defense'}, {'carry': 0.5, 'den': 'fga', 'halflife': 10, 'id': 'off-ft-rate', 'kind': 'team', 'markets': ['spread', 'total'], 'num': {'fta': 1}, 'reason': 'Free-throw attempts per field-goal attempt, the fourth factor (getting to the line).', 'side': 'offense'}] (+0.65) over 253 configurations
+- total · team_rating · `halflife`: best 1 (median t +0.87), worst 40 (-0.12) over 706 configurations
+- total · team_rating · `season_carry`: best 0.6062 (median t +0.62), worst 0.2 (+0.15) over 706 configurations

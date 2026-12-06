@@ -1,6 +1,6 @@
 # Research Lab -- status (NBA)
 
-_Generated 2026-12-06T01:54:26Z by research/lab/report.py. Constitution v16 (`b3333c768d79`). Do not edit by hand._
+_Generated 2026-12-06T10:12:12Z by research/lab/report.py. Constitution v16 (`b3333c768d79`). Do not edit by hand._
 
 **Expected result: most likely nothing passes the sealed exam.** Effect = cover points per game beyond the line-only baseline (Constitution A5); break-even at Kalshi pricing 51.75%.
 
@@ -22,10 +22,10 @@ Verdicts (Inspector General):
 
 ## Recent runs
 
+- **Search round 630** 2026-12-06T10:12:09Z: 400 models scored → 225 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 629** 2026-12-06T01:54:23Z: 528 models scored → 392 consistent → 114 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 628** 2026-12-05T19:39:04Z: 515 models scored → 406 consistent → 93 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 627** 2026-12-05T10:13:51Z: 208 models scored → 94 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 - **Search round 626** 2026-12-05T01:51:37Z: 207 models scored → 101 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
-- **Search round 625** 2026-12-04T18:55:18Z: 203 models scored → 75 consistent → 0 strong (t ≥ 2.5) → 0 sent to confirmation
 
 Files: `research/nba/results/<id>.json` (every number), `research/nba/LEDGER.csv` (every attempt), `research/nba/LESSONS.md` (exploratory).
